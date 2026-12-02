@@ -1,0 +1,1416 @@
+{
+  "original_run": "results/gate0/smol17_n6_compact_check128",
+  "dataset_sha256": "e5eecb5613b076f3f80ae1a20d1bda196a1819efc1584b2e138ae191b3d52070",
+  "original_rows_sha256": "7d7e16b9af5bf3844230595dddc47085672dcfdb9992f30d25ec27f5e441aeaf",
+  "strict_scores_unchanged": true,
+  "overall": {
+    "n": 192,
+    "accuracy": 0.5260416666666666,
+    "valid_rate": 0.984375,
+    "accuracy_given_valid": 0.5343915343915344,
+    "secondary_accuracy": 0.5260416666666666,
+    "secondary_valid_rate": 0.984375,
+    "trace_coverage": 0.6927083333333334,
+    "trace_correct_fraction_all_nodes": 0.6258680555555556,
+    "trace_accuracy_given_parsed": 0.9035087719298246,
+    "token_cap_rate": 0.020833333333333332,
+    "mean_generated_tokens": 94.05729166666667,
+    "mean_prompt_tokens": 193.39583333333334,
+    "mean_seconds": 3.767555839833316,
+    "mean_episode_seconds": 3.767555839833316
+  },
+  "by_family": {
+    "aggregation/conditional": {
+      "n": 32,
+      "accuracy": 0.65625,
+      "valid_rate": 1.0,
+      "accuracy_given_valid": 0.65625,
+      "secondary_accuracy": 0.65625,
+      "secondary_valid_rate": 1.0,
+      "trace_coverage": 0.78125,
+      "trace_correct_fraction_all_nodes": 0.7291666666666666,
+      "trace_accuracy_given_parsed": 0.9333333333333333,
+      "token_cap_rate": 0.0,
+      "mean_generated_tokens": 95.6875,
+      "mean_prompt_tokens": 194.875,
+      "mean_seconds": 3.7809195003438276,
+      "mean_episode_seconds": 3.7809195003438276
+    },
+    "aggregation/additive": {
+      "n": 32,
+      "accuracy": 0.65625,
+      "valid_rate": 1.0,
+      "accuracy_given_valid": 0.65625,
+      "secondary_accuracy": 0.65625,
+      "secondary_valid_rate": 1.0,
+      "trace_coverage": 0.84375,
+      "trace_correct_fraction_all_nodes": 0.78125,
+      "trace_accuracy_given_parsed": 0.9259259259259259,
+      "token_cap_rate": 0.0,
+      "mean_generated_tokens": 96.8125,
+      "mean_prompt_tokens": 192.6875,
+      "mean_seconds": 3.7922669576561816,
+      "mean_episode_seconds": 3.7922669576561816
+    },
+    "chain/multiplicative": {
+      "n": 32,
+      "accuracy": 0.3125,
+      "valid_rate": 0.9375,
+      "accuracy_given_valid": 0.3333333333333333,
+      "secondary_accuracy": 0.3125,
+      "secondary_valid_rate": 0.9375,
+      "trace_coverage": 0.71875,
+      "trace_correct_fraction_all_nodes": 0.578125,
+      "trace_accuracy_given_parsed": 0.8043478260869565,
+      "token_cap_rate": 0.0625,
+      "mean_generated_tokens": 92.59375,
+      "mean_prompt_tokens": 193.03125,
+      "mean_seconds": 3.881256249750095,
+      "mean_episode_seconds": 3.881256249750095
+    },
+    "chain/conditional": {
+      "n": 32,
+      "accuracy": 0.625,
+      "valid_rate": 1.0,
+      "accuracy_given_valid": 0.625,
+      "secondary_accuracy": 0.625,
+      "secondary_valid_rate": 1.0,
+      "trace_coverage": 0.59375,
+      "trace_correct_fraction_all_nodes": 0.5729166666666666,
+      "trace_accuracy_given_parsed": 0.9649122807017544,
+      "token_cap_rate": 0.0,
+      "mean_generated_tokens": 94.53125,
+      "mean_prompt_tokens": 194.96875,
+      "mean_seconds": 3.754808052062458,
+      "mean_episode_seconds": 3.754808052062458
+    },
+    "shared/multiplicative": {
+      "n": 32,
+      "accuracy": 0.3125,
+      "valid_rate": 0.96875,
+      "accuracy_given_valid": 0.3225806451612903,
+      "secondary_accuracy": 0.3125,
+      "secondary_valid_rate": 0.96875,
+      "trace_coverage": 0.53125,
+      "trace_correct_fraction_all_nodes": 0.4270833333333333,
+      "trace_accuracy_given_parsed": 0.803921568627451,
+      "token_cap_rate": 0.03125,
+      "mean_generated_tokens": 86.75,
+      "mean_prompt_tokens": 192.59375,
+      "mean_seconds": 3.5428801151874154,
+      "mean_episode_seconds": 3.5428801151874154
+    },
+    "shared/additive": {
+      "n": 32,
+      "accuracy": 0.59375,
+      "valid_rate": 1.0,
+      "accuracy_given_valid": 0.59375,
+      "secondary_accuracy": 0.59375,
+      "secondary_valid_rate": 1.0,
+      "trace_coverage": 0.6875,
+      "trace_correct_fraction_all_nodes": 0.6666666666666666,
+      "trace_accuracy_given_parsed": 0.9696969696969697,
+      "token_cap_rate": 0.03125,
+      "mean_generated_tokens": 97.96875,
+      "mean_prompt_tokens": 192.21875,
+      "mean_seconds": 3.8532041639999193,
+      "mean_episode_seconds": 3.8532041639999193
+    }
+  },
+  "invalid_cases": [
+    {
+      "id": "04a273f34edce2095554c929fe69ea3281879a82389370cc80ae7c196602f0b8",
+      "family": "shared/multiplicative",
+      "answer": 17,
+      "text": "v0 = 10 * 10 = 100\nv1 = 3 - v0 = 3 - 100 = -97\nv2 = 10 - v0 = 10 - 100 = -90\nv3 = v2 - 12 = -90 - 12 = -102\nv4 = v3 - v1 = -102 - (-97) = -5\nv5 = 12 - v4 = 12 - (-5) = 17\nFI",
+      "hit_token_cap": true,
+      "secondary_prediction": null,
+      "secondary_source": "unrecovered",
+      "secondary_correct": false
+    },
+    {
+      "id": "17e078da608ebc4e7f3a035185aea59439b361f18d142c92e7a74f9ea0b9e01e",
+      "family": "chain/multiplicative",
+      "answer": 129,
+      "text": "v0 = 9 * 11 = 99\nv1 = 4 - v0 = 4 - 99 = -95\nv2 = v1 - 10 = -95 - 10 = -105\nv3 = 0 - v2 = 0 - -105 = 105\nv4 = v3 + 12 = 105 + 12 = 117\nv5 = v4 + 12 = 117 + 12 = 130\nFI",
+      "hit_token_cap": true,
+      "secondary_prediction": null,
+      "secondary_source": "unrecovered",
+      "secondary_correct": false
+    },
+    {
+      "id": "f2b3cc6f15534dac325c3d82bf90e11b4405a7a9da9e417d0b3af7372c3e158d",
+      "family": "chain/multiplicative",
+      "answer": 98,
+      "text": "v0 = 10 * 12 = 120\nv1 = v0 - 12 = 120 - 12 = 108\nv2 = v1 - 8 = 108 - 8 = 100\nv3 = v2 - 9 = 100 - 9 = 91\nv4 = v3 + 11 = 91 + 11 = 102\nv5 = v4 - 4 = 102 - 4 = 98\nFI",
+      "hit_token_cap": true,
+      "secondary_prediction": null,
+      "secondary_source": "unrecovered",
+      "secondary_correct": false
+    }
+  ],
+  "trace_errors": [
+    {
+      "id": "7d1eb8d2200c1d7002b9310889643faa3389f4ce580a339d9220f0fc1fd48f0e",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7a1e61dac035403bb09d4237365a2a15bb82ffe5e53b7dc1f040b58028d63306",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "a24dbc568d27294cd285480cb9b639b1968721a6cc23a99b7b3836b6ed4c03d8",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "b9103fbeb2964ef9f5ed003f4513f260f21f3cdb39b96fba2d5b9826402deada",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "cc8ed249337fd5102a4ec58696c3bf85a069232c02ea5065d7577be7c806b8fe",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "aa4d56e8b7e8d5a9b5cf72087fb73ce8c9727ebb174fe6577a2e4e319920144f",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "9d9cf3a2624e0e6e1fccb9afb1f35dc8e6f59f0958c3d9cb8aa3c99a1e850c9b",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "ec082e10cd06aeee5d2061ab6af61d7994e9ad553cd96701b7c669fe798b06c4",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "66e4c09f92d30abe8a9d4d3cea0ea86ac086789dc9477cfa0ba25b5b9f9544a5",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "f285a5cd2fcd965bec3cb253ef4cc656efc67a73677f8e263800268f03da5a84",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "78dd0fb2bbeb22a7f610262a31cbf84fd2f8b6bd3d63ae734c01b39f295b6af3",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "4101eb27c35846db667e06486b9a59521ab433318454d3bf51e252c3407a5d86",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "2ca71f876817e202020f128541fbae698babdb83e8b55a41bf8bf5d16c90c30c",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "8966ca25515009445b8c5ee7dcfad819948baaa1fbcf2777a56829a6b3174ee7",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "587ee425b12a44a2d3940ddee991ad248d8db05f4ab61ac6ece1c1281e5049fd",
+      "trace_wrong_nodes": [
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v3"
+    },
+    {
+      "id": "589e33e44898f8deb309ba2d36a156be30002a505777a4af763e2cf6b842cb02",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "63e1bff5cf0421ab391c462d26fd17d1a589b9999cce5b4c4aacc274cfff35e8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "d2bbdb4b7f55965204e5c5013a7c16ff497064350210fcbd907c7f2cd0525977",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "04a273f34edce2095554c929fe69ea3281879a82389370cc80ae7c196602f0b8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "ee255ade019013bda2d4a25c0941a3a3ee67d82c868ac69c6e3d7ab7a8381625",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "6ade0e1140decf3c25f1bc5fe8984e807a62816eac726f45d346dc8d6650146c",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "e4893b32da1595c14b6409b24ca4f7866f3947aa66ebfd97367db3c91dffc075",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "9df5c2795da29bb91b3214d30d85575abd8cf3d8b143135f438a72c826be532c",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "15d1b88db6c43edc3a812d748360d340e4dc1ce8a035cf716c65602ad4dda0c9",
+      "trace_wrong_nodes": [
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v2"
+    },
+    {
+      "id": "bc6fdde8bb01a40dcedee3f6bc5472674ccc7f86e4853c9890177a911180f104",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "737f787e53f510b56de5c872f1bae60f81bc221bfed10055d1037239869a37ef",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "c0e90b4e4f375ac4130fbb1bfd9069662c1ae40b9151fda44653c37fce18ee06",
+      "trace_wrong_nodes": [
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v3"
+    },
+    {
+      "id": "06231245590a4ac2d569d0538682a1cdaea3ff83ba253a9d627b5f9b1371fb89",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "c59d4f5a517e4c2823eea32966161655819320d032ef1d58cb880f8748e54fa0",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "a55ed5d8ee370d92dd83b8c2dafa4074014b88e02a5204dc4f905d7836e5ddf2",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "d62a377497c6e9308c62969552b8af9cc13e0078666db7d3c72090458cb26ced",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "d255a2d0362c5b029d0dd9081dbbee34390b15575a3a9206e2c115293d5e2637",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "c548042cb0bbd981f70aa42766ab2c3335f3e428c19fbbb8546ec374ed146f35",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "e606f224a85f0f3e43078ac9033e478e40fed932da43376958bee7eb13df6216",
+      "trace_wrong_nodes": [
+        "v2",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v2"
+    },
+    {
+      "id": "deded9c8acba8a4b6c953646d6428a02c0ef618d0bb905bfe9e3b576d21b0516",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7959ade73f504324afc14875e108bde2164d45219820882b4368f05672b4eaa2",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "62b7059a3872bd8d3ce8c78fec2c8e2da12b07421d568c81c438ec7ed9d66ab2",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "91dd0a9e0b7695305ed32a67d846679ed7db06a673b4b7ae77178b7a170c03bf",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "845211ab9aa2ad2209744aca11982bb2ba628d510efbe528213b7e4d3fc70247",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "99c9e657d66450b9bf70b89ff458db06eba9ccecbda6478408470101f63d58e3",
+      "trace_wrong_nodes": [
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v2"
+    },
+    {
+      "id": "201441edf4853b60ef54a406715130ca2765c65d6a7ac4448ae5567482686bbd",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "13cd10db9e36b3ed0cbf4ee5aa13e03af769810db32d902593d4e6857ee5d3c9",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "9d84d127c0ba24ba5237e647c8adbeff5739483a41f08b9f0397f753fe630542",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "0bad3353a0785a1109e4ca9c6d1d65db7c6166568d5a13c59bdb501f8a0474f2",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "f7b3e3a6473876584c2bb243c034bfaaa365fd294d3fdc950fb3b7ed1dce20c4",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7bf9a205ff481c1d05153c9c839f7901b54dcd4e7d009bff888c80a83b729b00",
+      "trace_wrong_nodes": [
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v3"
+    },
+    {
+      "id": "5f8dddbcaabafed85826725a624c240ae5cebc64e4f03202387e00e047e52737",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "71188b71ff2369e93b7e5574032cbef2b99c4e5717984c4fac7bc935ac255862",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "e1d8a00aa87bbc622d6b3c64b1f76e715602cee02da148b154d6c43b90c538a9",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "d464d73feb40a16ec2e38cb971903ec0fa2639cc665583bbc73ee8aff7ca20d8",
+      "trace_wrong_nodes": [
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v5"
+    },
+    {
+      "id": "0efc48e9f184dd63a8e31f55b62f28826cfdad1417b38669b27c8bd137843ca9",
+      "trace_wrong_nodes": [
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v5"
+    },
+    {
+      "id": "1d89ce3c172e12be8a5cfd7ad45b1ef38f9c6bb527c128554da9ae115f42eb34",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "7f3fbf0c1ebf924d5f14cb3f9e3cfc2a6a28165c2a9d8acda9756fd344788e93",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "9bbad454cf6a5c0957b7c00c5a206d4bde935bc8e8de7ab6a0eb5b9a88eb3498",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "384a0562520a4bf31c4092edb279913a44de9c2e67a74325e53f6634bf8f4a8f",
+      "trace_wrong_nodes": [
+        "v2",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v2"
+    },
+    {
+      "id": "1b58f68afb2f57b33efaa78ec00f5caa09359c3e4e366a954ad8072844e7897e",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "d94652d74a034e980aa990511e529aab217f4f564e1216a18a01c8abf3d50423",
+      "trace_wrong_nodes": [
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v3"
+    },
+    {
+      "id": "b451f280c09e9cfa161cabaa3f9b4284e9e46a3f844472cf80fd6721cd27e2e0",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "2b8f9cc75d2374b6f58738e21fa8613a02f98ac1e56849fa911583ab8a26d02d",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "2854a5b76b5332662fe1fb05005e506a9db6c76e1323d24cba0e3bdacf25d4d0",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "4510f5f4bfc127e02a40e0881458df12eea9026ee43c91361ce2cd53bca15ebe",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7a85504d02e244a8f755df2bde3346107ef934bee56d999ba981bd7980316a77",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "f4187ea0a000f7f2a47a2e5c66b6bea2ff2d426a25f5d79882c7f1e62ad43b31",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "cf035758f1e83ddf2585c51ca76416b6419da7ad0b83207f76d5cd50326cbe8b",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "a0b214fb44ec868f92b125e74330fbc4686a07a4b706740f1d0ae44f268780f8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "143c529461158aaf88f78767365eedeaee57aed7018e4d84c825ace0d8a8797b",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "356e590dc7feea0732cc4aed04a7217e83d7dd36aa4eebae2ba879665ffe7685",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "255bb09e38f6fb5d69f07fcc12a938a1bea7fa3165807ac7b76afbd31e6c67e8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "30dedef5bf63e29ae07966d72934dc677b68538c88b2cbd1997d78afdea38feb",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "d90f007ce44f7fa40a140d70047d9d8a5562992fccdea4467204b87962b1f075",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "38c67a08ebf4929e3a7eff13e0cfc5b4b798439f2b46a7c1665f482d729bafac",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "e26dc8f8b6641e37dd70bd243d947dfb44f927f7b4b1f059dab2adecee4443e8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "83d30132207b51c4304c265c96080a08d4588387a0ee4f8a81687874cbce8a0d",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "47b89a585d8fdd2915cf9252b033e3a30a88dc5f6127b4eccde9dd40c06bf8b9",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "3773d86477ec38047609151506e391bb1209bc5853b390a9a373037742cf3217",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "bbf5f91b99cb69856c43761dea00b4ad7aa4ed033d61eae07368af60561a765f",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "ede7c9c6568aec21dd773a6379972bab496ce9f80a6738f458ea56205e69b114",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "2c64241b5c0e02a9db40287b1b84da30fd445a1ed6462c00e437b592feeecef8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "90581d072eb2a525fe4dfa5fb5897d12275eb0943f4f4b56c47e76c3b17347ca",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "040059d6d6132554a279d4ca3112d9c7004940a5263580223b59fe4e84bb75e3",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7e79c5e7dcce20a0042f99ed144c5532fb90e9cad99b4503bba9346f05e08b80",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "0063f33dac0e73f0f39b3a7bd3c14d1908ad5971eeb9b1a5df4651792d4248b5",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b5455c79051d84cd57aeef99662db371d684c38652dd96bf7ad307c60a6e09a9",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "8794dd07b68a3b634cb304915ad8ec922cd3fe52f6b3ed2067ebed7707a06a3b",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "6fc0568165402965caf724b54d34250afccba093e9d2a04e75922056c492d133",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "5147ac6119027fde0b8d9cd074414756f1faf7fb9eb9c61cf9c8b7a0bb52eaa5",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "41093860d4fc6ecf5c46dc16692e9fe637715d636a747032b6bcd8ed68f4ec62",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "81b61d8e1a6e747ca0e364680116f0b459d6e4a94a5963f7be65c7ecc69b4d4f",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "0300e8524f792192c31c4a373aadf0f90f15289bb365e55615f249f777f15176",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "5a326cff1e152e7276eeca0fcbde9cb2592a6305f35324dd0f29e239b3afb5bb",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "605c2a41faa88d55c4387af8c15efdc59aaf61ea77f508b1fa5e87930252169b",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "ffe505331171aef9366dfdf75ba5215c931627515bc9c862ec0c488b60cb43e5",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "d994c4899b65f4fb7595114dc6e8751ac5087e6d76b99d68807c8db2db77bc40",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "4f8a07a9797070d8c2b4d1959c484c7d49d680dc74b2b5be3991b112ef049db4",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "5c140476968e0358a2944b1e65b66beca8451df7ce6bc7d0b9372049398a95f3",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "6436e1288d472afbc84a62879abc3ba889334e9e8c104f5a0ad4c13cfc664ce0",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b8cd12f89e0ea3ee7d1371c7404f52b884e52d65ff514f40ae3edb2eca925ffd",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "ad5aaf7b017eb1a693dab23cf4207518f57986f7d89f59d2e65ea6ef2ba136c7",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "15214dfb1d37686011176efb5b666781527ff816f6ea78fbd234993639b32589",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7935a635631c9cd32b029c1d522bf1228ac7fab792fb516d6b79f17e86c94280",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "0ea8e3e253cb27cffe2c7185f7485577723ea9c858f168205ac9d08440d0d096",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "04cb4673e11312facc1033df33bfb710031c3cbd93eb693d20c1cbce3a897a62",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "2e7d802ef656e0709f773b178c2f2a30725343e95cab1413dd2cc883d0cc4d66",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "33c88dfc10071df342730e6ab2300c140f88fe31b657929dae5b1f73b22472d1",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "31d89abccfc9af9d55bcaa10e5b5b7cc814302d949154c399724b748c15d2225",
+      "trace_wrong_nodes": [
+        "v2",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v2"
+    },
+    {
+      "id": "fc887812774e3ff3f01cc952cb8fd29851908006d07acb694118b4ab144a19eb",
+      "trace_wrong_nodes": [
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v5"
+    },
+    {
+      "id": "b46259b77fcef64ac4e86e5f245235a78a83e990b26ef537876492ad09767f65",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "742abdb9454d070373540851b079ba0f7e3392bfc2f880b3f47675bf98b9fc99",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b4ed8f42664e85f591e2e633824a72861630fea2a484e772ed54eb2535267f9a",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "e8c47a0d6579a402ec1ef5a33d2184b00b68eaaee7dd82477bc86b9584978018",
+      "trace_wrong_nodes": [
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v2"
+    },
+    {
+      "id": "0c480f789d304edae1e4ef6766e7e83a4fd2e7226905012c6cc6072352672fda",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "17e078da608ebc4e7f3a035185aea59439b361f18d142c92e7a74f9ea0b9e01e",
+      "trace_wrong_nodes": [
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v5"
+    },
+    {
+      "id": "822922ea87766d4d552eace4364232d5fa16de9e3dd7789c03afa0504aacff8d",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b64611417fec0e6fb919d29a1ec2bfefd1f2809e8b9bcdd218b907c181c282ca",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "821ee14682e420000ac0e3c393d59634ed0c3482fac550e54de6dd9f9f754af1",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "f270b9e5a5afe9ed5d311014158fa3748fd852ab506b347a065d7cb06f42a570",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "287c5daa8ecc2e80ed07c2e5e8fa7d2a25c41eafe3b6f17a8dd4cf69eb7150e8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "625ce6428906145c63c1faa9316463d86cf9c06b927216d7a0250c0d6dabd5c4",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "8ab0cf16bc8fde78c70109edb6549a92f07adf709414868a87e8d6f571051ffc",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "02147857e6e7fdcc42083c47d56ebec7f6da2acfb83b82e381c7ac1dea86f21a",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "4b352dbd109c8724cc687729ea680248c57b3a4f824d545458f987bacc7b5142",
+      "trace_wrong_nodes": [
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v1"
+    },
+    {
+      "id": "cc8d6e212b016d2cd01f51b2af51f71edc6ac4818caa873439a3d8431902c850",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "d3c6ac55f994e7915dc5a276f1b66d0187ab2c5d0f5e5fa6cf058f3d87c7f5e2",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "4b5b94d19c9f6d170da0bbeaf1ec55cd9896771c69e3aaa812b0513893a4c810",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b2d2107fa9a16058dd176e1a8496502e92dff693dc49ee1089306d2c9b8e25f5",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "cdc76b5e83022e3de8bceb7d2bffdb4ce6918c18180331d63e76165f8f7aa51a",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b9694f725ec11e37e9eaa99b3c73ff2cbbeab674caedcb83200444fd40f1f9f4",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "1bfecf797beb2fbf182ded7be83f8b128b8d2d9f6ab7a16226709516686f5f0a",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b3c87abed80650c710df905bf6aa72e07ebcef3dbf3206d5e18883bda74a811e",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "e78f5acb34b58290b53a37a875537cfccd3c99051d7e578f15ca7a3b5f562dad",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "bfabd6f0afae4de475751bd47028b95992ccf610ed63b1eb52063ecac4030a2a",
+      "trace_wrong_nodes": [
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v3"
+    },
+    {
+      "id": "9b1d40b106b21daf0fbdc2fe5fcfe5edcd78fbe2dd7f3849e4ab2c87c3f2d5f9",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "f46b064694a5006937f8962de385dfa96db0b8865759d44a0ae3026cda3323e2",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "639929cc2b25339686a16148adc78e08bfe3fc403a139ac6e5cc842dd0c6c3be",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "8622a1e522ef194d236ed2375707a58b992d208192f2db07981e1af52e306095",
+      "trace_wrong_nodes": [
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v5"
+    },
+    {
+      "id": "079850031249497f02dd91b8d7d5fa6611d32cbadaac62f3328b4cbe16f86211",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "69ec0e9e73a8fc486364d2344e3e32ffd698b105a8fe91d9b8b6f3d1a1459dcc",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "a85563c2b0f9869371183026815c02b33322bb5271da9a53247cbc1a82f59c65",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "19e0b96d316eed6628d3a9a473b312f9580bbef359d7e96d001e24be0f8302b1",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b7e8e39011765b96599f683374c2b690d5f99e7510df1a3bb1f8eca913ffe1c9",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b70b56711edf664fa336041a11ea81558f98ae893abb6236f75f9171c17657e9",
+      "trace_wrong_nodes": [
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v3"
+    },
+    {
+      "id": "1671f5c581ae9f046b01966d046c0b2905f422aec8f44a5ea60066212036fd8c",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "573f94af3b5ce71df350d84d3e74e18a3e7da7595584b5a9d7fd335added384e",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "919791ccc6f3f482025de743cf657b76433c423f630168fe1dcbb747d80cda51",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7747bd6dfd5bc3ab633775ac2e705ea818f724af81761b4d15f88399451c85e2",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "90ec13cfd959af01258baca01ab7561fe8d8679b0d059d9a64f33b0584bd3210",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "ea847f52c0644be6cfa77d8eb4018c52b66f7c92796cabe98d07810885992ec3",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "306153ecedb217960dd7ee75c696f126ceebac8e74be447516f8fe433e14dfa6",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "2323b1c34f055d2ffcc20b213516c99e2ccf8121465524e58b80358670717f8b",
+      "trace_wrong_nodes": [
+        "v1"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v1"
+    },
+    {
+      "id": "af73cbaddbbe28d4724ee0c15703b2d1224a8f7df295c7b4357fa4bba4ba9c2f",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "4f058b84198d14409d2fc8a23c1c948ce88315530ed688d62fb3fd857516c9c2",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "32b894b6e2e217bda66569f9683684e42ce8137366ea3567dbf6ff8f661a9a3e",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "9b977c0d047728868cd5635b5934adefd147919cff67c3a3fb13dca622683dd8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "1ac9b59a7e86993d65d8d50f53fc6621d1572ccb91aab74945d35a8b8079bf1f",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "d6900a8ec4dd100a1bd667b0c2395632e64faecc79bad1496d92ceff561f441c",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "c9f620ab750606be79b247b7aa2c84b7d365a9d669c9902f71de381020a135e8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "1956ce13604ed5c60a5fff5ad0b0d8210c51849802b407433d6c9de39f6579ac",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "df70c9e07f56106d9f037056cc60c5b1b9000fbeb9cc1741bf6dfe1d844f02cf",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "baaf78c7aaabfc2c8b6a4c8bfa7e8346c0674042b12c81250ee41fba432921c6",
+      "trace_wrong_nodes": [
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v5"
+    },
+    {
+      "id": "bf87cee3ed2fd6cea53c13f7faffb659e22e76eb726713b1953c9dbf485d6d0c",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "47cfdcd445d8e2cd769c600f9e929bd2437b18e38d036b615ea4b60800cea61a",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "85bda97c683f464600d8c00abc4edee9cec313c4d72f62e9eeafff381a62e49c",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "37ded09e02e43ba291e4d2063a2172b74899163565315eda33203cb42242481d",
+      "trace_wrong_nodes": [
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v4"
+    },
+    {
+      "id": "1b345b62c3b8f29f45cd6ebc330907b91a9d3af323ee2a22d1cdf19f904bf177",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "9c63cbf50ad77f80c04ebb9d75a930b42d9b13eb21eccc7d3fd7bb7cf119272e",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "2eaa516b2046e7a5f65cbbffb73e7f7479eafe97b4340a5b32501279b2f5a7d0",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "f2b3cc6f15534dac325c3d82bf90e11b4405a7a9da9e417d0b3af7372c3e158d",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7149f50d816a3c75528eef0d6cc8000eddc2f611a4c48662c1764cbcad34bc90",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "e949b0955f1a9e063604e9a410fb679c7f9ee6e2a231c38c90c98db0ce130ba9",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "dfbe89a408a80e0965beeff04eda000f1592c66861708f3e74e4f93307156f13",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "537142ea2c90359f80f5dca6317ec8eced594d852eeb3e46ec0254574e71af91",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "d50c6e4c6363bd2846c3068e515355eaa73cbaf9052a63cd757c037c9f6a31f4",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "f917e7779349497f8e6a031a3d62ddc5fc7fc014a0f0cb2db8f398089bc25e71",
+      "trace_wrong_nodes": [
+        "v3",
+        "v4",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v3"
+    },
+    {
+      "id": "8d36bd35851622713f4abdfd30c6ab1713d259a5b7a10d6f647d47fb63fd91fa",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "14baab8639a82d2c3554fdfa55098ae93a6e0f9f7cf326b8c9040f508d706b7a",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "d02b709dbe2f87565f39cd1ce746f7d30ad61e9d18797b49e5e5ef71698038a8",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "c25ed3b7de28e79832adadab07568fe54d04a64d99090d52b0ff733dcba31d43",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b09779e016ecd917508fb08c93c35315215a6ca286a78c231aa1f50cff64c533",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "779de3ca44af15ddf27e803fb0875de25a8e1c646e63c724ab708475cacd2bd0",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "900f3349d52a1bdd52f4c1516ca148e73b0b3c13f53c103765412ef19e89e326",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "724cfe25fdc0cf6c606cdc9d655a21cb60fa5ce74b0cecad7abb63f9afcaec19",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "8965569c244aea2498ca76bbc45fc41d3ce2e3c5d0e99aad0d8f078b395ec2ff",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7ccc04cb16fb1ea656e79182a7d3bc11755f273c11959a98de19c188cee8f495",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "8eff62a40e8b62c651aad4e1c29cd32e9503e9e3430a76dce1aebe516eae52d1",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "b25e57d75dcd5b0ebad5e433ae1c064ee006b3c5f94f7b1492394e82628d26bf",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "74ce08cfc95bf6c6b27ebcd169db1d99569b6bdd7f2a580292e20de547281cc0",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "7f5bc0c0f5bdec9c0a863b180800558f1e76363ec406941fc245e3169111c7ff",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "9b2f4e419e8ae880284276f837c8d13e33c7a7b2eae5215b2ee983cb8e1bfba5",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "4d91834bac5971b9d4c656256cd7162ad1f38b9e69dde054eaa11d031845ecfd",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "0e8f3c32c722e32218b8e35d2313c7048b4164542347cd1975beb8d5ded9d5f0",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    },
+    {
+      "id": "2ee03ab8ca6df8b2d7dd8bfdd14ce738b2be275491ee9790eadd772dacb4475d",
+      "trace_wrong_nodes": [
+        "v2",
+        "v5"
+      ],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": "v2"
+    },
+    {
+      "id": "757ff8314572fc690776ef1d6694b53e7b6d304284041189bd35517979ad4604",
+      "trace_wrong_nodes": [],
+      "trace_ambiguous_nodes": [],
+      "first_observed_wrong_node": null
+    }
+  ]
+}

@@ -1,0 +1,1157 @@
+{
+  "n": 192,
+  "prior_n": 984,
+  "overlap_rows": {
+    "id": 0,
+    "graph_key": 0,
+    "expression_key": 0,
+    "template_key": 16
+  },
+  "within_duplicate_rows": {
+    "id": 0,
+    "graph_key": 0,
+    "expression_key": 0,
+    "template_key": 2
+  },
+  "by_family": {
+    "aggregation/additive": {
+      "n": 32,
+      "difficulty": {
+        "node_count": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "dependency_depth": {
+          "n": 32,
+          "min": 3,
+          "mean": 3.9375,
+          "median": 4.0,
+          "max": 5
+        },
+        "max_fanout": {
+          "n": 32,
+          "min": 1,
+          "mean": 1,
+          "median": 1.0,
+          "max": 1
+        },
+        "reused_nodes": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "literal_count": {
+          "n": 32,
+          "min": 7,
+          "mean": 7,
+          "median": 7.0,
+          "max": 7
+        },
+        "max_abs_literal": {
+          "n": 32,
+          "min": 4,
+          "mean": 10.71875,
+          "median": 11.0,
+          "max": 12
+        },
+        "max_abs_operand": {
+          "n": 32,
+          "min": 4,
+          "mean": 18.125,
+          "median": 17.5,
+          "max": 34
+        },
+        "max_abs_intermediate": {
+          "n": 32,
+          "min": 2,
+          "mean": 20.25,
+          "median": 20.5,
+          "max": 41
+        },
+        "mean_abs_intermediate": {
+          "n": 32,
+          "min": 1,
+          "mean": 10.442708333333334,
+          "median": 10.25,
+          "max": 21
+        },
+        "negative_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.65625,
+          "median": 1.5,
+          "max": 4
+        },
+        "zero_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.28125,
+          "median": 0.0,
+          "max": 2
+        },
+        "negative_operands": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.34375,
+          "median": 1.0,
+          "max": 3
+        },
+        "negative_answer": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.3125,
+          "median": 0.0,
+          "max": 1
+        },
+        "answer_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 1.59375,
+          "median": 2.0,
+          "max": 2
+        },
+        "max_intermediate_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 1.8125,
+          "median": 2.0,
+          "max": 2
+        },
+        "add_count": {
+          "n": 32,
+          "min": 1,
+          "mean": 2.96875,
+          "median": 3.0,
+          "max": 5
+        },
+        "subtract_count": {
+          "n": 32,
+          "min": 1,
+          "mean": 3.03125,
+          "median": 3.0,
+          "max": 5
+        },
+        "multiply_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "min_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "max_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        }
+      },
+      "answer_frequencies": {
+        "17": 1,
+        "13": 1,
+        "34": 1,
+        "19": 1,
+        "-2": 1,
+        "30": 1,
+        "2": 2,
+        "6": 1,
+        "-30": 1,
+        "21": 2,
+        "-31": 1,
+        "-20": 1,
+        "23": 1,
+        "-9": 2,
+        "15": 1,
+        "0": 1,
+        "4": 1,
+        "25": 2,
+        "1": 1,
+        "-8": 1,
+        "9": 1,
+        "-33": 1,
+        "31": 1,
+        "16": 2,
+        "-4": 1,
+        "-6": 1,
+        "41": 1
+      }
+    },
+    "aggregation/conditional": {
+      "n": 32,
+      "difficulty": {
+        "node_count": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "dependency_depth": {
+          "n": 32,
+          "min": 3,
+          "mean": 3.875,
+          "median": 4.0,
+          "max": 5
+        },
+        "max_fanout": {
+          "n": 32,
+          "min": 1,
+          "mean": 1,
+          "median": 1.0,
+          "max": 1
+        },
+        "reused_nodes": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "literal_count": {
+          "n": 32,
+          "min": 7,
+          "mean": 7,
+          "median": 7.0,
+          "max": 7
+        },
+        "max_abs_literal": {
+          "n": 32,
+          "min": 6,
+          "mean": 10.96875,
+          "median": 11.0,
+          "max": 12
+        },
+        "max_abs_operand": {
+          "n": 32,
+          "min": 7,
+          "mean": 16.3125,
+          "median": 16.0,
+          "max": 32
+        },
+        "max_abs_intermediate": {
+          "n": 32,
+          "min": 2,
+          "mean": 17.53125,
+          "median": 17.0,
+          "max": 46
+        },
+        "mean_abs_intermediate": {
+          "n": 32,
+          "min": 1.3333333333333333,
+          "mean": 9.255208333333334,
+          "median": 8.833333333333334,
+          "max": 24.666666666666668
+        },
+        "negative_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.4375,
+          "median": 1.0,
+          "max": 6
+        },
+        "zero_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.1875,
+          "median": 0.0,
+          "max": 3
+        },
+        "negative_operands": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.1875,
+          "median": 1.0,
+          "max": 5
+        },
+        "negative_answer": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.25,
+          "median": 0.0,
+          "max": 1
+        },
+        "answer_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 1.53125,
+          "median": 2.0,
+          "max": 2
+        },
+        "max_intermediate_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 1.9375,
+          "median": 2.0,
+          "max": 2
+        },
+        "add_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 2.40625,
+          "median": 2.5,
+          "max": 4
+        },
+        "subtract_count": {
+          "n": 32,
+          "min": 1,
+          "mean": 2.59375,
+          "median": 2.5,
+          "max": 5
+        },
+        "multiply_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "min_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.375,
+          "median": 0.0,
+          "max": 1
+        },
+        "max_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.625,
+          "median": 1.0,
+          "max": 1
+        },
+        "special_op_position": {
+          "n": 32,
+          "min": 0,
+          "mean": 2.21875,
+          "median": 2.5,
+          "max": 5
+        },
+        "special_op_depth": {
+          "n": 32,
+          "min": 1,
+          "mean": 2,
+          "median": 2.0,
+          "max": 4
+        },
+        "special_op_max_abs_operand": {
+          "n": 32,
+          "min": 2,
+          "mean": 10.15625,
+          "median": 10.5,
+          "max": 19
+        }
+      },
+      "answer_frequencies": {
+        "21": 1,
+        "1": 1,
+        "10": 2,
+        "46": 1,
+        "-19": 1,
+        "11": 2,
+        "-2": 1,
+        "30": 1,
+        "3": 2,
+        "19": 3,
+        "-10": 1,
+        "2": 2,
+        "23": 1,
+        "7": 3,
+        "5": 1,
+        "-11": 2,
+        "17": 1,
+        "-26": 1,
+        "0": 1,
+        "-6": 1,
+        "9": 1,
+        "4": 1,
+        "-5": 1
+      }
+    },
+    "chain/conditional": {
+      "n": 32,
+      "difficulty": {
+        "node_count": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "dependency_depth": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "max_fanout": {
+          "n": 32,
+          "min": 1,
+          "mean": 1,
+          "median": 1.0,
+          "max": 1
+        },
+        "reused_nodes": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "literal_count": {
+          "n": 32,
+          "min": 7,
+          "mean": 7,
+          "median": 7.0,
+          "max": 7
+        },
+        "max_abs_literal": {
+          "n": 32,
+          "min": 7,
+          "mean": 10.71875,
+          "median": 11.0,
+          "max": 12
+        },
+        "max_abs_operand": {
+          "n": 32,
+          "min": 7,
+          "mean": 15.625,
+          "median": 13.5,
+          "max": 29
+        },
+        "max_abs_intermediate": {
+          "n": 32,
+          "min": 6,
+          "mean": 15.625,
+          "median": 14.5,
+          "max": 29
+        },
+        "mean_abs_intermediate": {
+          "n": 32,
+          "min": 3,
+          "mean": 8.84375,
+          "median": 7.333333333333334,
+          "max": 22.666666666666668
+        },
+        "negative_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 2,
+          "median": 2.0,
+          "max": 5
+        },
+        "zero_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.15625,
+          "median": 0.0,
+          "max": 2
+        },
+        "negative_operands": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.5,
+          "median": 1.0,
+          "max": 4
+        },
+        "negative_answer": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.5,
+          "median": 0.5,
+          "max": 1
+        },
+        "answer_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 1.4375,
+          "median": 1.0,
+          "max": 2
+        },
+        "max_intermediate_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 1.875,
+          "median": 2.0,
+          "max": 2
+        },
+        "add_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 2.0625,
+          "median": 2.0,
+          "max": 4
+        },
+        "subtract_count": {
+          "n": 32,
+          "min": 1,
+          "mean": 2.9375,
+          "median": 3.0,
+          "max": 5
+        },
+        "multiply_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "min_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.46875,
+          "median": 0.0,
+          "max": 1
+        },
+        "max_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.53125,
+          "median": 1.0,
+          "max": 1
+        },
+        "special_op_position": {
+          "n": 32,
+          "min": 0,
+          "mean": 2.625,
+          "median": 3.0,
+          "max": 5
+        },
+        "special_op_depth": {
+          "n": 32,
+          "min": 1,
+          "mean": 3.625,
+          "median": 4.0,
+          "max": 6
+        },
+        "special_op_max_abs_operand": {
+          "n": 32,
+          "min": 3,
+          "mean": 10.3125,
+          "median": 8.5,
+          "max": 29
+        }
+      },
+      "answer_frequencies": {
+        "3": 2,
+        "-2": 3,
+        "-4": 1,
+        "8": 1,
+        "-1": 2,
+        "0": 1,
+        "1": 1,
+        "-6": 1,
+        "-11": 2,
+        "21": 1,
+        "12": 1,
+        "10": 3,
+        "-5": 1,
+        "-3": 1,
+        "-8": 2,
+        "13": 2,
+        "15": 1,
+        "-13": 1,
+        "27": 1,
+        "-7": 1,
+        "14": 1,
+        "7": 1,
+        "-16": 1
+      }
+    },
+    "chain/multiplicative": {
+      "n": 32,
+      "difficulty": {
+        "node_count": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "dependency_depth": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "max_fanout": {
+          "n": 32,
+          "min": 1,
+          "mean": 1,
+          "median": 1.0,
+          "max": 1
+        },
+        "reused_nodes": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "literal_count": {
+          "n": 32,
+          "min": 7,
+          "mean": 7,
+          "median": 7.0,
+          "max": 7
+        },
+        "max_abs_literal": {
+          "n": 32,
+          "min": 8,
+          "mean": 10.65625,
+          "median": 11.0,
+          "max": 12
+        },
+        "max_abs_operand": {
+          "n": 32,
+          "min": 8,
+          "mean": 65.3125,
+          "median": 39.0,
+          "max": 300
+        },
+        "max_abs_intermediate": {
+          "n": 32,
+          "min": 9,
+          "mean": 81.09375,
+          "median": 42.0,
+          "max": 374
+        },
+        "mean_abs_intermediate": {
+          "n": 32,
+          "min": 4.333333333333333,
+          "mean": 43.4375,
+          "median": 28.583333333333336,
+          "max": 206.5
+        },
+        "negative_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.8125,
+          "median": 2.0,
+          "max": 5
+        },
+        "zero_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.09375,
+          "median": 0.0,
+          "max": 1
+        },
+        "negative_operands": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.40625,
+          "median": 1.0,
+          "max": 4
+        },
+        "negative_answer": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.40625,
+          "median": 0.0,
+          "max": 1
+        },
+        "answer_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 2.15625,
+          "median": 2.0,
+          "max": 3
+        },
+        "max_intermediate_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 2.28125,
+          "median": 2.0,
+          "max": 3
+        },
+        "add_count": {
+          "n": 32,
+          "min": 1,
+          "mean": 2.71875,
+          "median": 3.0,
+          "max": 5
+        },
+        "subtract_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 2.28125,
+          "median": 2.0,
+          "max": 4
+        },
+        "multiply_count": {
+          "n": 32,
+          "min": 1,
+          "mean": 1,
+          "median": 1.0,
+          "max": 1
+        },
+        "min_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "max_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "special_op_position": {
+          "n": 32,
+          "min": 0,
+          "mean": 2.3125,
+          "median": 2.0,
+          "max": 5
+        },
+        "special_op_depth": {
+          "n": 32,
+          "min": 1,
+          "mean": 3.3125,
+          "median": 3.0,
+          "max": 6
+        },
+        "special_op_max_abs_operand": {
+          "n": 32,
+          "min": 5,
+          "mean": 12.53125,
+          "median": 10.0,
+          "max": 34
+        }
+      },
+      "answer_frequencies": {
+        "64": 1,
+        "-4": 1,
+        "7": 1,
+        "25": 1,
+        "-21": 1,
+        "9": 1,
+        "-49": 1,
+        "-29": 1,
+        "-18": 1,
+        "-24": 1,
+        "0": 2,
+        "-27": 1,
+        "180": 1,
+        "-40": 1,
+        "-132": 1,
+        "-210": 1,
+        "15": 1,
+        "122": 1,
+        "30": 1,
+        "374": 1,
+        "14": 1,
+        "-130": 1,
+        "-19": 1,
+        "18": 1,
+        "117": 1,
+        "311": 1,
+        "-17": 1,
+        "152": 1,
+        "120": 1,
+        "85": 1,
+        "67": 1
+      }
+    },
+    "shared/additive": {
+      "n": 32,
+      "difficulty": {
+        "node_count": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "dependency_depth": {
+          "n": 32,
+          "min": 4,
+          "mean": 4.78125,
+          "median": 5.0,
+          "max": 5
+        },
+        "max_fanout": {
+          "n": 32,
+          "min": 2,
+          "mean": 2,
+          "median": 2.0,
+          "max": 2
+        },
+        "reused_nodes": {
+          "n": 32,
+          "min": 1,
+          "mean": 1,
+          "median": 1.0,
+          "max": 1
+        },
+        "literal_count": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "max_abs_literal": {
+          "n": 32,
+          "min": 9,
+          "mean": 11.0625,
+          "median": 12.0,
+          "max": 12
+        },
+        "max_abs_operand": {
+          "n": 32,
+          "min": 9,
+          "mean": 17.625,
+          "median": 16.0,
+          "max": 43
+        },
+        "max_abs_intermediate": {
+          "n": 32,
+          "min": 7,
+          "mean": 19.09375,
+          "median": 16.0,
+          "max": 56
+        },
+        "mean_abs_intermediate": {
+          "n": 32,
+          "min": 4.166666666666667,
+          "mean": 10.942708333333334,
+          "median": 9.5,
+          "max": 28.333333333333332
+        },
+        "negative_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.96875,
+          "median": 1.5,
+          "max": 6
+        },
+        "zero_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.15625,
+          "median": 0.0,
+          "max": 2
+        },
+        "negative_operands": {
+          "n": 32,
+          "min": 0,
+          "mean": 2,
+          "median": 2.0,
+          "max": 6
+        },
+        "negative_answer": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.375,
+          "median": 0.0,
+          "max": 1
+        },
+        "answer_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 1.71875,
+          "median": 2.0,
+          "max": 2
+        },
+        "max_intermediate_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 1.875,
+          "median": 2.0,
+          "max": 2
+        },
+        "add_count": {
+          "n": 32,
+          "min": 1,
+          "mean": 2.96875,
+          "median": 3.0,
+          "max": 5
+        },
+        "subtract_count": {
+          "n": 32,
+          "min": 1,
+          "mean": 3.03125,
+          "median": 3.0,
+          "max": 5
+        },
+        "multiply_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "min_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "max_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        }
+      },
+      "answer_frequencies": {
+        "-21": 1,
+        "12": 1,
+        "6": 1,
+        "17": 2,
+        "-12": 2,
+        "18": 1,
+        "-7": 1,
+        "13": 3,
+        "14": 1,
+        "-29": 1,
+        "8": 2,
+        "-4": 1,
+        "15": 1,
+        "23": 1,
+        "11": 1,
+        "26": 2,
+        "42": 1,
+        "-22": 1,
+        "-11": 2,
+        "56": 1,
+        "5": 1,
+        "-9": 1,
+        "-23": 1,
+        "-6": 1,
+        "0": 1
+      }
+    },
+    "shared/multiplicative": {
+      "n": 32,
+      "difficulty": {
+        "node_count": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "dependency_depth": {
+          "n": 32,
+          "min": 4,
+          "mean": 4.90625,
+          "median": 5.0,
+          "max": 5
+        },
+        "max_fanout": {
+          "n": 32,
+          "min": 2,
+          "mean": 2,
+          "median": 2.0,
+          "max": 2
+        },
+        "reused_nodes": {
+          "n": 32,
+          "min": 1,
+          "mean": 1,
+          "median": 1.0,
+          "max": 1
+        },
+        "literal_count": {
+          "n": 32,
+          "min": 6,
+          "mean": 6,
+          "median": 6.0,
+          "max": 6
+        },
+        "max_abs_literal": {
+          "n": 32,
+          "min": 5,
+          "mean": 10.75,
+          "median": 11.0,
+          "max": 12
+        },
+        "max_abs_operand": {
+          "n": 32,
+          "min": 6,
+          "mean": 60.90625,
+          "median": 31.5,
+          "max": 330
+        },
+        "max_abs_intermediate": {
+          "n": 32,
+          "min": 7,
+          "mean": 123.625,
+          "median": 38.0,
+          "max": 1620
+        },
+        "mean_abs_intermediate": {
+          "n": 32,
+          "min": 3,
+          "mean": 40.958333333333336,
+          "median": 20.25,
+          "max": 295.1666666666667
+        },
+        "negative_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.65625,
+          "median": 1.0,
+          "max": 5
+        },
+        "zero_intermediates": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.4375,
+          "median": 0.0,
+          "max": 3
+        },
+        "negative_operands": {
+          "n": 32,
+          "min": 0,
+          "mean": 1.65625,
+          "median": 1.0,
+          "max": 6
+        },
+        "negative_answer": {
+          "n": 32,
+          "min": 0,
+          "mean": 0.21875,
+          "median": 0.0,
+          "max": 1
+        },
+        "answer_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 1.9375,
+          "median": 2.0,
+          "max": 4
+        },
+        "max_intermediate_digits": {
+          "n": 32,
+          "min": 1,
+          "mean": 2.21875,
+          "median": 2.0,
+          "max": 4
+        },
+        "add_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 2.75,
+          "median": 3.0,
+          "max": 5
+        },
+        "subtract_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 2.25,
+          "median": 2.0,
+          "max": 5
+        },
+        "multiply_count": {
+          "n": 32,
+          "min": 1,
+          "mean": 1,
+          "median": 1.0,
+          "max": 1
+        },
+        "min_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "max_count": {
+          "n": 32,
+          "min": 0,
+          "mean": 0,
+          "median": 0.0,
+          "max": 0
+        },
+        "special_op_position": {
+          "n": 32,
+          "min": 0,
+          "mean": 2.34375,
+          "median": 2.0,
+          "max": 5
+        },
+        "special_op_depth": {
+          "n": 32,
+          "min": 1,
+          "mean": 2.8125,
+          "median": 3.0,
+          "max": 5
+        },
+        "special_op_max_abs_operand": {
+          "n": 32,
+          "min": 0,
+          "mean": 12.34375,
+          "median": 11.0,
+          "max": 45
+        }
+      },
+      "answer_frequencies": {
+        "11": 2,
+        "90": 1,
+        "17": 1,
+        "55": 1,
+        "4": 1,
+        "-7": 1,
+        "6": 1,
+        "9": 1,
+        "80": 1,
+        "33": 1,
+        "-4": 1,
+        "26": 1,
+        "28": 1,
+        "1620": 1,
+        "8": 1,
+        "31": 1,
+        "83": 1,
+        "88": 1,
+        "22": 1,
+        "205": 1,
+        "-24": 1,
+        "-305": 1,
+        "0": 1,
+        "1": 1,
+        "-3": 1,
+        "-36": 1,
+        "136": 1,
+        "-54": 1,
+        "306": 1,
+        "149": 1,
+        "24": 1
+      }
+    }
+  },
+  "stage": "validation",
+  "master_seed": 320001,
+  "template_disjoint": false,
+  "dataset_sha256": "47411e46e3f75b76526b17c0131a11a199cc084dd0e872752daddebe9d59a992",
+  "excluded_files": {
+    "data/calibration/check_n4_integer.jsonl": "e18dde356d472d57167c51fc72b04fac7240290946b4dcdbdb62dd321eae8050",
+    "data/calibration/check_n6_compact.jsonl": "e5eecb5613b076f3f80ae1a20d1bda196a1819efc1584b2e138ae191b3d52070",
+    "data/calibration/check_n6_integer.jsonl": "a36f79858d6f3ca3b1dda07126f6504cb3300c0e60b713795609581ee210f451",
+    "data/calibration/screen_n4_integer.jsonl": "f7511c396903990e0857e01049455322fbee3e6ceaf30ec2fc380df1c1c3c4b6",
+    "data/calibration/screen_n4_p13.jsonl": "d36d4bccbf5646b2f1052b7c3ac2b5613306d9c7b6d2f454ab86ee02af331c0c",
+    "data/calibration/screen_n6_integer.jsonl": "d10899521ed7214c244b83cd99652cf717d9b20daa2d3729573b92f3290fe224",
+    "data/gate1/discovery.jsonl": "35b531763ad88d5aa6835fe47576b44c31d8ccc1bd82c3a8667703b722bf9896"
+  }
+}

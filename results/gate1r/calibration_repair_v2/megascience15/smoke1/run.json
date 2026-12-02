@@ -1,0 +1,38 @@
+{
+  "alias": "megascience15",
+  "architecture": "qwen2",
+  "attempt": "smoke1",
+  "attention": "eager",
+  "batch_size": 1,
+  "chat_template_sha256": "44d5f08f3f72b837eaad09f13a54c1f9f4eb58d75240334548b7fd52a5437fa5",
+  "conditions": {
+    "equations1024": 1024,
+    "original1024": 1024,
+    "original256": 256
+  },
+  "cuda_runtime": "12.8",
+  "deterministic_algorithms": true,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "dtype": "bfloat16",
+  "eos_token_id": [
+    151643,
+    151645
+  ],
+  "git_revision": "fb42c7e04a273bb09c21d6af21fc5763e9cdd120",
+  "intervention": "null",
+  "layers": 28,
+  "load_seconds_including_possible_download": 7.608053619012935,
+  "manifest_sha256": "391378af30ff1315223899c660db9d10faceb4aeb584a560253fd4aa0bbd6d86",
+  "original_eos": 151643,
+  "pad_token_id": 151643,
+  "parameters": 1543714304,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "repo": "MegaScience/Qwen2.5-1.5B-MegaScience",
+  "revision": "9f018a84076975e83573fcd0c3470d629b1ddef2",
+  "stage": "smoke",
+  "threads": 4,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.6"
+}

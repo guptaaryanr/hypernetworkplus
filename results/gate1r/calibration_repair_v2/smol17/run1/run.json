@@ -1,0 +1,37 @@
+{
+  "alias": "smol17",
+  "architecture": "llama",
+  "attempt": "run1",
+  "attention": "eager",
+  "batch_size": 1,
+  "chat_template_sha256": "872be49dbb638044ad01b60388f48d469ff2980e5f0dccdc22ec907db54d0788",
+  "conditions": {
+    "equations1024": 1024,
+    "original1024": 1024,
+    "original256": 256
+  },
+  "cuda_runtime": "12.8",
+  "deterministic_algorithms": true,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "dtype": "bfloat16",
+  "eos_token_id": [
+    2
+  ],
+  "git_revision": "fb42c7e04a273bb09c21d6af21fc5763e9cdd120",
+  "intervention": "null",
+  "layers": 24,
+  "load_seconds_including_possible_download": 3.847057409991976,
+  "manifest_sha256": "391378af30ff1315223899c660db9d10faceb4aeb584a560253fd4aa0bbd6d86",
+  "original_eos": 2,
+  "pad_token_id": 2,
+  "parameters": 1711376384,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "stage": "diagnostic_only",
+  "threads": 4,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.6"
+}

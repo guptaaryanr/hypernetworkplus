@@ -1,0 +1,257 @@
+{
+  "config": {
+    "stage": "sensitivity",
+    "protocol": {
+      "model": {
+        "alias": "smol17",
+        "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+        "revision": "31b70e2e869a7173562077fd711b654946d38674",
+        "architecture": "llama",
+        "layers": 24,
+        "parameters": 1711376384,
+        "torch": "2.8.0+cu128",
+        "transformers": "4.57.6",
+        "python": "3.12.3",
+        "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "cuda_runtime": "12.8",
+        "dtype": "bfloat16",
+        "threads": 4,
+        "batch_size": 1,
+        "attention": "eager",
+        "deterministic_algorithms": true,
+        "chat_template_sha256": "872be49dbb638044ad01b60388f48d469ff2980e5f0dccdc22ec907db54d0788",
+        "eos_token_id": 2,
+        "pad_token_id": 2
+      },
+      "tokens": 128,
+      "style": "equations",
+      "response": "compact",
+      "decode": "greedy",
+      "prompt_version": "g0-4",
+      "bank": [
+        {
+          "id": "null",
+          "region": null,
+          "target": null,
+          "gain": 1.0
+        },
+        {
+          "id": "early_attention_0.75",
+          "region": "early",
+          "target": "attention",
+          "gain": 0.75
+        },
+        {
+          "id": "early_attention_0.90",
+          "region": "early",
+          "target": "attention",
+          "gain": 0.9
+        },
+        {
+          "id": "early_attention_1.10",
+          "region": "early",
+          "target": "attention",
+          "gain": 1.1
+        },
+        {
+          "id": "early_attention_1.25",
+          "region": "early",
+          "target": "attention",
+          "gain": 1.25
+        },
+        {
+          "id": "early_mlp_0.75",
+          "region": "early",
+          "target": "mlp",
+          "gain": 0.75
+        },
+        {
+          "id": "early_mlp_0.90",
+          "region": "early",
+          "target": "mlp",
+          "gain": 0.9
+        },
+        {
+          "id": "early_mlp_1.10",
+          "region": "early",
+          "target": "mlp",
+          "gain": 1.1
+        },
+        {
+          "id": "early_mlp_1.25",
+          "region": "early",
+          "target": "mlp",
+          "gain": 1.25
+        },
+        {
+          "id": "middle_attention_0.75",
+          "region": "middle",
+          "target": "attention",
+          "gain": 0.75
+        },
+        {
+          "id": "middle_attention_0.90",
+          "region": "middle",
+          "target": "attention",
+          "gain": 0.9
+        },
+        {
+          "id": "middle_attention_1.10",
+          "region": "middle",
+          "target": "attention",
+          "gain": 1.1
+        },
+        {
+          "id": "middle_attention_1.25",
+          "region": "middle",
+          "target": "attention",
+          "gain": 1.25
+        },
+        {
+          "id": "middle_mlp_0.75",
+          "region": "middle",
+          "target": "mlp",
+          "gain": 0.75
+        },
+        {
+          "id": "middle_mlp_0.90",
+          "region": "middle",
+          "target": "mlp",
+          "gain": 0.9
+        },
+        {
+          "id": "middle_mlp_1.10",
+          "region": "middle",
+          "target": "mlp",
+          "gain": 1.1
+        },
+        {
+          "id": "middle_mlp_1.25",
+          "region": "middle",
+          "target": "mlp",
+          "gain": 1.25
+        },
+        {
+          "id": "late_attention_0.75",
+          "region": "late",
+          "target": "attention",
+          "gain": 0.75
+        },
+        {
+          "id": "late_attention_0.90",
+          "region": "late",
+          "target": "attention",
+          "gain": 0.9
+        },
+        {
+          "id": "late_attention_1.10",
+          "region": "late",
+          "target": "attention",
+          "gain": 1.1
+        },
+        {
+          "id": "late_attention_1.25",
+          "region": "late",
+          "target": "attention",
+          "gain": 1.25
+        },
+        {
+          "id": "late_mlp_0.75",
+          "region": "late",
+          "target": "mlp",
+          "gain": 0.75
+        },
+        {
+          "id": "late_mlp_0.90",
+          "region": "late",
+          "target": "mlp",
+          "gain": 0.9
+        },
+        {
+          "id": "late_mlp_1.10",
+          "region": "late",
+          "target": "mlp",
+          "gain": 1.1
+        },
+        {
+          "id": "late_mlp_1.25",
+          "region": "late",
+          "target": "mlp",
+          "gain": 1.25
+        }
+      ],
+      "layer_map": {
+        "early": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "middle": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "late": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      "code_hashes": {
+        "src/hypernetwork_plus/solver.py": "ede51aece4286d1c81fceac1f6605c14ee54d6547388a7e1f2d8a8b4bf430bd2",
+        "src/hypernetwork_plus/interventions.py": "b526a2c6a86e8e8321da27273601ab4e316dd42032162fa1db889c9b8ab75832",
+        "src/hypernetwork_plus/problems.py": "cd9964dab42a0517e268e997f07f7c62f506550534dcf90eebb38071d855f06f",
+        "src/hypernetwork_plus/scoring.py": "fb3f00d4a907d3cd5b64f2a01bd7e7132acb0c4cce5033455c2be9a370c162b1",
+        "src/hypernetwork_plus/integrity.py": "5b01a256dd3c130336166569b0e92985d84a3bb418076c7bd847692b363ec003",
+        "src/hypernetwork_plus/bank.py": "fd881eb54ef56982b0ad3f3d7b16a4f705c57d71ad2a02a46d6c5439aa06eaef",
+        "src/hypernetwork_plus/diagnostics.py": "e8acd98afd2eef835d79780b122dde948c4e6769eda440136cc86919d5a5071c",
+        "src/hypernetwork_plus/gate1_data.py": "74f51411732af68e09195e42ba400e0ea3139cbce776a789433627199ce8caee",
+        "src/hypernetwork_plus/gate1_store.py": "40cd1925fdddaf3c23f6096f05c36d926c448fb0c087e9627092605019e849f9",
+        "src/hypernetwork_plus/gate1_protocol.py": "7bf9ea9e4bdb2d33c743eba2400095eb15838d5a262f68d5024a871043dee155",
+        "src/hypernetwork_plus/gate1_preflight.py": "0aac2478cac360dc67b2bc95be6b31bb28a8bbe5c5830c38acd3041156c832be",
+        "src/hypernetwork_plus/gate1.py": "035539d60bea3cc390ab07deb57adf7659347b0ba3eb030d3eac36ddf5be3932",
+        "src/hypernetwork_plus/gate1_analysis.py": "a6e7295b1af90ebc1b7da9fb076e5f0c6b874f34a7855675a9bb0a347d352533",
+        "configs/backbones.lock.json": "5e71b0410995bc5bab88dac2cc87168c45b0ab291afc2734976db7a75f23f637",
+        "pyproject.toml": "02620942eec4cbc3ddb4a9712ec526055357b15154fd47059667921a2a490ae4"
+      },
+      "order_seed": 81001,
+      "active_budget_hours": 12.0
+    },
+    "tokens": 256,
+    "data_sha256": "47411e46e3f75b76526b17c0131a11a199cc084dd0e872752daddebe9d59a992",
+    "manifest_sha256": "e5b36b6b2f0f9a61096721866720ea357c345eccf949bb052dfcfafd05dbb3ef",
+    "preflight_sha256": "378a94dc3ad51dd820cd60fea5802191582f3c89f014bb34577713291e4ce184",
+    "policies_sha256": "42f11cc461f4eef35bc94b66040f77153b301e41c61af45c7a5eabcce9973899",
+    "plan_sha256": "5b6a37de3c006daf39265ef4af4ad1d6b60efc72bfd33fe051fcf6c3623a6b38",
+    "n_cells": 345,
+    "n_problems": 96,
+    "state_sha256": "2b7751c9a66a076eb438daf22b4ef82b2320e7d2e6cec493d0fabeb3aa9ddac4",
+    "active_budget_hours": 4.0,
+    "validation_code_hashes": {
+      "src/hypernetwork_plus/gate1_policies.py": "2bf59a9bf5168a13021557e5f3ffed387aaefc0c6c0fa46843ab8c55b974f318",
+      "src/hypernetwork_plus/gate1_validation.py": "54cf75255f1dcf23c1e69c6ba0159bfc72d64850631df38dd0d5e5bb5d28e825",
+      "src/hypernetwork_plus/gate1_validation_analysis.py": "d38a1f0a03961db5e327d5269816c2f034b9a69a40b88ab2286bce044b4296c5",
+      "tests/test_gate1_validation.py": "b04825629b093a730ccec06aa71f2fd25121c34d1980e058b62f4e2bacf8ae6b",
+      "docs/gate1_validation_protocol.md": "e7d895546374e1c4a211e83d3aa2c6334485fadd6b46069f1fee01b63a9a1891"
+    },
+    "full_validation_complete_sha256": "c4d318561492819baaea81619e2d6e8f7f5bd66e59030508238e58f06292afa7"
+  },
+  "config_sha256": "ada2aa2eadf3c11dc5e895b65caa156d0bf05e0da8dd6092273166ff10ec81a9"
+}

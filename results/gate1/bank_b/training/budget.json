@@ -1,0 +1,77 @@
+{
+  "plan_sha256": "31b3abcedfb5da1221ad3bbacfcd8196794078ec4fe72bd9ea8f62f1844b7885",
+  "sessions": [
+    {
+      "active_seconds": 170.20846370600339,
+      "arm": "pooled_limited",
+      "git_revision": "49f020b3c1a73d28149215f8a909892275d33e5a",
+      "resume": false,
+      "start_utc": "2026-11-27T00:08:44.015004+00:00",
+      "status": "complete"
+    },
+    {
+      "active_seconds": 786.4087272579927,
+      "arm": "pooled_full",
+      "git_revision": "49f020b3c1a73d28149215f8a909892275d33e5a",
+      "resume": false,
+      "start_utc": "2026-11-27T00:33:22.899833+00:00",
+      "status": "complete"
+    },
+    {
+      "active_seconds": 716.0365291589987,
+      "arm": "pooled_total_matched",
+      "git_revision": "49f020b3c1a73d28149215f8a909892275d33e5a",
+      "resume": false,
+      "start_utc": "2026-11-27T00:46:37.711626+00:00",
+      "status": "complete"
+    },
+    {
+      "active_seconds": 163.12376934700296,
+      "arm": "specialist_aggregation_additive",
+      "git_revision": "49f020b3c1a73d28149215f8a909892275d33e5a",
+      "resume": false,
+      "start_utc": "2026-11-27T00:58:38.929289+00:00",
+      "status": "complete"
+    },
+    {
+      "active_seconds": 157.95774823900138,
+      "arm": "specialist_aggregation_conditional",
+      "git_revision": "49f020b3c1a73d28149215f8a909892275d33e5a",
+      "resume": false,
+      "start_utc": "2026-11-27T01:01:26.637199+00:00",
+      "status": "complete"
+    },
+    {
+      "active_seconds": 155.6527672999946,
+      "arm": "specialist_chain_conditional",
+      "git_revision": "49f020b3c1a73d28149215f8a909892275d33e5a",
+      "resume": false,
+      "start_utc": "2026-11-27T01:04:08.893777+00:00",
+      "status": "complete"
+    },
+    {
+      "active_seconds": 162.24228026000492,
+      "arm": "specialist_chain_multiplicative",
+      "git_revision": "49f020b3c1a73d28149215f8a909892275d33e5a",
+      "resume": false,
+      "start_utc": "2026-11-27T01:06:49.194796+00:00",
+      "status": "complete"
+    },
+    {
+      "active_seconds": 158.25967977500113,
+      "arm": "specialist_shared_additive",
+      "git_revision": "49f020b3c1a73d28149215f8a909892275d33e5a",
+      "resume": false,
+      "start_utc": "2026-11-27T01:09:35.701198+00:00",
+      "status": "complete"
+    },
+    {
+      "active_seconds": 156.01942384900758,
+      "arm": "specialist_shared_multiplicative",
+      "git_revision": "49f020b3c1a73d28149215f8a909892275d33e5a",
+      "resume": false,
+      "start_utc": "2026-11-27T01:12:18.294935+00:00",
+      "status": "complete"
+    }
+  ]
+}

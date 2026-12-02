@@ -1,0 +1,154 @@
+{
+  "groups": {
+    "equations1024": {
+      "by_family": {
+        "thermal/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 52.110227594996104,
+          "mean_tokens": 1024,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3102.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      },
+      "by_kind": {
+        "science": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 52.110227594996104,
+          "mean_tokens": 1024,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3102.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      }
+    },
+    "original1024": {
+      "by_family": {
+        "shared/additive": {
+          "accuracy": 1,
+          "cap_rate": 0,
+          "mean_seconds": 12.592972848011414,
+          "mean_tokens": 235,
+          "n": 1,
+          "parse_counts": {
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3062.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "thermal/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 57.00409710500389,
+          "mean_tokens": 1024,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3102.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      },
+      "by_kind": {
+        "arithmetic": {
+          "accuracy": 1,
+          "cap_rate": 0,
+          "mean_seconds": 12.592972848011414,
+          "mean_tokens": 235,
+          "n": 1,
+          "parse_counts": {
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3062.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "science": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 57.00409710500389,
+          "mean_tokens": 1024,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3102.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      }
+    },
+    "original256": {
+      "by_family": {
+        "shared/additive": {
+          "accuracy": 1,
+          "cap_rate": 0,
+          "mean_seconds": 11.834140704013407,
+          "mean_tokens": 235,
+          "n": 1,
+          "parse_counts": {
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3062.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "thermal/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 12.387429616996087,
+          "mean_tokens": 256,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3102.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      },
+      "by_kind": {
+        "arithmetic": {
+          "accuracy": 1,
+          "cap_rate": 0,
+          "mean_seconds": 11.834140704013407,
+          "mean_tokens": 235,
+          "n": 1,
+          "parse_counts": {
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3062.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "science": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 12.387429616996087,
+          "mean_tokens": 256,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3102.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      }
+    }
+  },
+  "rows_sha256": "9f4001667ac9bf5d38601414e0225c0388c4d15b5e42bb03677aecf1ef865da1",
+  "wall_seconds": 145.93824760901043
+}

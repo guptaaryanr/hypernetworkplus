@@ -1,0 +1,44 @@
+{
+  "megascience15": {
+    "box_occurrences": 32,
+    "cap_count": 112,
+    "chat_end_seen_but_not_configured": 27,
+    "n": 112,
+    "original_eos": [
+      151643
+    ],
+    "strict_correct_count": 0
+  },
+  "qwen15": {
+    "box_occurrences": 0,
+    "cap_count": 64,
+    "chat_end_seen_but_not_configured": 0,
+    "n": 112,
+    "original_eos": [
+      151645,
+      151643
+    ],
+    "strict_correct_count": 20
+  },
+  "qwenmath15": {
+    "box_occurrences": 24,
+    "cap_count": 92,
+    "chat_end_seen_but_not_configured": 0,
+    "n": 112,
+    "original_eos": [
+      151645,
+      151643
+    ],
+    "strict_correct_count": 0
+  },
+  "smol17": {
+    "box_occurrences": 0,
+    "cap_count": 48,
+    "chat_end_seen_but_not_configured": 0,
+    "n": 112,
+    "original_eos": [
+      2
+    ],
+    "strict_correct_count": 40
+  }
+}

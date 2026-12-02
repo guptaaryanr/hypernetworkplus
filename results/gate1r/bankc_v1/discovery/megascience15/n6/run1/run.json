@@ -1,0 +1,631 @@
+{
+  "actions": [
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "null"
+    },
+    {
+      "gains": [
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "early_attention_0.75"
+    },
+    {
+      "gains": [
+        0.9,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "early_attention_0.90"
+    },
+    {
+      "gains": [
+        1.1,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "early_attention_1.10"
+    },
+    {
+      "gains": [
+        1.25,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "early_attention_1.25"
+    },
+    {
+      "gains": [
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "early_mlp_0.75"
+    },
+    {
+      "gains": [
+        1.0,
+        0.9,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "early_mlp_0.90"
+    },
+    {
+      "gains": [
+        1.0,
+        1.1,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "early_mlp_1.10"
+    },
+    {
+      "gains": [
+        1.0,
+        1.25,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "early_mlp_1.25"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "middle_attention_0.75"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        0.9,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "middle_attention_0.90"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.1,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "middle_attention_1.10"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.25,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "middle_attention_1.25"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "middle_mlp_0.75"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        0.9,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "middle_mlp_0.90"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.1,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "middle_mlp_1.10"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.25,
+        1.0,
+        1.0
+      ],
+      "group": "A",
+      "id": "middle_mlp_1.25"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        1.0
+      ],
+      "group": "A",
+      "id": "late_attention_0.75"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9,
+        1.0
+      ],
+      "group": "A",
+      "id": "late_attention_0.90"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.1,
+        1.0
+      ],
+      "group": "A",
+      "id": "late_attention_1.10"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.25,
+        1.0
+      ],
+      "group": "A",
+      "id": "late_attention_1.25"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.75
+      ],
+      "group": "A",
+      "id": "late_mlp_0.75"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9
+      ],
+      "group": "A",
+      "id": "late_mlp_0.90"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.1
+      ],
+      "group": "A",
+      "id": "late_mlp_1.10"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.25
+      ],
+      "group": "A",
+      "id": "late_mlp_1.25"
+    },
+    {
+      "gains": [
+        0.825,
+        0.825,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "C_pair",
+      "id": "C_pair_0_1_m"
+    },
+    {
+      "gains": [
+        1.175,
+        1.175,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "C_pair",
+      "id": "C_pair_0_1_p"
+    },
+    {
+      "gains": [
+        1.0,
+        0.825,
+        1.175,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "C_pair",
+      "id": "C_pair_1_2_m"
+    },
+    {
+      "gains": [
+        1.0,
+        1.175,
+        0.825,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "group": "C_pair",
+      "id": "C_pair_1_2_p"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        0.825,
+        0.825,
+        1.0,
+        1.0
+      ],
+      "group": "C_pair",
+      "id": "C_pair_2_3_m"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.175,
+        1.175,
+        1.0,
+        1.0
+      ],
+      "group": "C_pair",
+      "id": "C_pair_2_3_p"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        0.825,
+        1.175,
+        1.0
+      ],
+      "group": "C_pair",
+      "id": "C_pair_3_4_m"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.175,
+        0.825,
+        1.0
+      ],
+      "group": "C_pair",
+      "id": "C_pair_3_4_p"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.825,
+        0.825
+      ],
+      "group": "C_pair",
+      "id": "C_pair_4_5_m"
+    },
+    {
+      "gains": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.175,
+        1.175
+      ],
+      "group": "C_pair",
+      "id": "C_pair_4_5_p"
+    },
+    {
+      "gains": [
+        1.175,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.825
+      ],
+      "group": "C_pair",
+      "id": "C_pair_5_0_m"
+    },
+    {
+      "gains": [
+        0.825,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.175
+      ],
+      "group": "C_pair",
+      "id": "C_pair_5_0_p"
+    },
+    {
+      "gains": [
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "group": "C_dense",
+      "id": "C_dense_0_m"
+    },
+    {
+      "gains": [
+        1.1,
+        1.1,
+        1.1,
+        1.1,
+        1.1,
+        1.1
+      ],
+      "group": "C_dense",
+      "id": "C_dense_0_p"
+    },
+    {
+      "gains": [
+        1.1,
+        0.9,
+        1.1,
+        0.9,
+        1.1,
+        0.9
+      ],
+      "group": "C_dense",
+      "id": "C_dense_1_m"
+    },
+    {
+      "gains": [
+        0.9,
+        1.1,
+        0.9,
+        1.1,
+        0.9,
+        1.1
+      ],
+      "group": "C_dense",
+      "id": "C_dense_1_p"
+    },
+    {
+      "gains": [
+        0.9,
+        1.1,
+        1.1,
+        0.9,
+        0.9,
+        1.1
+      ],
+      "group": "C_dense",
+      "id": "C_dense_2_m"
+    },
+    {
+      "gains": [
+        1.1,
+        0.9,
+        0.9,
+        1.1,
+        1.1,
+        0.9
+      ],
+      "group": "C_dense",
+      "id": "C_dense_2_p"
+    },
+    {
+      "gains": [
+        1.1,
+        1.1,
+        0.9,
+        0.9,
+        1.1,
+        1.1
+      ],
+      "group": "C_dense",
+      "id": "C_dense_3_m"
+    },
+    {
+      "gains": [
+        0.9,
+        0.9,
+        1.1,
+        1.1,
+        0.9,
+        0.9
+      ],
+      "group": "C_dense",
+      "id": "C_dense_3_p"
+    },
+    {
+      "gains": [
+        0.9,
+        0.9,
+        0.9,
+        1.1,
+        1.1,
+        1.1
+      ],
+      "group": "C_dense",
+      "id": "C_dense_4_m"
+    },
+    {
+      "gains": [
+        1.1,
+        1.1,
+        1.1,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "group": "C_dense",
+      "id": "C_dense_4_p"
+    },
+    {
+      "gains": [
+        1.1,
+        0.9,
+        1.1,
+        1.1,
+        0.9,
+        1.1
+      ],
+      "group": "C_dense",
+      "id": "C_dense_5_m"
+    },
+    {
+      "gains": [
+        0.9,
+        1.1,
+        0.9,
+        0.9,
+        1.1,
+        0.9
+      ],
+      "group": "C_dense",
+      "id": "C_dense_5_p"
+    }
+  ],
+  "alias": "megascience15",
+  "attempt": "run1",
+  "dataset_sha256": "3e6727e0681495eb0277afa9cb41317332afd8e2a114debef2c570734c7779c1",
+  "hours": 16,
+  "manifest_sha256": "4ea9061ccde6f0f65a2906e9ac9d05f2f4dbce08039d38dce8c3daf8a34b0bdf",
+  "model": {
+    "alias": "megascience15",
+    "architecture": "qwen2",
+    "attention": "eager",
+    "batch_size": 1,
+    "chat_template_sha256": "44d5f08f3f72b837eaad09f13a54c1f9f4eb58d75240334548b7fd52a5437fa5",
+    "cuda_runtime": "12.8",
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "dtype": "bfloat16",
+    "eos_token_id": [
+      151643,
+      151645
+    ],
+    "layers": 28,
+    "original_eos": 151643,
+    "pad_token_id": 151643,
+    "parameters": 1543714304,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "repo": "MegaScience/Qwen2.5-1.5B-MegaScience",
+    "revision": "9f018a84076975e83573fcd0c3470d629b1ddef2",
+    "threads": 4,
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6"
+  },
+  "nodes": 6,
+  "plan_sha256": "47108b013b71bace06f50cb8afb7984523763dd49db396c93b5f2d2bf351203c",
+  "preflight_sha256": "c481b9039ae25705999f67026e820a6947d6f1d205f99d22d4bddc5cd374967a",
+  "source_sha256": "a2b004a74f84388ff21e62bc5195ed296b92f4f65138d3984dc958a39b88904a",
+  "stage": "discovery",
+  "state_sha256": "13eecd79ca616ee910399041e6756b5a12d2b24e3a4b195c9e0271d8edb9ceb5",
+  "tokens": 1024
+}

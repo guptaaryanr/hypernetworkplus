@@ -1,0 +1,30 @@
+# Local environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.sqlite3-wal
+*.sqlite3-shm
+# Private archive and review outputs
+/archive/
+/public-release-review/
+*.bundle
+# Local build and reproduction outputs
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+/results/gate1r/consolidated_audit_v1/reproduction_check.json

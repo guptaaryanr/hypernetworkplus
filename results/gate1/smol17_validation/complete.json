@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "n_problems": 192,
+  "n_interventions": 25,
+  "n_results": 4800,
+  "completed_episode_hours": 4.279889949025894,
+  "recorded_active_hours_at_export": 4.296845685747776,
+  "rows_sha256": "13d19c8931381c75ce368e515e2adcd33196b44b25db7108758f667b53ebf8f0",
+  "matrix_sha256": "69d676b2dfac393e0dfb6e0efb1f011f18c6b11179a4e8d53a5ab6ffcd9f1edd",
+  "response_matrix_sha256": "f82c0a85365a808ac7ea906e7d047205298e3d28ca4c35b29b173aacc8f6867e"
+}

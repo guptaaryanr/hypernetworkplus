@@ -1,0 +1,15 @@
+{
+  "development_n": 72,
+  "evaluation_n": 192,
+  "global_prior": 0,
+  "family_priors": {
+    "aggregation/conditional": -17,
+    "aggregation/additive": -1,
+    "shared/additive": -25,
+    "chain/conditional": 0,
+    "chain/multiplicative": -160,
+    "shared/multiplicative": -173
+  },
+  "global_prior_accuracy": 0.03125,
+  "family_prior_accuracy": 0.020833333333333332
+}

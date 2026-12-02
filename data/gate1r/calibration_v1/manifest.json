@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "aggregation/additive": 8,
+    "aggregation/conditional": 8,
+    "chain/conditional": 8,
+    "chain/multiplicative": 8,
+    "electrical/equilibrium/n1": 8,
+    "electrical/equilibrium/n2": 8,
+    "electrical/transient/n1": 8,
+    "electrical/transient/n2": 8,
+    "shared/additive": 8,
+    "shared/multiplicative": 8,
+    "thermal/equilibrium/n1": 8,
+    "thermal/equilibrium/n2": 8,
+    "thermal/transient/n1": 8,
+    "thermal/transient/n2": 8
+  },
+  "dataset_sha256": "8f8165ace337d63464272d9b03fd62af4de7090f060501ed99e872fbd34d5bf6",
+  "historical_exclusion_files": {
+    "data/calibration/check_n4_integer.jsonl": "e18dde356d472d57167c51fc72b04fac7240290946b4dcdbdb62dd321eae8050",
+    "data/calibration/check_n6_compact.jsonl": "e5eecb5613b076f3f80ae1a20d1bda196a1819efc1584b2e138ae191b3d52070",
+    "data/calibration/check_n6_integer.jsonl": "a36f79858d6f3ca3b1dda07126f6504cb3300c0e60b713795609581ee210f451",
+    "data/calibration/screen_n4_integer.jsonl": "f7511c396903990e0857e01049455322fbee3e6ceaf30ec2fc380df1c1c3c4b6",
+    "data/calibration/screen_n4_p13.jsonl": "d36d4bccbf5646b2f1052b7c3ac2b5613306d9c7b6d2f454ab86ee02af331c0c",
+    "data/calibration/screen_n6_integer.jsonl": "d10899521ed7214c244b83cd99652cf717d9b20daa2d3729573b92f3290fe224",
+    "data/gate1/bank_b/development.jsonl": "bf6972ce95a876ab267d1cdf92f9705e131af0e7c9cd51d408477fde243aa9e3",
+    "data/gate1/bank_b/train.jsonl": "ba12bef7e32b9c15697b3071731089489525898c03f8e8443ffb2ef2156f2e0f",
+    "data/gate1/discovery.jsonl": "35b531763ad88d5aa6835fe47576b44c31d8ccc1bd82c3a8667703b722bf9896",
+    "data/gate1/validation.jsonl": "47411e46e3f75b76526b17c0131a11a199cc084dd0e872752daddebe9d59a992"
+  },
+  "limitation": "Exact-ID exclusion, not a claim of semantic or template independence; no held-out compositions generated",
+  "n": 112,
+  "prior_ids": 2520,
+  "reference_checks": "science exact balance and independent affine matrix calculation; arithmetic uses legacy generator",
+  "seeds": [
+    410001,
+    410002,
+    410003
+  ],
+  "stage": "calibration_only"
+}

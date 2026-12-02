@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "completed_episode_hours": 1.599946531509991,
+  "matrix_sha256": "11716b4d7ca8500cb0df8eb09d810837c21209d9111ac79bec87ac36d00f260d",
+  "n_extra_ridge_cells": 114,
+  "n_fixed_cells": 2112,
+  "n_problems": 192,
+  "n_results": 2226,
+  "recorded_active_hours_at_export": 1.791266895360277,
+  "response_matrix_sha256": "894c5ec2873c2a7f7525340cd8e0a4c056939e8998394b2a042f1994a535b43f",
+  "rows_sha256": "f6c9433a7f33d832645b87b6da9f64619f58ec96a08e4eec67ce3c45f452110e",
+  "stage": "bank_b_development"
+}

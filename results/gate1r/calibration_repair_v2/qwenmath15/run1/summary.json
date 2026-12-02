@@ -1,0 +1,571 @@
+{
+  "groups": {
+    "equations1024": {
+      "by_family": {
+        "electrical/equilibrium/n1": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 15.689538436505245,
+          "mean_tokens": 326.5,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "electrical/equilibrium/n2": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 45.42461069850833,
+          "mean_tokens": 886.5,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "electrical/transient/n1": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 28.37428304349305,
+          "mean_tokens": 542.5,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "electrical/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 26.056600361000164,
+          "mean_tokens": 542.5,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "thermal/equilibrium/n1": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 18.73691100650467,
+          "mean_tokens": 350,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "thermal/equilibrium/n2": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 29.462072009497206,
+          "mean_tokens": 552,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "thermal/transient/n1": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 28.82745598749898,
+          "mean_tokens": 531.5,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "thermal/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 0.5,
+          "mean_seconds": 45.59314731450286,
+          "mean_tokens": 872.5,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        }
+      },
+      "by_kind": {
+        "science": {
+          "accuracy": 0,
+          "cap_rate": 0.0625,
+          "mean_seconds": 29.770577357188813,
+          "mean_tokens": 575.5,
+          "n": 16,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 5,
+            "terminal_box": 11
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.6875
+        }
+      }
+    },
+    "original1024": {
+      "by_family": {
+        "aggregation/additive": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 15.211966486996971,
+          "mean_tokens": 286.5,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "aggregation/conditional": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 17.52635210849985,
+          "mean_tokens": 355,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "chain/conditional": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 22.46240725298412,
+          "mean_tokens": 458,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "chain/multiplicative": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 18.09795622449019,
+          "mean_tokens": 305.5,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "electrical/equilibrium/n1": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 20.331872541515622,
+          "mean_tokens": 435.5,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "electrical/equilibrium/n2": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 32.51465085399104,
+          "mean_tokens": 656.5,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "electrical/transient/n1": {
+          "accuracy": 0,
+          "cap_rate": 0.5,
+          "mean_seconds": 43.293220103514614,
+          "mean_tokens": 777.5,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "electrical/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 54.05208162800409,
+          "mean_tokens": 1024,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "shared/additive": {
+          "accuracy": 0.5,
+          "cap_rate": 0,
+          "mean_seconds": 15.488956157001667,
+          "mean_tokens": 304.5,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "shared/multiplicative": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 14.019242369991844,
+          "mean_tokens": 252.5,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "thermal/equilibrium/n1": {
+          "accuracy": 0,
+          "cap_rate": 0.5,
+          "mean_seconds": 45.00893650550279,
+          "mean_tokens": 854,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "thermal/equilibrium/n2": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 43.7258951614931,
+          "mean_tokens": 843.5,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "thermal/transient/n1": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 32.86909204800031,
+          "mean_tokens": 605.5,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "thermal/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 51.74288604198955,
+          "mean_tokens": 916,
+          "n": 2,
+          "parse_counts": {
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        }
+      },
+      "by_kind": {
+        "arithmetic": {
+          "accuracy": 0.08333333333333333,
+          "cap_rate": 0,
+          "mean_seconds": 17.134480099994107,
+          "mean_tokens": 327,
+          "n": 12,
+          "parse_counts": {
+            "terminal_box": 12
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "science": {
+          "accuracy": 0,
+          "cap_rate": 0.25,
+          "mean_seconds": 40.44232936050139,
+          "mean_tokens": 764.0625,
+          "n": 16,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 8,
+            "terminal_box": 8
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        }
+      }
+    },
+    "original256": {
+      "by_family": {
+        "aggregation/additive": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.606746588498936,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "aggregation/conditional": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.793862585502211,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "chain/conditional": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.30545938150317,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "chain/multiplicative": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.493901014502626,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "electrical/equilibrium/n1": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 11.85105032499996,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "electrical/equilibrium/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 11.2094683914911,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "electrical/transient/n1": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.768702951492742,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "electrical/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.101917545005563,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "shared/additive": {
+          "accuracy": 0,
+          "cap_rate": 0.5,
+          "mean_seconds": 14.243235571499099,
+          "mean_tokens": 245,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "shared/multiplicative": {
+          "accuracy": 0,
+          "cap_rate": 0.5,
+          "mean_seconds": 13.518628413497936,
+          "mean_tokens": 246,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1,
+            "terminal_box": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.5
+        },
+        "thermal/equilibrium/n1": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.522800148988608,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "thermal/equilibrium/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 12.233293892510119,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "thermal/transient/n1": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 14.111091304497677,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        },
+        "thermal/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.503757481492357,
+          "mean_tokens": 256,
+          "n": 2,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      },
+      "by_kind": {
+        "arithmetic": {
+          "accuracy": 0,
+          "cap_rate": 0.8333333333333334,
+          "mean_seconds": 13.660305592500663,
+          "mean_tokens": 252.5,
+          "n": 12,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 10,
+            "terminal_box": 2
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0.16666666666666666
+        },
+        "science": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 12.912760255059766,
+          "mean_tokens": 256,
+          "n": 16,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 16
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      }
+    }
+  },
+  "rows_sha256": "13091640a7022f5c2225898b7d65985e2c7b8ac4a7dcf2fc034ccf7dca52f98b",
+  "wall_seconds": 1699.6209082609857
+}

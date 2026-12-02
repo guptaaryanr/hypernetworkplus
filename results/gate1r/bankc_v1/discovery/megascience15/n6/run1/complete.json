@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "config_sha256": "6212e51f4dba5ca2058fa35e8a529e1e5c8e5d7dc7f8c3fb7a48f5adbdec1cd0",
+  "files": {
+    "correctness_matrix.csv": "0ac3e1b2c1abd00f028fcf9ae7eeead691b200b35446a06da742003bf460202f",
+    "response_matrix.csv": "b6c1e670b532dfe04c59c05ee46241ea1c2928d20cca65d64055f6cbc31f27a2",
+    "rows.jsonl": "b8722748e689b63a9ba65e3b2da4b74371cf3de0e5bfe3ba73d369c22feafdf6",
+    "run.json": "6fb19601340b50cdd8c143d55e615cb6b9486a880be968e0ab9e59bb53c04435"
+  },
+  "n": 3528,
+  "n_actions": 49,
+  "n_problems": 72,
+  "recorded_active_hours": 10.3316083738689
+}

@@ -1,0 +1,4407 @@
+{
+  "budget_hours": 16,
+  "checks": [
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {},
+      "id": "null",
+      "legacy_logits_equal": true,
+      "logit_change": 0.0,
+      "logit_counts": {},
+      "pass_": true,
+      "peak_reserved_mib": 3104.0,
+      "seconds": 10.198895993991755
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 383,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 383,
+            "1": 383,
+            "2": 383,
+            "3": 383,
+            "4": 383,
+            "5": 383,
+            "6": 383,
+            "7": 383,
+            "8": 383
+          },
+          "gain": 0.75,
+          "max_change": 0.0
+        }
+      },
+      "id": "early_attention_0.75",
+      "legacy_logits_equal": true,
+      "logit_change": 5.4375,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.75,
+          "max_change": 2.125
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 17.452318495023064
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 230,
+            "1": 230,
+            "2": 230,
+            "3": 230,
+            "4": 230,
+            "5": 230,
+            "6": 230,
+            "7": 230,
+            "8": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "early_attention_0.90",
+      "legacy_logits_equal": true,
+      "logit_change": 1.21875,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 0.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 11.261099712981377
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 206,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 206,
+            "1": 206,
+            "2": 206,
+            "3": 206,
+            "4": 206,
+            "5": 206,
+            "6": 206,
+            "7": 206,
+            "8": 206
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "early_attention_1.10",
+      "legacy_logits_equal": true,
+      "logit_change": 1.125,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 0.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.497016731009353
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 204,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 204,
+            "1": 204,
+            "2": 204,
+            "3": 204,
+            "4": 204,
+            "5": 204,
+            "6": 204,
+            "7": 204,
+            "8": 204
+          },
+          "gain": 1.25,
+          "max_change": 0.0
+        }
+      },
+      "id": "early_attention_1.25",
+      "legacy_logits_equal": true,
+      "logit_change": 2.1875,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.25,
+          "max_change": 2.125
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 8.62585884903092
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 233,
+      "generation_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 233,
+            "1": 233,
+            "2": 233,
+            "3": 233,
+            "4": 233,
+            "5": 233,
+            "6": 233,
+            "7": 233,
+            "8": 233
+          },
+          "gain": 0.75,
+          "max_change": 0.0
+        }
+      },
+      "id": "early_mlp_0.75",
+      "legacy_logits_equal": true,
+      "logit_change": 2.375,
+      "logit_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.75,
+          "max_change": 832.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.380118748988025
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 230,
+            "1": 230,
+            "2": 230,
+            "3": 230,
+            "4": 230,
+            "5": 230,
+            "6": 230,
+            "7": 230,
+            "8": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "early_mlp_0.90",
+      "legacy_logits_equal": true,
+      "logit_change": 0.875,
+      "logit_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 336.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.289479687984567
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 230,
+            "1": 230,
+            "2": 230,
+            "3": 230,
+            "4": 230,
+            "5": 230,
+            "6": 230,
+            "7": 230,
+            "8": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "early_mlp_1.10",
+      "legacy_logits_equal": true,
+      "logit_change": 0.71484375,
+      "logit_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 352.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.108112668036483
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 200,
+      "generation_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 200,
+            "1": 200,
+            "2": 200,
+            "3": 200,
+            "4": 200,
+            "5": 200,
+            "6": 200,
+            "7": 200,
+            "8": 200
+          },
+          "gain": 1.25,
+          "max_change": 0.0
+        }
+      },
+      "id": "early_mlp_1.25",
+      "legacy_logits_equal": true,
+      "logit_change": 1.75,
+      "logit_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.25,
+          "max_change": 864.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 9.800215711991768
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 243,
+      "generation_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 243,
+            "11": 243,
+            "12": 243,
+            "13": 243,
+            "14": 243,
+            "15": 243,
+            "16": 243,
+            "17": 243,
+            "9": 243
+          },
+          "gain": 0.75,
+          "max_change": 0.0
+        }
+      },
+      "id": "middle_attention_0.75",
+      "legacy_logits_equal": true,
+      "logit_change": 2.36328125,
+      "logit_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.75,
+          "max_change": 4.5
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 14.175798294018023
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "middle_attention_0.90",
+      "legacy_logits_equal": true,
+      "logit_change": 0.75,
+      "logit_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.75
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 12.017007670016028
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "middle_attention_1.10",
+      "legacy_logits_equal": true,
+      "logit_change": 0.625,
+      "logit_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 11.075286933977623
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 224,
+      "generation_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 224,
+            "11": 224,
+            "12": 224,
+            "13": 224,
+            "14": 224,
+            "15": 224,
+            "16": 224,
+            "17": 224,
+            "9": 224
+          },
+          "gain": 1.25,
+          "max_change": 0.0
+        }
+      },
+      "id": "middle_attention_1.25",
+      "legacy_logits_equal": true,
+      "logit_change": 1.259765625,
+      "logit_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.25,
+          "max_change": 4.5
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.596084462013096
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 239,
+      "generation_counts": {
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 239,
+            "11": 239,
+            "12": 239,
+            "13": 239,
+            "14": 239,
+            "15": 239,
+            "16": 239,
+            "17": 239,
+            "9": 239
+          },
+          "gain": 0.75,
+          "max_change": 0.0
+        }
+      },
+      "id": "middle_mlp_0.75",
+      "legacy_logits_equal": true,
+      "logit_change": 2.2109375,
+      "logit_counts": {
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.75,
+          "max_change": 4.75
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 15.19089026900474
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "middle_mlp_0.90",
+      "legacy_logits_equal": true,
+      "logit_change": 0.953125,
+      "logit_counts": {
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 14.48567731998628
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "middle_mlp_1.10",
+      "legacy_logits_equal": true,
+      "logit_change": 1.0625,
+      "logit_counts": {
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.383143551007379
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 188,
+      "generation_counts": {
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 188,
+            "11": 188,
+            "12": 188,
+            "13": 188,
+            "14": 188,
+            "15": 188,
+            "16": 188,
+            "17": 188,
+            "9": 188
+          },
+          "gain": 1.25,
+          "max_change": 0.0
+        }
+      },
+      "id": "middle_mlp_1.25",
+      "legacy_logits_equal": true,
+      "logit_change": 2.892578125,
+      "logit_counts": {
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.25,
+          "max_change": 4.25
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 8.627421359997243
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 127,
+      "generation_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 127,
+            "19": 127,
+            "20": 127,
+            "21": 127,
+            "22": 127,
+            "23": 127,
+            "24": 127,
+            "25": 127,
+            "26": 127,
+            "27": 127
+          },
+          "gain": 0.75,
+          "max_change": 0.0
+        }
+      },
+      "id": "late_attention_0.75",
+      "legacy_logits_equal": true,
+      "logit_change": 3.25,
+      "logit_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.75,
+          "max_change": 19.5
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 5.955808122002054
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 230,
+            "19": 230,
+            "20": 230,
+            "21": 230,
+            "22": 230,
+            "23": 230,
+            "24": 230,
+            "25": 230,
+            "26": 230,
+            "27": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "late_attention_0.90",
+      "legacy_logits_equal": true,
+      "logit_change": 1.4375,
+      "logit_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 7.5
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 12.172678756003734
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 228,
+      "generation_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 228,
+            "19": 228,
+            "20": 228,
+            "21": 228,
+            "22": 228,
+            "23": 228,
+            "24": 228,
+            "25": 228,
+            "26": 228,
+            "27": 228
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "late_attention_1.10",
+      "legacy_logits_equal": true,
+      "logit_change": 1.1875,
+      "logit_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 7.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.1218941740226
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 229,
+      "generation_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 229,
+            "19": 229,
+            "20": 229,
+            "21": 229,
+            "22": 229,
+            "23": 229,
+            "24": 229,
+            "25": 229,
+            "26": 229,
+            "27": 229
+          },
+          "gain": 1.25,
+          "max_change": 0.0
+        }
+      },
+      "id": "late_attention_1.25",
+      "legacy_logits_equal": true,
+      "logit_change": 2.8203125,
+      "logit_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.25,
+          "max_change": 15.75
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.55134139599977
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 249,
+      "generation_counts": {
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 249,
+            "19": 249,
+            "20": 249,
+            "21": 249,
+            "22": 249,
+            "23": 249,
+            "24": 249,
+            "25": 249,
+            "26": 249,
+            "27": 249
+          },
+          "gain": 0.75,
+          "max_change": 0.0
+        }
+      },
+      "id": "late_mlp_0.75",
+      "legacy_logits_equal": true,
+      "logit_change": 4.875,
+      "logit_counts": {
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.75,
+          "max_change": 1568.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 11.259717859036755
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 228,
+      "generation_counts": {
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 228,
+            "19": 228,
+            "20": 228,
+            "21": 228,
+            "22": 228,
+            "23": 228,
+            "24": 228,
+            "25": 228,
+            "26": 228,
+            "27": 228
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "late_mlp_0.90",
+      "legacy_logits_equal": true,
+      "logit_change": 1.78125,
+      "logit_counts": {
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 640.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 11.62780070694862
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 230,
+            "19": 230,
+            "20": 230,
+            "21": 230,
+            "22": 230,
+            "23": 230,
+            "24": 230,
+            "25": 230,
+            "26": 230,
+            "27": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "late_mlp_1.10",
+      "legacy_logits_equal": true,
+      "logit_change": 1.78125,
+      "logit_counts": {
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 640.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 9.70514756400371
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 199,
+      "generation_counts": {
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 199,
+            "19": 199,
+            "20": 199,
+            "21": 199,
+            "22": 199,
+            "23": 199,
+            "24": 199,
+            "25": 199,
+            "26": 199,
+            "27": 199
+          },
+          "gain": 1.25,
+          "max_change": 0.0
+        }
+      },
+      "id": "late_mlp_1.25",
+      "legacy_logits_equal": true,
+      "logit_change": 4.125,
+      "logit_counts": {
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.25,
+          "max_change": 1600.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 12.593049077957403
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 224,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 224,
+            "1": 224,
+            "2": 224,
+            "3": 224,
+            "4": 224,
+            "5": 224,
+            "6": 224,
+            "7": 224,
+            "8": 224
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 224,
+            "1": 224,
+            "2": 224,
+            "3": 224,
+            "4": 224,
+            "5": 224,
+            "6": 224,
+            "7": 224,
+            "8": 224
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_0_1_m",
+      "legacy_logits_equal": true,
+      "logit_change": 2.71875,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.825,
+          "max_change": 1.5
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.825,
+          "max_change": 608.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 15.296621046960354
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 201,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 201,
+            "1": 201,
+            "2": 201,
+            "3": 201,
+            "4": 201,
+            "5": 201,
+            "6": 201,
+            "7": 201,
+            "8": 201
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 201,
+            "1": 201,
+            "2": 201,
+            "3": 201,
+            "4": 201,
+            "5": 201,
+            "6": 201,
+            "7": 201,
+            "8": 201
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_0_1_p",
+      "legacy_logits_equal": true,
+      "logit_change": 1.40625,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.175,
+          "max_change": 1.5
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.175,
+          "max_change": 608.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 9.250659658981021
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 224,
+      "generation_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 224,
+            "1": 224,
+            "2": 224,
+            "3": 224,
+            "4": 224,
+            "5": 224,
+            "6": 224,
+            "7": 224,
+            "8": 224
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 224,
+            "11": 224,
+            "12": 224,
+            "13": 224,
+            "14": 224,
+            "15": 224,
+            "16": 224,
+            "17": 224,
+            "9": 224
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_1_2_m",
+      "legacy_logits_equal": true,
+      "logit_change": 1.59375,
+      "logit_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.825,
+          "max_change": 592.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.175,
+          "max_change": 3.125
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 12.636751390993595
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 199,
+      "generation_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 199,
+            "1": 199,
+            "2": 199,
+            "3": 199,
+            "4": 199,
+            "5": 199,
+            "6": 199,
+            "7": 199,
+            "8": 199
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 199,
+            "11": 199,
+            "12": 199,
+            "13": 199,
+            "14": 199,
+            "15": 199,
+            "16": 199,
+            "17": 199,
+            "9": 199
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_1_2_p",
+      "legacy_logits_equal": true,
+      "logit_change": 2.125,
+      "logit_counts": {
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.175,
+          "max_change": 608.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.825,
+          "max_change": 3.125
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 14.80907603702508
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 239,
+      "generation_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 239,
+            "11": 239,
+            "12": 239,
+            "13": 239,
+            "14": 239,
+            "15": 239,
+            "16": 239,
+            "17": 239,
+            "9": 239
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 239,
+            "11": 239,
+            "12": 239,
+            "13": 239,
+            "14": 239,
+            "15": 239,
+            "16": 239,
+            "17": 239,
+            "9": 239
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_2_3_m",
+      "legacy_logits_equal": true,
+      "logit_change": 1.90625,
+      "logit_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.825,
+          "max_change": 3.125
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.825,
+          "max_change": 3.0625
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 15.96016514999792
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 195,
+      "generation_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 195,
+            "11": 195,
+            "12": 195,
+            "13": 195,
+            "14": 195,
+            "15": 195,
+            "16": 195,
+            "17": 195,
+            "9": 195
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 195,
+            "11": 195,
+            "12": 195,
+            "13": 195,
+            "14": 195,
+            "15": 195,
+            "16": 195,
+            "17": 195,
+            "9": 195
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_2_3_p",
+      "legacy_logits_equal": true,
+      "logit_change": 1.78125,
+      "logit_counts": {
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.175,
+          "max_change": 3.125
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.175,
+          "max_change": 3.25
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 8.81182845600415
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 228,
+      "generation_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 228,
+            "19": 228,
+            "20": 228,
+            "21": 228,
+            "22": 228,
+            "23": 228,
+            "24": 228,
+            "25": 228,
+            "26": 228,
+            "27": 228
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 228,
+            "11": 228,
+            "12": 228,
+            "13": 228,
+            "14": 228,
+            "15": 228,
+            "16": 228,
+            "17": 228,
+            "9": 228
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_3_4_m",
+      "legacy_logits_equal": true,
+      "logit_change": 2.15625,
+      "logit_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.175,
+          "max_change": 12.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.825,
+          "max_change": 3.25
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.515523974027019
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 243,
+      "generation_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 243,
+            "19": 243,
+            "20": 243,
+            "21": 243,
+            "22": 243,
+            "23": 243,
+            "24": 243,
+            "25": 243,
+            "26": 243,
+            "27": 243
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 243,
+            "11": 243,
+            "12": 243,
+            "13": 243,
+            "14": 243,
+            "15": 243,
+            "16": 243,
+            "17": 243,
+            "9": 243
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_3_4_p",
+      "legacy_logits_equal": true,
+      "logit_change": 2.765625,
+      "logit_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.825,
+          "max_change": 13.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.175,
+          "max_change": 3.125
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 16.42452849500114
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 236,
+      "generation_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 236,
+            "19": 236,
+            "20": 236,
+            "21": 236,
+            "22": 236,
+            "23": 236,
+            "24": 236,
+            "25": 236,
+            "26": 236,
+            "27": 236
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 236,
+            "19": 236,
+            "20": 236,
+            "21": 236,
+            "22": 236,
+            "23": 236,
+            "24": 236,
+            "25": 236,
+            "26": 236,
+            "27": 236
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_4_5_m",
+      "legacy_logits_equal": true,
+      "logit_change": 1.662109375,
+      "logit_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.825,
+          "max_change": 12.75
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.825,
+          "max_change": 1088.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 18.25480819697259
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 199,
+      "generation_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 199,
+            "19": 199,
+            "20": 199,
+            "21": 199,
+            "22": 199,
+            "23": 199,
+            "24": 199,
+            "25": 199,
+            "26": 199,
+            "27": 199
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 199,
+            "19": 199,
+            "20": 199,
+            "21": 199,
+            "22": 199,
+            "23": 199,
+            "24": 199,
+            "25": 199,
+            "26": 199,
+            "27": 199
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_4_5_p",
+      "legacy_logits_equal": true,
+      "logit_change": 1.53125,
+      "logit_counts": {
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.175,
+          "max_change": 12.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.175,
+          "max_change": 1120.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 11.899519880011212
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 205,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 205,
+            "1": 205,
+            "2": 205,
+            "3": 205,
+            "4": 205,
+            "5": 205,
+            "6": 205,
+            "7": 205,
+            "8": 205
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 205,
+            "19": 205,
+            "20": 205,
+            "21": 205,
+            "22": 205,
+            "23": 205,
+            "24": 205,
+            "25": 205,
+            "26": 205,
+            "27": 205
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_5_0_m",
+      "legacy_logits_equal": true,
+      "logit_change": 3.6015625,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.175,
+          "max_change": 1.5
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.825,
+          "max_change": 1056.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.406839667004533
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 197,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 197,
+            "1": 197,
+            "2": 197,
+            "3": 197,
+            "4": 197,
+            "5": 197,
+            "6": 197,
+            "7": 197,
+            "8": 197
+          },
+          "gain": 0.825,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 197,
+            "19": 197,
+            "20": 197,
+            "21": 197,
+            "22": 197,
+            "23": 197,
+            "24": 197,
+            "25": 197,
+            "26": 197,
+            "27": 197
+          },
+          "gain": 1.175,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_pair_5_0_p",
+      "legacy_logits_equal": true,
+      "logit_change": 5.0625,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.825,
+          "max_change": 1.5
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.175,
+          "max_change": 1152.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.756986643013079
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 230,
+            "1": 230,
+            "2": 230,
+            "3": 230,
+            "4": 230,
+            "5": 230,
+            "6": 230,
+            "7": 230,
+            "8": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 230,
+            "1": 230,
+            "2": 230,
+            "3": 230,
+            "4": 230,
+            "5": 230,
+            "6": 230,
+            "7": 230,
+            "8": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 230,
+            "19": 230,
+            "20": 230,
+            "21": 230,
+            "22": 230,
+            "23": 230,
+            "24": 230,
+            "25": 230,
+            "26": 230,
+            "27": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 230,
+            "19": 230,
+            "20": 230,
+            "21": 230,
+            "22": 230,
+            "23": 230,
+            "24": 230,
+            "25": 230,
+            "26": 230,
+            "27": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_0_m",
+      "legacy_logits_equal": true,
+      "logit_change": 0.34375,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 336.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 7.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 640.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 17.195764744014014
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 230,
+            "1": 230,
+            "2": 230,
+            "3": 230,
+            "4": 230,
+            "5": 230,
+            "6": 230,
+            "7": 230,
+            "8": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 230,
+            "1": 230,
+            "2": 230,
+            "3": 230,
+            "4": 230,
+            "5": 230,
+            "6": 230,
+            "7": 230,
+            "8": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 230,
+            "19": 230,
+            "20": 230,
+            "21": 230,
+            "22": 230,
+            "23": 230,
+            "24": 230,
+            "25": 230,
+            "26": 230,
+            "27": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 230,
+            "19": 230,
+            "20": 230,
+            "21": 230,
+            "22": 230,
+            "23": 230,
+            "24": 230,
+            "25": 230,
+            "26": 230,
+            "27": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_0_p",
+      "legacy_logits_equal": true,
+      "logit_change": 0.3046875,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 336.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 7.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 640.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 12.683598166971933
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 140,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 140,
+            "1": 140,
+            "2": 140,
+            "3": 140,
+            "4": 140,
+            "5": 140,
+            "6": 140,
+            "7": 140,
+            "8": 140
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 140,
+            "1": 140,
+            "2": 140,
+            "3": 140,
+            "4": 140,
+            "5": 140,
+            "6": 140,
+            "7": 140,
+            "8": 140
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 140,
+            "19": 140,
+            "20": 140,
+            "21": 140,
+            "22": 140,
+            "23": 140,
+            "24": 140,
+            "25": 140,
+            "26": 140,
+            "27": 140
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 140,
+            "19": 140,
+            "20": 140,
+            "21": 140,
+            "22": 140,
+            "23": 140,
+            "24": 140,
+            "25": 140,
+            "26": 140,
+            "27": 140
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 140,
+            "11": 140,
+            "12": 140,
+            "13": 140,
+            "14": 140,
+            "15": 140,
+            "16": 140,
+            "17": 140,
+            "9": 140
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 140,
+            "11": 140,
+            "12": 140,
+            "13": 140,
+            "14": 140,
+            "15": 140,
+            "16": 140,
+            "17": 140,
+            "9": 140
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_1_m",
+      "legacy_logits_equal": true,
+      "logit_change": 3.3125,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 336.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 7.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 608.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 6.130951632978395
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 443,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 443,
+            "1": 443,
+            "2": 443,
+            "3": 443,
+            "4": 443,
+            "5": 443,
+            "6": 443,
+            "7": 443,
+            "8": 443
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 443,
+            "1": 443,
+            "2": 443,
+            "3": 443,
+            "4": 443,
+            "5": 443,
+            "6": 443,
+            "7": 443,
+            "8": 443
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 443,
+            "19": 443,
+            "20": 443,
+            "21": 443,
+            "22": 443,
+            "23": 443,
+            "24": 443,
+            "25": 443,
+            "26": 443,
+            "27": 443
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 443,
+            "19": 443,
+            "20": 443,
+            "21": 443,
+            "22": 443,
+            "23": 443,
+            "24": 443,
+            "25": 443,
+            "26": 443,
+            "27": 443
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 443,
+            "11": 443,
+            "12": 443,
+            "13": 443,
+            "14": 443,
+            "15": 443,
+            "16": 443,
+            "17": 443,
+            "9": 443
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 443,
+            "11": 443,
+            "12": 443,
+            "13": 443,
+            "14": 443,
+            "15": 443,
+            "16": 443,
+            "17": 443,
+            "9": 443
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_1_p",
+      "legacy_logits_equal": true,
+      "logit_change": 5.0,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 352.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 7.5
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 672.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 25.506459942960646
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 199,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 199,
+            "1": 199,
+            "2": 199,
+            "3": 199,
+            "4": 199,
+            "5": 199,
+            "6": 199,
+            "7": 199,
+            "8": 199
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 199,
+            "1": 199,
+            "2": 199,
+            "3": 199,
+            "4": 199,
+            "5": 199,
+            "6": 199,
+            "7": 199,
+            "8": 199
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 199,
+            "19": 199,
+            "20": 199,
+            "21": 199,
+            "22": 199,
+            "23": 199,
+            "24": 199,
+            "25": 199,
+            "26": 199,
+            "27": 199
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 199,
+            "19": 199,
+            "20": 199,
+            "21": 199,
+            "22": 199,
+            "23": 199,
+            "24": 199,
+            "25": 199,
+            "26": 199,
+            "27": 199
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 199,
+            "11": 199,
+            "12": 199,
+            "13": 199,
+            "14": 199,
+            "15": 199,
+            "16": 199,
+            "17": 199,
+            "9": 199
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 199,
+            "11": 199,
+            "12": 199,
+            "13": 199,
+            "14": 199,
+            "15": 199,
+            "16": 199,
+            "17": 199,
+            "9": 199
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_2_m",
+      "legacy_logits_equal": true,
+      "logit_change": 4.46875,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 352.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 7.5
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 672.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 2.0
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 10.22844813397387
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 244,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 244,
+            "1": 244,
+            "2": 244,
+            "3": 244,
+            "4": 244,
+            "5": 244,
+            "6": 244,
+            "7": 244,
+            "8": 244
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 244,
+            "1": 244,
+            "2": 244,
+            "3": 244,
+            "4": 244,
+            "5": 244,
+            "6": 244,
+            "7": 244,
+            "8": 244
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 244,
+            "19": 244,
+            "20": 244,
+            "21": 244,
+            "22": 244,
+            "23": 244,
+            "24": 244,
+            "25": 244,
+            "26": 244,
+            "27": 244
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 244,
+            "19": 244,
+            "20": 244,
+            "21": 244,
+            "22": 244,
+            "23": 244,
+            "24": 244,
+            "25": 244,
+            "26": 244,
+            "27": 244
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 244,
+            "11": 244,
+            "12": 244,
+            "13": 244,
+            "14": 244,
+            "15": 244,
+            "16": 244,
+            "17": 244,
+            "9": 244
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 244,
+            "11": 244,
+            "12": 244,
+            "13": 244,
+            "14": 244,
+            "15": 244,
+            "16": 244,
+            "17": 244,
+            "9": 244
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_2_p",
+      "legacy_logits_equal": true,
+      "logit_change": 3.71875,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 336.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 6.5
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 576.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 11.413146483013406
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 239,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 239,
+            "1": 239,
+            "2": 239,
+            "3": 239,
+            "4": 239,
+            "5": 239,
+            "6": 239,
+            "7": 239,
+            "8": 239
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 239,
+            "1": 239,
+            "2": 239,
+            "3": 239,
+            "4": 239,
+            "5": 239,
+            "6": 239,
+            "7": 239,
+            "8": 239
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 239,
+            "19": 239,
+            "20": 239,
+            "21": 239,
+            "22": 239,
+            "23": 239,
+            "24": 239,
+            "25": 239,
+            "26": 239,
+            "27": 239
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 239,
+            "19": 239,
+            "20": 239,
+            "21": 239,
+            "22": 239,
+            "23": 239,
+            "24": 239,
+            "25": 239,
+            "26": 239,
+            "27": 239
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 239,
+            "11": 239,
+            "12": 239,
+            "13": 239,
+            "14": 239,
+            "15": 239,
+            "16": 239,
+            "17": 239,
+            "9": 239
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 239,
+            "11": 239,
+            "12": 239,
+            "13": 239,
+            "14": 239,
+            "15": 239,
+            "16": 239,
+            "17": 239,
+            "9": 239
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_3_m",
+      "legacy_logits_equal": true,
+      "logit_change": 1.83203125,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 336.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 7.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 640.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.75
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 13.191884997999296
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 193,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 193,
+            "1": 193,
+            "2": 193,
+            "3": 193,
+            "4": 193,
+            "5": 193,
+            "6": 193,
+            "7": 193,
+            "8": 193
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 193,
+            "1": 193,
+            "2": 193,
+            "3": 193,
+            "4": 193,
+            "5": 193,
+            "6": 193,
+            "7": 193,
+            "8": 193
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 193,
+            "19": 193,
+            "20": 193,
+            "21": 193,
+            "22": 193,
+            "23": 193,
+            "24": 193,
+            "25": 193,
+            "26": 193,
+            "27": 193
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 193,
+            "19": 193,
+            "20": 193,
+            "21": 193,
+            "22": 193,
+            "23": 193,
+            "24": 193,
+            "25": 193,
+            "26": 193,
+            "27": 193
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 193,
+            "11": 193,
+            "12": 193,
+            "13": 193,
+            "14": 193,
+            "15": 193,
+            "16": 193,
+            "17": 193,
+            "9": 193
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 193,
+            "11": 193,
+            "12": 193,
+            "13": 193,
+            "14": 193,
+            "15": 193,
+            "16": 193,
+            "17": 193,
+            "9": 193
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_3_p",
+      "legacy_logits_equal": true,
+      "logit_change": 2.3359375,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 336.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 7.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 640.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 12.791863011021633
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 174,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 174,
+            "1": 174,
+            "2": 174,
+            "3": 174,
+            "4": 174,
+            "5": 174,
+            "6": 174,
+            "7": 174,
+            "8": 174
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 174,
+            "1": 174,
+            "2": 174,
+            "3": 174,
+            "4": 174,
+            "5": 174,
+            "6": 174,
+            "7": 174,
+            "8": 174
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 174,
+            "19": 174,
+            "20": 174,
+            "21": 174,
+            "22": 174,
+            "23": 174,
+            "24": 174,
+            "25": 174,
+            "26": 174,
+            "27": 174
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 174,
+            "19": 174,
+            "20": 174,
+            "21": 174,
+            "22": 174,
+            "23": 174,
+            "24": 174,
+            "25": 174,
+            "26": 174,
+            "27": 174
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 174,
+            "11": 174,
+            "12": 174,
+            "13": 174,
+            "14": 174,
+            "15": 174,
+            "16": 174,
+            "17": 174,
+            "9": 174
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 174,
+            "11": 174,
+            "12": 174,
+            "13": 174,
+            "14": 174,
+            "15": 174,
+            "16": 174,
+            "17": 174,
+            "9": 174
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_4_m",
+      "legacy_logits_equal": true,
+      "logit_change": 2.892578125,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 336.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 7.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 640.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 11.199606932001188
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 230,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 230,
+            "1": 230,
+            "2": 230,
+            "3": 230,
+            "4": 230,
+            "5": 230,
+            "6": 230,
+            "7": 230,
+            "8": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 230,
+            "1": 230,
+            "2": 230,
+            "3": 230,
+            "4": 230,
+            "5": 230,
+            "6": 230,
+            "7": 230,
+            "8": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 230,
+            "19": 230,
+            "20": 230,
+            "21": 230,
+            "22": 230,
+            "23": 230,
+            "24": 230,
+            "25": 230,
+            "26": 230,
+            "27": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 230,
+            "19": 230,
+            "20": 230,
+            "21": 230,
+            "22": 230,
+            "23": 230,
+            "24": 230,
+            "25": 230,
+            "26": 230,
+            "27": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 230,
+            "11": 230,
+            "12": 230,
+            "13": 230,
+            "14": 230,
+            "15": 230,
+            "16": 230,
+            "17": 230,
+            "9": 230
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_4_p",
+      "legacy_logits_equal": true,
+      "logit_change": 1.640625,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 336.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 7.5
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 640.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 12.858254335005768
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 158,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 158,
+            "1": 158,
+            "2": 158,
+            "3": 158,
+            "4": 158,
+            "5": 158,
+            "6": 158,
+            "7": 158,
+            "8": 158
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 158,
+            "1": 158,
+            "2": 158,
+            "3": 158,
+            "4": 158,
+            "5": 158,
+            "6": 158,
+            "7": 158,
+            "8": 158
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 158,
+            "19": 158,
+            "20": 158,
+            "21": 158,
+            "22": 158,
+            "23": 158,
+            "24": 158,
+            "25": 158,
+            "26": 158,
+            "27": 158
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 158,
+            "19": 158,
+            "20": 158,
+            "21": 158,
+            "22": 158,
+            "23": 158,
+            "24": 158,
+            "25": 158,
+            "26": 158,
+            "27": 158
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 158,
+            "11": 158,
+            "12": 158,
+            "13": 158,
+            "14": 158,
+            "15": 158,
+            "16": 158,
+            "17": 158,
+            "9": 158
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 158,
+            "11": 158,
+            "12": 158,
+            "13": 158,
+            "14": 158,
+            "15": 158,
+            "16": 158,
+            "17": 158,
+            "9": 158
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_5_m",
+      "legacy_logits_equal": true,
+      "logit_change": 2.875,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 336.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 7.5
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 608.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 1.1,
+          "max_change": 1.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 9.113304344005883
+    },
+    {
+      "audited_generation_equal": true,
+      "generated_tokens": 229,
+      "generation_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 229,
+            "1": 229,
+            "2": 229,
+            "3": 229,
+            "4": 229,
+            "5": 229,
+            "6": 229,
+            "7": 229,
+            "8": 229
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 229,
+            "1": 229,
+            "2": 229,
+            "3": 229,
+            "4": 229,
+            "5": 229,
+            "6": 229,
+            "7": 229,
+            "8": 229
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 229,
+            "19": 229,
+            "20": 229,
+            "21": 229,
+            "22": 229,
+            "23": 229,
+            "24": 229,
+            "25": 229,
+            "26": 229,
+            "27": 229
+          },
+          "gain": 1.1,
+          "max_change": 0.0
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 229,
+            "19": 229,
+            "20": 229,
+            "21": 229,
+            "22": 229,
+            "23": 229,
+            "24": 229,
+            "25": 229,
+            "26": 229,
+            "27": 229
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 229,
+            "11": 229,
+            "12": 229,
+            "13": 229,
+            "14": 229,
+            "15": 229,
+            "16": 229,
+            "17": 229,
+            "9": 229
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 229,
+            "11": 229,
+            "12": 229,
+            "13": 229,
+            "14": 229,
+            "15": 229,
+            "16": 229,
+            "17": 229,
+            "9": 229
+          },
+          "gain": 0.9,
+          "max_change": 0.0
+        }
+      },
+      "id": "C_dense_5_p",
+      "legacy_logits_equal": true,
+      "logit_change": 2.875,
+      "logit_counts": {
+        "early/attention": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 0.9,
+          "max_change": 0.875
+        },
+        "early/mlp": {
+          "calls_by_layer": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "gain": 1.1,
+          "max_change": 352.0
+        },
+        "late/attention": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 1.1,
+          "max_change": 6.5
+        },
+        "late/mlp": {
+          "calls_by_layer": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "24": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1
+          },
+          "gain": 0.9,
+          "max_change": 640.0
+        },
+        "middle/attention": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.75
+        },
+        "middle/mlp": {
+          "calls_by_layer": {
+            "10": 1,
+            "11": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "9": 1
+          },
+          "gain": 0.9,
+          "max_change": 1.875
+        }
+      },
+      "pass_": true,
+      "peak_reserved_mib": 3114.0,
+      "seconds": 9.690242569020484
+    }
+  ],
+  "identity_logits": true,
+  "identity_tokens": true,
+  "manifest_sha256": "4ea9061ccde6f0f65a2906e9ac9d05f2f4dbce08039d38dce8c3daf8a34b0bdf",
+  "model": {
+    "alias": "megascience15",
+    "architecture": "qwen2",
+    "attention": "eager",
+    "batch_size": 1,
+    "chat_template_sha256": "44d5f08f3f72b837eaad09f13a54c1f9f4eb58d75240334548b7fd52a5437fa5",
+    "cuda_runtime": "12.8",
+    "deterministic_algorithms": true,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "dtype": "bfloat16",
+    "eos_token_id": [
+      151643,
+      151645
+    ],
+    "layers": 28,
+    "original_eos": 151643,
+    "pad_token_id": 151643,
+    "parameters": 1543714304,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "repo": "MegaScience/Qwen2.5-1.5B-MegaScience",
+    "revision": "9f018a84076975e83573fcd0c3470d629b1ddef2",
+    "threads": 4,
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6"
+  },
+  "pass_": true,
+  "projected_discovery_hours_with_20pct_margin": 14.068288752095773,
+  "restored_tokens": true,
+  "selection_sha256": "5579fc1e67c3e4d1bcda765117b40c4283b4159b62a12cd842230eb4ed921e97",
+  "source_sha256": "a2b004a74f84388ff21e62bc5195ed296b92f4f65138d3984dc958a39b88904a",
+  "state_sha256": "13eecd79ca616ee910399041e6756b5a12d2b24e3a4b195c9e0271d8edb9ceb5",
+  "state_unchanged": true,
+  "technical_only": true
+}

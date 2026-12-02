@@ -1,0 +1,5 @@
+{
+  "qwen05": "Qwen/Qwen2.5-0.5B-Instruct",
+  "qwen15": "Qwen/Qwen2.5-1.5B-Instruct",
+  "smol17": "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+}

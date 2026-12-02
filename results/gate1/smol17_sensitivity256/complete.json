@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "stage": "sensitivity",
+  "n_problems": 96,
+  "n_results": 345,
+  "rows_sha256": "463f0a0ff0a9194636d187a36a34d5bc7232884f0a3c37d6cc75988919c9742e",
+  "completed_episode_hours": 0.3825125546536179,
+  "recorded_active_hours_at_export": 0.44667488479777806
+}

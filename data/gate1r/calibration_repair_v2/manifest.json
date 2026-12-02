@@ -1,0 +1,33 @@
+{
+  "calls_per_model": 72,
+  "condition_budgets": {
+    "equations1024": 1024,
+    "original1024": 1024,
+    "original256": 256
+  },
+  "dataset_sha256": "74d87d69dbb8d81e55c56f102359c405748ee3c6f5d30eb4996b2a80e25962fb",
+  "family_counts": {
+    "aggregation/additive": 2,
+    "aggregation/conditional": 2,
+    "chain/conditional": 2,
+    "chain/multiplicative": 2,
+    "electrical/equilibrium/n1": 2,
+    "electrical/equilibrium/n2": 2,
+    "electrical/transient/n1": 2,
+    "electrical/transient/n2": 2,
+    "shared/additive": 2,
+    "shared/multiplicative": 2,
+    "thermal/equilibrium/n1": 2,
+    "thermal/equilibrium/n2": 2,
+    "thermal/transient/n1": 2,
+    "thermal/transient/n2": 2
+  },
+  "lock_sha256": "8a18c6ffa2e82e8cc9fc1bbe480fb4e19d03de948c807ff7f9c34c272b0c18d5",
+  "n": 28,
+  "seed": 410004,
+  "source_sha256": "84d97bd9021ccb022f1f127bff872e7db21e0e98349adae7b16da78e6642a167",
+  "stage": "diagnostic_only_reused_calibration",
+  "v1_audit_sha256": "da5a1a1abcca9b498fbe5abd498446710838a0fabf3f10920eee7724687ccca7",
+  "v1_dataset_sha256": "8f8165ace337d63464272d9b03fd62af4de7090f060501ed99e872fbd34d5bf6",
+  "v1_report_sha256": "12051d54638b6095332bbfde3f6a7cf90a6af8d0d9fb297317e52bfe5cdd03b4"
+}

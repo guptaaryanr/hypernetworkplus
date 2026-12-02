@@ -1,0 +1,127 @@
+{
+  "pass": true,
+  "state_before": "2b7751c9a66a076eb438daf22b4ef82b2320e7d2e6cec493d0fabeb3aa9ddac4",
+  "state_after": "2b7751c9a66a076eb438daf22b4ef82b2320e7d2e6cec493d0fabeb3aa9ddac4",
+  "checks": [
+    {
+      "action": "early_attention_0.90",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "early_attention_1.10",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "early_attention_1.25",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "early_mlp_0.75",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "early_mlp_0.90",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "early_mlp_1.25",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "late_attention_1.25",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "late_mlp_0.75",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "late_mlp_0.90",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "late_mlp_1.10",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "middle_attention_0.90",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "middle_attention_1.25",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "middle_mlp_0.75",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "middle_mlp_1.10",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    },
+    {
+      "action": "null",
+      "checks": {
+        "hook_counts": true,
+        "audit_equivalence": true,
+        "restore": true
+      }
+    }
+  ]
+}

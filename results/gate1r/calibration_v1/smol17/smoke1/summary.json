@@ -1,0 +1,58 @@
+{
+  "by_family": {
+    "shared/additive": {
+      "accuracy": 1,
+      "cap_rate": 0,
+      "mean_generated_tokens": 115,
+      "mean_seconds": 9.12367047299631,
+      "median_seconds": 9.12367047299631,
+      "n": 1,
+      "peak_reserved_mib": 3432.0,
+      "valid_rate": 1
+    },
+    "thermal/equilibrium/n1": {
+      "accuracy": 0,
+      "cap_rate": 0,
+      "mean_generated_tokens": 214,
+      "mean_seconds": 9.52515962801408,
+      "median_seconds": 9.52515962801408,
+      "n": 1,
+      "peak_reserved_mib": 3454.0,
+      "valid_rate": 0
+    }
+  },
+  "by_kind": {
+    "arithmetic": {
+      "accuracy": 1,
+      "cap_rate": 0,
+      "mean_generated_tokens": 115,
+      "mean_seconds": 9.12367047299631,
+      "median_seconds": 9.12367047299631,
+      "n": 1,
+      "peak_reserved_mib": 3432.0,
+      "valid_rate": 1
+    },
+    "science": {
+      "accuracy": 0,
+      "cap_rate": 0,
+      "mean_generated_tokens": 214,
+      "mean_seconds": 9.52515962801408,
+      "median_seconds": 9.52515962801408,
+      "n": 1,
+      "peak_reserved_mib": 3454.0,
+      "valid_rate": 0
+    }
+  },
+  "overall": {
+    "accuracy": 0.5,
+    "cap_rate": 0,
+    "mean_generated_tokens": 164.5,
+    "mean_seconds": 9.324415050505195,
+    "median_seconds": 9.324415050505195,
+    "n": 2,
+    "peak_reserved_mib": 3454.0,
+    "valid_rate": 0.5
+  },
+  "rows_sha256": "12cdd1cfd46f1ed1a8e76bee6465754f02c8c74fac22011b2ccb8241eb4d1683",
+  "wall_seconds": 18.68136916300864
+}

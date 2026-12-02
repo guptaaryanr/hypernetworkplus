@@ -1,0 +1,154 @@
+{
+  "groups": {
+    "equations1024": {
+      "by_family": {
+        "thermal/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 37.880196195997996,
+          "mean_tokens": 740,
+          "n": 1,
+          "parse_counts": {
+            "final_line": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        }
+      },
+      "by_kind": {
+        "science": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 37.880196195997996,
+          "mean_tokens": 740,
+          "n": 1,
+          "parse_counts": {
+            "final_line": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        }
+      }
+    },
+    "original1024": {
+      "by_family": {
+        "shared/additive": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 3.691062293975847,
+          "mean_tokens": 62,
+          "n": 1,
+          "parse_counts": {
+            "final_line": 1
+          },
+          "peak_reserved_mib": 3006.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "thermal/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 53.54667082699598,
+          "mean_tokens": 1024,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      },
+      "by_kind": {
+        "arithmetic": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 3.691062293975847,
+          "mean_tokens": 62,
+          "n": 1,
+          "parse_counts": {
+            "final_line": 1
+          },
+          "peak_reserved_mib": 3006.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "science": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 53.54667082699598,
+          "mean_tokens": 1024,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      }
+    },
+    "original256": {
+      "by_family": {
+        "shared/additive": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 5.963585977995535,
+          "mean_tokens": 62,
+          "n": 1,
+          "parse_counts": {
+            "final_line": 1
+          },
+          "peak_reserved_mib": 3006.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "thermal/transient/n2": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.067971119977301,
+          "mean_tokens": 256,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      },
+      "by_kind": {
+        "arithmetic": {
+          "accuracy": 0,
+          "cap_rate": 0,
+          "mean_seconds": 5.963585977995535,
+          "mean_tokens": 62,
+          "n": 1,
+          "parse_counts": {
+            "final_line": 1
+          },
+          "peak_reserved_mib": 3006.0,
+          "strict_accuracy": 0,
+          "valid_rate": 1
+        },
+        "science": {
+          "accuracy": 0,
+          "cap_rate": 1,
+          "mean_seconds": 13.067971119977301,
+          "mean_tokens": 256,
+          "n": 1,
+          "parse_counts": {
+            "missing_or_ambiguous_final": 1
+          },
+          "peak_reserved_mib": 3066.0,
+          "strict_accuracy": 0,
+          "valid_rate": 0
+        }
+      }
+    }
+  },
+  "rows_sha256": "533e879d92a97580c55a6742fb7163bca34936b96d459cb63d024ad47abe2b5b",
+  "wall_seconds": 114.15743808599655
+}

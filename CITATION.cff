@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this research software or experimental record, please cite it and identify the exact snapshot or release used."
+title: "Hypernetwork+: Computational Organisation in Frozen Neural Networks"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Gupta
+    given-names: Aryan
+repository-code: "https://github.com/guptaaryanr/hypernetworkplus"
+abstract: >-
+  A completed independent feasibility investigation of reversible interventions
+  in frozen language models, intervention-response structure, and the limits of
+  predicting intervention utility. This curated public release includes procedural benchmarks, experimental
+  protocols, numerical results, analysis software and public closure reports.
+  The proposed full organiser was not implemented; reliable dynamic superiority
+  and scientific-domain applicability were not established.
+keywords:
+  - neural computation
+  - activation modulation
+  - language model evaluation
+  - parameter-efficient adaptation
+  - reproducible research
+license: Apache-2.0

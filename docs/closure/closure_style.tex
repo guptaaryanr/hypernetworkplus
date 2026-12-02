@@ -1,0 +1,26 @@
+\usepackage[a4paper,margin=23mm,headheight=15pt,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,tabularx,array,graphicx,xcolor,microtype,enumitem,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{182B3A}
+\definecolor{accent}{HTML}{136B73}
+\definecolor{muted}{HTML}{586774}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,pdfborder={0 0 0}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt plus 1pt}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.18}
+\setlist{nosep,leftmargin=1.5em,topsep=4pt,itemsep=3pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\snapshot}{19418e3f1e116d3a2c5a6f6dab4d933ded739621}
+\newcommand{\repo}[2]{\href{https://github.com/guptaaryanr/hypernetworkplus/blob/v1.0.0/#1}{#2}}
+\newcommand{\source}[1]{\par\smallskip{\footnotesize\color{muted}\textit{Evidence:} #1}\par}
+\newcommand{\kicker}[1]{{\sffamily\small\bfseries\color{accent} #1}\par\vspace{3pt}}
+\newcommand{\reporthead}[3]{\kicker{HYPERNETWORK+ / RESEARCH RECORD}\vspace{4pt}{\Huge\bfseries\color{ink}#1\par}\vspace{5pt}{\large\color{muted}#2\par}\vspace{8pt}{\small\sffamily 2 December 2026 \quad | \quad Public edition 1.0 \quad | \quad #3\par}\vspace{6pt}{\color{accent}\rule{\textwidth}{1.1pt}}\vspace{4pt}}
+\newcommand{\lead}[1]{{\large\bfseries\color{ink}#1\par}}
+\newcommand{\status}[1]{\textbf{#1}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\color{muted}HYPERNETWORK+}\fancyhead[R]{\small\sffamily\color{muted}\doctitle}\fancyfoot[L]{\footnotesize\sffamily\color{muted}Public edition \textbullet\ Campaign closed 2 Dec 2026}\fancyfoot[R]{\footnotesize\sffamily\thepage}\renewcommand{\headrulewidth}{0.4pt}
+\setcounter{tocdepth}{1}
+\sloppy
+\emergencystretch=2em

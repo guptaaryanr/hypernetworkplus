@@ -1,0 +1,1414 @@
+{
+  "by_family": {
+    "aggregation/additive": {
+      "answer_frequencies": {
+        "-1": 1,
+        "-12": 1,
+        "-15": 2,
+        "-16": 1,
+        "-23": 2,
+        "-3": 1,
+        "-43": 1,
+        "-6": 1,
+        "-7": 1,
+        "-8": 2,
+        "10": 1,
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "16": 1,
+        "17": 2,
+        "19": 1,
+        "2": 1,
+        "20": 1,
+        "3": 2,
+        "37": 1,
+        "39": 1,
+        "6": 2,
+        "8": 1,
+        "9": 2
+      },
+      "difficulty": {
+        "add_count": {
+          "max": 6,
+          "mean": 2.78125,
+          "median": 3.0,
+          "min": 0,
+          "n": 32
+        },
+        "answer_digits": {
+          "max": 2,
+          "mean": 1.5625,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "dependency_depth": {
+          "max": 5,
+          "mean": 3.96875,
+          "median": 4.0,
+          "min": 3,
+          "n": 32
+        },
+        "literal_count": {
+          "max": 7,
+          "mean": 7,
+          "median": 7.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_abs_intermediate": {
+          "max": 43,
+          "mean": 17.90625,
+          "median": 16.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_abs_literal": {
+          "max": 12,
+          "mean": 10.46875,
+          "median": 11.0,
+          "min": 6,
+          "n": 32
+        },
+        "max_abs_operand": {
+          "max": 30,
+          "mean": 15.90625,
+          "median": 14.0,
+          "min": 8,
+          "n": 32
+        },
+        "max_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "max_fanout": {
+          "max": 1,
+          "mean": 1,
+          "median": 1.0,
+          "min": 1,
+          "n": 32
+        },
+        "max_intermediate_digits": {
+          "max": 2,
+          "mean": 1.84375,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "mean_abs_intermediate": {
+          "max": 24.666666666666668,
+          "mean": 9.411458333333334,
+          "median": 8.416666666666668,
+          "min": 3.5,
+          "n": 32
+        },
+        "min_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "multiply_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_answer": {
+          "max": 1,
+          "mean": 0.40625,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_intermediates": {
+          "max": 6,
+          "mean": 1.875,
+          "median": 2.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_operands": {
+          "max": 5,
+          "mean": 1.46875,
+          "median": 1.5,
+          "min": 0,
+          "n": 32
+        },
+        "node_count": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "reused_nodes": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "subtract_count": {
+          "max": 6,
+          "mean": 3.21875,
+          "median": 3.0,
+          "min": 0,
+          "n": 32
+        },
+        "zero_intermediates": {
+          "max": 2,
+          "mean": 0.1875,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        }
+      },
+      "n": 32
+    },
+    "aggregation/conditional": {
+      "answer_frequencies": {
+        "-1": 1,
+        "-11": 1,
+        "-12": 1,
+        "-17": 1,
+        "-2": 1,
+        "-4": 1,
+        "-5": 1,
+        "0": 1,
+        "1": 1,
+        "10": 1,
+        "13": 1,
+        "14": 2,
+        "17": 1,
+        "2": 1,
+        "20": 3,
+        "22": 1,
+        "24": 1,
+        "26": 1,
+        "28": 1,
+        "3": 3,
+        "31": 1,
+        "33": 1,
+        "39": 1,
+        "5": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "difficulty": {
+        "add_count": {
+          "max": 5,
+          "mean": 2.53125,
+          "median": 2.0,
+          "min": 0,
+          "n": 32
+        },
+        "answer_digits": {
+          "max": 2,
+          "mean": 1.5625,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "dependency_depth": {
+          "max": 5,
+          "mean": 3.84375,
+          "median": 4.0,
+          "min": 3,
+          "n": 32
+        },
+        "literal_count": {
+          "max": 7,
+          "mean": 7,
+          "median": 7.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_abs_intermediate": {
+          "max": 39,
+          "mean": 18.09375,
+          "median": 16.0,
+          "min": 5,
+          "n": 32
+        },
+        "max_abs_literal": {
+          "max": 12,
+          "mean": 10.625,
+          "median": 11.0,
+          "min": 8,
+          "n": 32
+        },
+        "max_abs_operand": {
+          "max": 33,
+          "mean": 16.375,
+          "median": 14.0,
+          "min": 8,
+          "n": 32
+        },
+        "max_count": {
+          "max": 1,
+          "mean": 0.53125,
+          "median": 1.0,
+          "min": 0,
+          "n": 32
+        },
+        "max_fanout": {
+          "max": 1,
+          "mean": 1,
+          "median": 1.0,
+          "min": 1,
+          "n": 32
+        },
+        "max_intermediate_digits": {
+          "max": 2,
+          "mean": 1.90625,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "mean_abs_intermediate": {
+          "max": 19.5,
+          "mean": 9.447916666666666,
+          "median": 9.0,
+          "min": 2.5,
+          "n": 32
+        },
+        "min_count": {
+          "max": 1,
+          "mean": 0.46875,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "multiply_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_answer": {
+          "max": 1,
+          "mean": 0.21875,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_intermediates": {
+          "max": 4,
+          "mean": 1.125,
+          "median": 1.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_operands": {
+          "max": 3,
+          "mean": 0.90625,
+          "median": 1.0,
+          "min": 0,
+          "n": 32
+        },
+        "node_count": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "reused_nodes": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "special_op_depth": {
+          "max": 4,
+          "mean": 1.8125,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "special_op_max_abs_operand": {
+          "max": 24,
+          "mean": 8.65625,
+          "median": 9.0,
+          "min": 0,
+          "n": 32
+        },
+        "special_op_position": {
+          "max": 5,
+          "mean": 2.15625,
+          "median": 2.0,
+          "min": 0,
+          "n": 32
+        },
+        "subtract_count": {
+          "max": 5,
+          "mean": 2.46875,
+          "median": 3.0,
+          "min": 0,
+          "n": 32
+        },
+        "zero_intermediates": {
+          "max": 2,
+          "mean": 0.28125,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        }
+      },
+      "n": 32
+    },
+    "chain/conditional": {
+      "answer_frequencies": {
+        "-1": 1,
+        "-11": 1,
+        "-17": 1,
+        "-24": 1,
+        "-3": 1,
+        "-30": 1,
+        "-6": 2,
+        "-7": 1,
+        "-9": 1,
+        "0": 1,
+        "10": 2,
+        "11": 1,
+        "12": 1,
+        "13": 3,
+        "14": 1,
+        "15": 3,
+        "17": 1,
+        "20": 1,
+        "22": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 3,
+        "7": 1
+      },
+      "difficulty": {
+        "add_count": {
+          "max": 4,
+          "mean": 2.5,
+          "median": 2.5,
+          "min": 0,
+          "n": 32
+        },
+        "answer_digits": {
+          "max": 2,
+          "mean": 1.5625,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "dependency_depth": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "literal_count": {
+          "max": 7,
+          "mean": 7,
+          "median": 7.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_abs_intermediate": {
+          "max": 35,
+          "mean": 17.71875,
+          "median": 16.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_abs_literal": {
+          "max": 12,
+          "mean": 10.875,
+          "median": 11.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_abs_operand": {
+          "max": 35,
+          "mean": 17.375,
+          "median": 16.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_count": {
+          "max": 1,
+          "mean": 0.4375,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "max_fanout": {
+          "max": 1,
+          "mean": 1,
+          "median": 1.0,
+          "min": 1,
+          "n": 32
+        },
+        "max_intermediate_digits": {
+          "max": 2,
+          "mean": 1.9375,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "mean_abs_intermediate": {
+          "max": 24.166666666666668,
+          "mean": 10.598958333333334,
+          "median": 9.0,
+          "min": 4.166666666666667,
+          "n": 32
+        },
+        "min_count": {
+          "max": 1,
+          "mean": 0.5625,
+          "median": 1.0,
+          "min": 0,
+          "n": 32
+        },
+        "multiply_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_answer": {
+          "max": 1,
+          "mean": 0.3125,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_intermediates": {
+          "max": 5,
+          "mean": 1.875,
+          "median": 2.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_operands": {
+          "max": 4,
+          "mean": 1.5625,
+          "median": 2.0,
+          "min": 0,
+          "n": 32
+        },
+        "node_count": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "reused_nodes": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "special_op_depth": {
+          "max": 6,
+          "mean": 3.5625,
+          "median": 4.0,
+          "min": 1,
+          "n": 32
+        },
+        "special_op_max_abs_operand": {
+          "max": 22,
+          "mean": 12.15625,
+          "median": 12.0,
+          "min": 3,
+          "n": 32
+        },
+        "special_op_position": {
+          "max": 5,
+          "mean": 2.5625,
+          "median": 3.0,
+          "min": 0,
+          "n": 32
+        },
+        "subtract_count": {
+          "max": 5,
+          "mean": 2.5,
+          "median": 2.5,
+          "min": 1,
+          "n": 32
+        },
+        "zero_intermediates": {
+          "max": 1,
+          "mean": 0.15625,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        }
+      },
+      "n": 32
+    },
+    "chain/multiplicative": {
+      "answer_frequencies": {
+        "-1": 1,
+        "-126": 1,
+        "-184": 1,
+        "-20": 1,
+        "-23": 1,
+        "-38": 1,
+        "-55": 1,
+        "-61": 1,
+        "-69": 1,
+        "-75": 1,
+        "-82": 1,
+        "-96": 1,
+        "107": 1,
+        "11": 1,
+        "119": 1,
+        "13": 1,
+        "137": 1,
+        "14": 1,
+        "16": 1,
+        "18": 1,
+        "28": 1,
+        "29": 1,
+        "40": 1,
+        "42": 1,
+        "52": 1,
+        "56": 1,
+        "6": 1,
+        "66": 1,
+        "7": 1,
+        "77": 1,
+        "85": 2
+      },
+      "difficulty": {
+        "add_count": {
+          "max": 5,
+          "mean": 2.5,
+          "median": 2.5,
+          "min": 0,
+          "n": 32
+        },
+        "answer_digits": {
+          "max": 3,
+          "mean": 2.0625,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "dependency_depth": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "literal_count": {
+          "max": 7,
+          "mean": 7,
+          "median": 7.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_abs_intermediate": {
+          "max": 184,
+          "mean": 62.15625,
+          "median": 56.0,
+          "min": 8,
+          "n": 32
+        },
+        "max_abs_literal": {
+          "max": 12,
+          "mean": 10.71875,
+          "median": 11.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_abs_operand": {
+          "max": 176,
+          "mean": 54.65625,
+          "median": 39.5,
+          "min": 8,
+          "n": 32
+        },
+        "max_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "max_fanout": {
+          "max": 1,
+          "mean": 1,
+          "median": 1.0,
+          "min": 1,
+          "n": 32
+        },
+        "max_intermediate_digits": {
+          "max": 3,
+          "mean": 2.15625,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "mean_abs_intermediate": {
+          "max": 118.5,
+          "mean": 39.828125,
+          "median": 29.083333333333336,
+          "min": 3.3333333333333335,
+          "n": 32
+        },
+        "min_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "multiply_count": {
+          "max": 1,
+          "mean": 1,
+          "median": 1.0,
+          "min": 1,
+          "n": 32
+        },
+        "negative_answer": {
+          "max": 1,
+          "mean": 0.375,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_intermediates": {
+          "max": 5,
+          "mean": 1.6875,
+          "median": 2.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_operands": {
+          "max": 4,
+          "mean": 1.3125,
+          "median": 1.0,
+          "min": 0,
+          "n": 32
+        },
+        "node_count": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "reused_nodes": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "special_op_depth": {
+          "max": 6,
+          "mean": 3.03125,
+          "median": 2.5,
+          "min": 1,
+          "n": 32
+        },
+        "special_op_max_abs_operand": {
+          "max": 28,
+          "mean": 11.125,
+          "median": 9.5,
+          "min": 1,
+          "n": 32
+        },
+        "special_op_position": {
+          "max": 5,
+          "mean": 2.03125,
+          "median": 1.5,
+          "min": 0,
+          "n": 32
+        },
+        "subtract_count": {
+          "max": 5,
+          "mean": 2.5,
+          "median": 2.5,
+          "min": 0,
+          "n": 32
+        },
+        "zero_intermediates": {
+          "max": 2,
+          "mean": 0.40625,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        }
+      },
+      "n": 32
+    },
+    "shared/additive": {
+      "answer_frequencies": {
+        "-1": 1,
+        "-16": 1,
+        "-18": 1,
+        "-30": 1,
+        "-7": 1,
+        "-9": 1,
+        "10": 3,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 2,
+        "15": 1,
+        "16": 1,
+        "19": 1,
+        "2": 2,
+        "23": 1,
+        "30": 1,
+        "37": 2,
+        "42": 1,
+        "48": 1,
+        "6": 3,
+        "8": 4
+      },
+      "difficulty": {
+        "add_count": {
+          "max": 5,
+          "mean": 3.25,
+          "median": 4.0,
+          "min": 1,
+          "n": 32
+        },
+        "answer_digits": {
+          "max": 2,
+          "mean": 1.625,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "dependency_depth": {
+          "max": 5,
+          "mean": 4.90625,
+          "median": 5.0,
+          "min": 4,
+          "n": 32
+        },
+        "literal_count": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "max_abs_intermediate": {
+          "max": 48,
+          "mean": 19.59375,
+          "median": 16.5,
+          "min": 8,
+          "n": 32
+        },
+        "max_abs_literal": {
+          "max": 12,
+          "mean": 10.15625,
+          "median": 11.0,
+          "min": 5,
+          "n": 32
+        },
+        "max_abs_operand": {
+          "max": 35,
+          "mean": 16.78125,
+          "median": 14.5,
+          "min": 7,
+          "n": 32
+        },
+        "max_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "max_fanout": {
+          "max": 2,
+          "mean": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 32
+        },
+        "max_intermediate_digits": {
+          "max": 2,
+          "mean": 1.90625,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "mean_abs_intermediate": {
+          "max": 25.333333333333332,
+          "mean": 11.052083333333334,
+          "median": 8.583333333333334,
+          "min": 4.5,
+          "n": 32
+        },
+        "min_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "multiply_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_answer": {
+          "max": 1,
+          "mean": 0.1875,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_intermediates": {
+          "max": 5,
+          "mean": 1.40625,
+          "median": 1.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_operands": {
+          "max": 5,
+          "mean": 1.4375,
+          "median": 1.0,
+          "min": 0,
+          "n": 32
+        },
+        "node_count": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "reused_nodes": {
+          "max": 1,
+          "mean": 1,
+          "median": 1.0,
+          "min": 1,
+          "n": 32
+        },
+        "subtract_count": {
+          "max": 5,
+          "mean": 2.75,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "zero_intermediates": {
+          "max": 1,
+          "mean": 0.125,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        }
+      },
+      "n": 32
+    },
+    "shared/multiplicative": {
+      "answer_frequencies": {
+        "-11": 1,
+        "-136": 1,
+        "-15": 1,
+        "-178": 1,
+        "-199": 1,
+        "-20": 1,
+        "-207": 1,
+        "-25": 1,
+        "-29": 1,
+        "-30": 1,
+        "-300": 1,
+        "-363": 1,
+        "-74": 1,
+        "-9": 1,
+        "-98": 1,
+        "1": 1,
+        "10": 1,
+        "137": 1,
+        "216": 1,
+        "269": 1,
+        "3": 1,
+        "33": 1,
+        "46": 1,
+        "5": 1,
+        "6": 1,
+        "66": 1,
+        "7": 1,
+        "75": 1,
+        "77": 1,
+        "78": 1,
+        "8": 1,
+        "9": 1
+      },
+      "difficulty": {
+        "add_count": {
+          "max": 4,
+          "mean": 2.375,
+          "median": 3.0,
+          "min": 0,
+          "n": 32
+        },
+        "answer_digits": {
+          "max": 3,
+          "mean": 2.03125,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "dependency_depth": {
+          "max": 5,
+          "mean": 4.84375,
+          "median": 5.0,
+          "min": 4,
+          "n": 32
+        },
+        "literal_count": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "max_abs_intermediate": {
+          "max": 363,
+          "mean": 90.625,
+          "median": 54.0,
+          "min": 7,
+          "n": 32
+        },
+        "max_abs_literal": {
+          "max": 12,
+          "mean": 10.96875,
+          "median": 12.0,
+          "min": 8,
+          "n": 32
+        },
+        "max_abs_operand": {
+          "max": 351,
+          "mean": 63.65625,
+          "median": 29.0,
+          "min": 8,
+          "n": 32
+        },
+        "max_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "max_fanout": {
+          "max": 2,
+          "mean": 2,
+          "median": 2.0,
+          "min": 2,
+          "n": 32
+        },
+        "max_intermediate_digits": {
+          "max": 3,
+          "mean": 2.21875,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "mean_abs_intermediate": {
+          "max": 131.33333333333334,
+          "mean": 35.505208333333336,
+          "median": 20.75,
+          "min": 2.5,
+          "n": 32
+        },
+        "min_count": {
+          "max": 0,
+          "mean": 0,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "multiply_count": {
+          "max": 1,
+          "mean": 1,
+          "median": 1.0,
+          "min": 1,
+          "n": 32
+        },
+        "negative_answer": {
+          "max": 1,
+          "mean": 0.46875,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_intermediates": {
+          "max": 5,
+          "mean": 1.75,
+          "median": 1.0,
+          "min": 0,
+          "n": 32
+        },
+        "negative_operands": {
+          "max": 6,
+          "mean": 1.53125,
+          "median": 1.0,
+          "min": 0,
+          "n": 32
+        },
+        "node_count": {
+          "max": 6,
+          "mean": 6,
+          "median": 6.0,
+          "min": 6,
+          "n": 32
+        },
+        "reused_nodes": {
+          "max": 1,
+          "mean": 1,
+          "median": 1.0,
+          "min": 1,
+          "n": 32
+        },
+        "special_op_depth": {
+          "max": 5,
+          "mean": 2.9375,
+          "median": 3.0,
+          "min": 1,
+          "n": 32
+        },
+        "special_op_max_abs_operand": {
+          "max": 27,
+          "mean": 11.6875,
+          "median": 11.0,
+          "min": 1,
+          "n": 32
+        },
+        "special_op_position": {
+          "max": 5,
+          "mean": 2.46875,
+          "median": 2.0,
+          "min": 0,
+          "n": 32
+        },
+        "subtract_count": {
+          "max": 5,
+          "mean": 2.625,
+          "median": 2.0,
+          "min": 1,
+          "n": 32
+        },
+        "zero_intermediates": {
+          "max": 3,
+          "mean": 0.40625,
+          "median": 0.0,
+          "min": 0,
+          "n": 32
+        }
+      },
+      "n": 32
+    }
+  },
+  "dataset_sha256": "bf6972ce95a876ab267d1cdf92f9705e131af0e7c9cd51d408477fde243aa9e3",
+  "excluded_files": {
+    "data/calibration/check_n4_integer.jsonl": "e18dde356d472d57167c51fc72b04fac7240290946b4dcdbdb62dd321eae8050",
+    "data/calibration/check_n6_compact.jsonl": "e5eecb5613b076f3f80ae1a20d1bda196a1819efc1584b2e138ae191b3d52070",
+    "data/calibration/check_n6_integer.jsonl": "a36f79858d6f3ca3b1dda07126f6504cb3300c0e60b713795609581ee210f451",
+    "data/calibration/screen_n4_integer.jsonl": "f7511c396903990e0857e01049455322fbee3e6ceaf30ec2fc380df1c1c3c4b6",
+    "data/calibration/screen_n4_p13.jsonl": "d36d4bccbf5646b2f1052b7c3ac2b5613306d9c7b6d2f454ab86ee02af331c0c",
+    "data/calibration/screen_n6_integer.jsonl": "d10899521ed7214c244b83cd99652cf717d9b20daa2d3729573b92f3290fe224",
+    "data/gate1/bank_b/train.jsonl": "ba12bef7e32b9c15697b3071731089489525898c03f8e8443ffb2ef2156f2e0f",
+    "data/gate1/discovery.jsonl": "35b531763ad88d5aa6835fe47576b44c31d8ccc1bd82c3a8667703b722bf9896",
+    "data/gate1/validation.jsonl": "47411e46e3f75b76526b17c0131a11a199cc084dd0e872752daddebe9d59a992",
+    "results/gate1/bank_b/pilot/pilot_data.jsonl": "ac13516ad997f2a632b46b3216ceb9a766cd53400d88078394fd386269cc398c"
+  },
+  "fixed_actions": [
+    "null",
+    "pooled_limited",
+    "pooled_full",
+    "pooled_total_matched",
+    "specialist_aggregation_additive",
+    "specialist_aggregation_conditional",
+    "specialist_chain_conditional",
+    "specialist_chain_multiplicative",
+    "specialist_shared_additive",
+    "specialist_shared_multiplicative",
+    "middle_mlp_0.75"
+  ],
+  "n": 192,
+  "order_seed": 84001,
+  "overlap_rows": {
+    "expression_key": 0,
+    "graph_key": 0,
+    "id": 0,
+    "template_key": 46
+  },
+  "prior_n": 2352,
+  "ridge_actions": {
+    "034cf1e15cef11a1616660ae64a981848d599601b2d5cfd9c226670235b9ec2c": "middle_mlp_0.75",
+    "03987b83496d18ae872abd6cc20f8702d10ec50ea6ed6d93cdc6193e04d9d39d": "late_mlp_0.75",
+    "05c2ced9c32bf079b799023840943897f6b03bcd6bb56b1fbf836422b487516a": "middle_mlp_0.75",
+    "1041670227410edab3b764243f9b0730edd6779011187c9ff988494939b68eb4": "middle_mlp_0.75",
+    "107464d2b6c5b2031d8e17dee33bd8208b743aec4598cfbaca2d829415694eb3": "early_mlp_0.75",
+    "10dd3e50b76b6f62fe1dea2dfde4855e93539a6aeb07f3c5d069b8577bcecf4f": "late_mlp_0.75",
+    "10fcc0ed2381769c180c9df25e775d7e3966c5c2546cdbdbd4de0f8251cf96a4": "middle_attention_1.25",
+    "12cb3219760386b8f7d73b94410fe8ef645824334db0b6a04b0991a0511b7796": "late_attention_1.25",
+    "13bce9fe1eed4a2faaa329271130c9fbcc1091db5475d55babd0a51cbc2638a2": "null",
+    "14031ec21b3b8e50a2dd27b653e6435c75fb4fd7b837ffbd523b865eca73917c": "middle_attention_0.90",
+    "1556d6ea78c53bc0219836a1fec6bcedabdfade667203bac8268130ec8fa1d2f": "middle_mlp_0.75",
+    "15b118a868637e5cbee9173030c63ebe336ea149ffdcc54793a00efd0c58f564": "null",
+    "166dd3af10db5a98963e92791fcfc4b66154f79a39b3ce61fc451eb8db852eeb": "middle_mlp_0.75",
+    "171ca4756b6ca56edd888fc3141886a651c32ed349e1b8f951b2a58a5d03e1b5": "late_mlp_0.75",
+    "1acb1c987f30a3f928801bad3d2c65394b8af40e2b69f11acb4c7aba5d972f4b": "middle_mlp_0.75",
+    "1b544f739d7c5aba81c342e96cfb77c7ec87934e9319e57da638b792b7cb2917": "late_attention_1.25",
+    "1bca485ce24734712fed6dc5a60a4783cde0b70c512eafcfc9b602a33b36bbb1": "early_mlp_0.75",
+    "1cc021e14498807e2a1461732173eac1bae8a7f51f7f46e0ecd07c475314c1be": "middle_mlp_0.75",
+    "1e208a7f6f9e7c28e724715ac0a0794caefb29225ac8f00085047843d5e2cb7f": "middle_attention_1.10",
+    "1e84196e431dd2e15fc85c35488880459c2b0788a7259a413506e42293e17cdc": "middle_attention_1.10",
+    "1f2582abd707f7873c4d9d8dd1bfac36e622705d3b70f7977a94c229d5d88182": "early_mlp_1.10",
+    "1f31f0b69a8afc210b5e2951bce53c4bb6dbfd2c6e334ea79250462e45e74e51": "early_mlp_0.90",
+    "1fa1c94d5be7a19de29d78b42c6171c9979ea747833a2f9f337fade33c5d474b": "early_mlp_0.90",
+    "225c4478f484dc775d2192599f3adef05dc5c5226ee613b6ee5cbf216e68a5c5": "early_mlp_0.90",
+    "2424f7e6a7ffce6dbce81370603ad7996e4e75553a2f26da50cc2749cbb8c412": "early_mlp_1.10",
+    "24df61601a4823788556dee88993d4fcb1f64752e017409cbc63d07f9a7d031c": "late_attention_1.25",
+    "25af1c85605d6d038f2e9eec661273501869b9b73a2ed00bec916519e89d2292": "late_mlp_0.75",
+    "26b541eba3db7585f70bbc974fba343282436ed23be54b028db49ec3f69fae86": "early_mlp_0.75",
+    "2b106bb7f0cbea27d6406e49d521378ba4bb4d82502c70b6129e1f4093f67b15": "middle_mlp_0.75",
+    "2b4c861582ef4c6fb86f3d29d9b5a0f961fc9c25333d877e92a1c914a2bfb63d": "middle_mlp_0.75",
+    "2d970b1025e907b5a9401e98c0fcf2e00221c5f4e60ac1108c8b0dd341dcf8f2": "middle_mlp_0.75",
+    "2ee553e9c7baa72ddf383ff12eb110ffc4e0b30633979f85c49748541bb066d5": "late_mlp_0.75",
+    "2f2c8be8470445b4a31dec1b4c98caf7df6dc65f3019cab765f7b640ad10cff7": "early_mlp_1.25",
+    "2fb8c178855713416e8afca67ce97734d70b6f54f20b8f7da932f35de727b6c6": "middle_mlp_0.75",
+    "307e3af30f64f368aed139eb50487e12b9b469b3ea2a3ff88c750c92065f0ea7": "null",
+    "329de9610732ebb89b7759ceeeaafea5e21dd6d5eb28dd7ff8e539c5cf219f14": "middle_mlp_0.90",
+    "32bca0f118ae7f50bc55ae541d883a5d2f091a44b8856e7ba2b37a4a002dbb48": "late_mlp_0.75",
+    "3430c4bce40a230f0ad452a537f1e1cef10b24f0275322acbea12e499f29209d": "early_mlp_0.75",
+    "37b05577be7895e42f957c1ecc363c4696bb21ef3c41e8edca4f64b28c516596": "middle_mlp_0.75",
+    "3850b650a8dd2747337bea8360d226a653f110dc1574cdf71307bb5219b1a3a3": "middle_mlp_0.75",
+    "3904aec70d8182701af80081e7fa97ec78f48809f355ac121ebbfda68b18d042": "middle_mlp_0.90",
+    "3bad983f3ca037490a634ddf08ef2a176fd151989438afbce6adfe5ab2a75780": "early_mlp_0.90",
+    "3ce665d3184556aef4c0a4fe0fa78c911cc4af59c6a726d3903628c25ebb65ae": "middle_mlp_0.75",
+    "3ea6d1ae1eaf8b998c372b26c13f0d66b5741a972ef18465c6da2c768b949758": "middle_mlp_0.75",
+    "3ed9f7fce669ab40ff4700ff41f12ad06e7ff6398f85a278a8b82809b9c59e0b": "early_attention_1.25",
+    "3ee2ff435092b4553ccd913da5eefb120740828633ab9a7bf076c865e36ec267": "middle_mlp_0.75",
+    "3fd591a6ea08fe9c3b14baf5b82a3fcc54771d0d2bb316c6d2bbe2406a5ddfbf": "middle_mlp_0.75",
+    "43b3ce0093bc89312c1d3aa1fbc089a63c28a6297963e175b6621aa97ced9e47": "early_mlp_0.75",
+    "43d73262ba4fc3dc7d8ddac32f1c804668698840dfb33ee509cbc441e4789598": "middle_mlp_0.75",
+    "48229497b5c7f3c0f170e327fe185cef74678e89240ef82edcbfd6b5809cdc57": "middle_mlp_0.75",
+    "49e433a017576373c0e71b45f78ba8f19ce83140c6af4bde4395a1ce1eeb095e": "early_mlp_0.75",
+    "4cba234345f796731fb2fe83d2c2fd3b27807e960b69b25390700061435744cd": "middle_mlp_0.75",
+    "4e7123b3669fb85cc73b777a62f93c643b52dc1ba1be3cefafb523eb9b30742b": "early_mlp_0.75",
+    "4f350de146800d63ba23b479ccf5988cae328b87612ab721a9f3768d18e0d5ef": "middle_mlp_0.75",
+    "4fd7249e0b858c1af2940457f37617714e93075cedda9766e2974580dc84b50f": "late_attention_1.25",
+    "525fbb5604909fc74b6f150e267b15b7504bfe2622f25c4803982e669cde580d": "middle_mlp_0.75",
+    "52bbb0b3283a48425c09b25e6229d6c7364c5da0462ee78a7f3c989210208a83": "early_mlp_0.75",
+    "566914166f99febd147030ccbb284676615c750750c4a437366e25dcce3db129": "middle_attention_1.25",
+    "56fae62d8e993bb0e67c92a05f3813d9d9e91da27af463205a17a446715c8c61": "middle_mlp_0.75",
+    "584e4a4518499ef848d5e1a016ef39101563b565470b81e15f6fff9b54a9c125": "middle_mlp_0.75",
+    "5a0f7cc9a62c7e69ea184921625a4faee2a0a39b9f354c224875a125827e2d6f": "early_mlp_0.75",
+    "5aad99f58dedae76177d492a542ddbf4569b3294401e4a8889889eac12b4bdf2": "late_mlp_0.90",
+    "5ba453da3341f83fb559098ca78770f00c26e26bedcc88b820c50c202d611a07": "early_mlp_0.75",
+    "5c3ca66bf3060bec30d53eee55c6c0e699daeba292f3c269812988077b4a781f": "null",
+    "5f1f4298f69457d38cbe211e0f7f0880ec84634bb5b0620d61d78ced72e6d2d4": "middle_mlp_0.75",
+    "5f4a31836c86d6cad401542e66750b9c84d6c34835adc2cbc09d90f76d523000": "early_mlp_0.75",
+    "5fe4970cd02f2ea3b1c6be37307d849051952bae984ca20cc8997a29ce0fff1d": "early_mlp_0.75",
+    "606c42eae2ec95e9fc561de4241b5b6dc203cc3193ab07408bb6d1accebd24ee": "middle_mlp_0.75",
+    "62202e5e22c57d1419ca33001cc4a2b30b0df7b5d37b41b466e8d146990eb4bd": "middle_mlp_0.75",
+    "6284f2aa10ce121ba6bb38ba4c4afcd731b6b8f2cd2d16a91d43f8d3faff1a83": "late_attention_1.25",
+    "6335b3902dd35be12a465e214426c0b3777a1ea8e61047de976f46ed6a70a53b": "late_attention_1.25",
+    "634767c11fdd20ac235615e7ba56389b0293a230474d46e1825c71cda3a7c4a0": "early_mlp_0.75",
+    "6551db813285e29f0b5c4d0968bd21b9ebb61bd31d4e5dc3d107b280e6f138da": "middle_mlp_0.75",
+    "66d8adf04e955e8845af1b27cfa669fd54800e16a7649b462a70c19dd59d6755": "middle_mlp_0.75",
+    "673b9c86053bd509f0e93f0a5af79672c902c67d4b00d880fbbe10b999b92749": "early_mlp_0.75",
+    "673d8089fa933b505212c58cbd3650c3ce383ea608657e1691e3b1c3d19165bc": "null",
+    "68a1636cfb6a6770eb1d1e0b88010036d613ef3dd55344caa3380025c5ab9b4b": "early_mlp_0.75",
+    "698161a2ffdb438db68de5a6fd802e21f538c4a1231f0d469abd0960518f7de6": "middle_mlp_0.75",
+    "6b126046667be94a9547ae5a5b3efe66bfc15b7d76d0d189b54b00ae28eae936": "early_mlp_0.75",
+    "6eb2f031718aacba214e4bbd1fa1d8d7354361e4d6155ba3ebad33b1baacc341": "late_attention_1.25",
+    "6f2425971757334c31a769a99b02b61c69b4e849b6b4725fbee8194327defeeb": "middle_mlp_0.75",
+    "70179bba062dccafe8de3ca619038a6e786c5f7df3107b7b4530ead6e42665fe": "early_mlp_0.75",
+    "7094f71e92ee45d92a20ea41a96cb6c287670703dd4ab253606bf97d2a42d86c": "middle_mlp_0.75",
+    "735566eba4aab609ae7ea034481c511b020cc11c9eac773b934273ea3c5e2c5f": "middle_mlp_0.75",
+    "736a16856adfab3d69d6964f5e5274e59ffa350cca17ca592c5658232a61cba0": "early_mlp_0.90",
+    "738ef9d548542b6e85ca12210eb57065b41cbf73bf143b1d6520bedbc22f57e0": "middle_mlp_0.75",
+    "739b1fb683f9952c5ac9380db27c9268444879b4581aa0604ee745fd475c1824": "middle_attention_1.25",
+    "744fd6815492e61a708190b9e43c8710ecaf0d341648b5623b8478f8e91cb47b": "middle_attention_1.25",
+    "761d53d695c427fcf0501b132a1d3154012f60b6fccfe4ca2f83e0cd8c3d35b1": "early_mlp_0.90",
+    "79f74211e2da2fcb03799180ccfc2b74be67d4a57532343c4aba8aac073a5fc9": "middle_mlp_0.75",
+    "7be364717ad671b8062d745647ce73613eb7abb2b8d2c65d1424d799b39bfef6": "early_mlp_0.75",
+    "7d03d085158584a72d4287c1c59951d187e7eaec17374f403525d21753d78ef5": "early_mlp_0.75",
+    "7ed30349c1e777148efa14e2bacd1bb42a58e0cbd34ab202e38602f481118120": "late_mlp_0.75",
+    "8135f86708d27a1280159396d2b80a1c8e3944037f4f6ad1fb1c536285148620": "late_mlp_0.75",
+    "81f735bc938ee9ca51981c70306a30fc908bcc445cd2d8764bfad8edefbb647c": "early_mlp_0.75",
+    "82abdc4e78da92bb39fe103b33a9896c6816b883a1766f6327fe3867c3079dc7": "late_mlp_0.75",
+    "82ce738ad55db48024a2122725b9cc5a7ef78e86f0350defbcd26bec62820274": "null",
+    "8456b2611336fb26e3c70dc4b894bfdf8b05a5414937dc8805b4547a17c2cfd0": "middle_mlp_0.75",
+    "8feb964d005773c2bafd2bb00688b324b502a8c663e0778d396378687dbaf704": "null",
+    "9053585fced49a38f40d05ff60f69aeea8b23375870269611ba418c128c1eabf": "early_mlp_0.75",
+    "9104a0546c32f0d33164653b03f0e5f6d73c139b51ed42719eb07b356d74873e": "early_mlp_0.75",
+    "91130209a4b90d4f09adab314c62cd249e0ac694de73d9db258ae89d884ebdba": "null",
+    "924d05face8ad1377d56bb300fa0e561997fa80a55e9a196dab3237be604725a": "middle_mlp_0.75",
+    "925c4f79d26af33b5aabc3ad3bc5f86f664b8d681df42819c0e46489170cb4d4": "early_attention_1.10",
+    "92b99e6c5fa442056a8491210f4bf062444475b7fabc3345aad2d94925edc16b": "late_mlp_0.75",
+    "92faa66d51473064b2789b2fa7c776665851b8cf991c4490a67ad35ca3816a86": "early_mlp_0.90",
+    "93323e862ae52f5c96ec16f38b57f5028e57ce990fe343ff603b115fe8aec41d": "early_mlp_0.75",
+    "93b0f6a00bbf9707080e0e524855e2b7e39a0652a7ae8917f8c30e530e0e2744": "late_attention_1.25",
+    "950ec1555d1d6b27b723fa35a2725346b109811187dab3486c10fe73052f4a1e": "middle_attention_1.25",
+    "95c80e0bf54e4f24fb75872b996864c31e5ad2f283d68515e88932fc7389b65b": "late_attention_1.25",
+    "96be31a8e83938317561314969dd4cb31d3e3d4efc33cdc751741984067b83b2": "late_attention_1.10",
+    "979d22cbf908208599ab1a2a7e4eaef37217e60053288e6e32612a6e8e7bb268": "middle_attention_1.10",
+    "99c408faa0c00a8997057b621dd31e0198b70920ec941fe90e4ad6efbd6a7368": "middle_mlp_0.75",
+    "9acddc5606eabfe03582301dd322a41a607236f4d04b183ac15f039dfc70a5ba": "early_mlp_0.75",
+    "9ae53fde6fd432272cc525266d1ee8414221d687052830b8b008b946b0dc89ad": "middle_mlp_0.75",
+    "a1570dda9a764d8e7177f00731c191359df33f08ed2b71663a5f4bdf84f28340": "middle_mlp_0.75",
+    "a1d29f2b5aeef38ff284989f10620bf71bd7d0e0365cd6425cf445aadbb65a12": "middle_mlp_0.75",
+    "a25ce9bb482351347c2fe2639fb40809b8006c8427d84d742fc90da7828fe724": "late_mlp_0.75",
+    "a56168cab5bf99b797c68d0ebd129217fc3eefbb7b653205c62fa257641a4567": "late_attention_1.25",
+    "a5b0e87d5538e475ec9b97a400100925da771f4b052ca3fcd66f1807f026980e": "middle_mlp_0.75",
+    "a6be7bbec5e3c218de7354445acd9b9e4cdcc87644ce0d6723c83b015d672c4d": "early_attention_1.10",
+    "a703c75550fa8f455babec48ad8477f20910e919d01dc49bdef75e41b581f67d": "middle_mlp_0.75",
+    "a9b814385cde6bf9746e4e4fd12f7b5429953f3d893ef1b70fc2631a34f54f38": "middle_mlp_0.75",
+    "aba5fdadbf1616c9b7cb8b5e886504e59c492cb2fb61815624c5d9ef3de6ba9f": "null",
+    "ac1451b6a2270901f70ffa6ab7ee270aaa5ba000b84427034141ca85dfa8a477": "middle_mlp_0.75",
+    "ac264541bf2a6be775c800f94398c824390ea34c59523916b437434cb8dbe477": "null",
+    "adc03896829828abbc037d9112532f84ae9ee477fed29b9e19f8d127d5c93835": "middle_mlp_0.75",
+    "b03de9b9eb7a619a1b532d254d0d89aaaaf88f4ac51fa7125ae8733d747cb6eb": "early_mlp_1.10",
+    "b221938d5b994ecd26d4bc277d086b5a4a37b46d522665f93423c2c8a320d451": "null",
+    "b27243678bf68c865c40c778e3ee9b4c90107a5c9d98126e09c649b901a98fb9": "middle_mlp_0.75",
+    "b2a588cf22bc707ef794b3ce8a01fd813df0269174ec6505bff2afed5901cfd1": "late_attention_1.25",
+    "b4de5f37b1786870cbadb9e621d8a8816e1a28542740478539aec8e7964cc472": "late_mlp_0.75",
+    "b5161decc39854efc9f846970e69e7a8b8fba5a9798f47b053b69dada713cab5": "late_attention_1.25",
+    "b540bd12a339863f131dd5f4e42830cdcb24866412e6273af355b154fa27e30a": "middle_mlp_0.75",
+    "b67461c04ddf8fd30536cc539da0175af008e3b1fa5ca084d7bcb3a198ae5ccd": "late_mlp_0.75",
+    "b7125ddd76c12415f8914f2dee5cf823ab28d9f26e270f2e32191eb8f51cabbc": "early_mlp_0.75",
+    "b793f4a3ea3caee5d630b14cff5069ba9435ccb6fb9f18ddbb1385fee4a7920e": "middle_mlp_0.75",
+    "b89dbd932c9bf2ac98891f511ec09b728039d65d085ee65cec4e3bf41b4ff4fc": "late_attention_1.25",
+    "b90c433e1b5be016d9f1bff974d50f7ce52ea6e09ebe00cda30934ff5bb2b90d": "middle_mlp_0.75",
+    "bc049b43536e467a6066a5b61ec8e6c3d464221c244add6cf2ecaa325b9fa9c5": "null",
+    "bc439a0948aff60d9c37c14fa82144f26c6e495f2a95d9e253d12b3d8bbe8342": "middle_mlp_0.75",
+    "bc8014e1013a54d5e1261825dcdff0e2f996cee1b941202cd8d38607ef4e5f4c": "middle_attention_1.10",
+    "bd887e5b133fd87bdec652388a3208d68d322b17e93b6a9b3b0c5f760fe8f76b": "late_attention_1.10",
+    "bf9511ecd0150e317be30ad21379300b06f1a428777cc919fd3a090bfb79d522": "late_attention_1.25",
+    "c0c15b16c6eaed5873d47dfef4647151cfe2611a76c3480eeb3ec78a958688d1": "late_attention_1.25",
+    "c0d3de2071b4414b4393444aa478481506f655ae403386c2c17e1d186c78fb82": "null",
+    "c1fd1e3a5e22c1573f26eadf47d80841fe2f530d68fabe36ae66a96604d6e34a": "early_mlp_0.75",
+    "c23e9999bacc614fab3d6f2d35bd58e067ac275ebb66c11dcfb6210705ff8a83": "middle_attention_0.90",
+    "c41f0c6fe99199b077ad0d60073ffe6b2aea233a90a9b7ccc4c0715dd58182d0": "early_mlp_1.25",
+    "c480855f5f79256da4112e45a3d4698ba29720e9e89b1e9ed58aba46c27ab179": "middle_attention_1.25",
+    "c5d318718718aa2b6f8eb8749d9b42929dff6f162ba57ec046525c40174fe4b7": "late_mlp_0.75",
+    "c77e6f21e53580c767e274ec013dd78eed2f75b37d8c63e4a1d9c6bf57c482d1": "middle_mlp_0.90",
+    "c8a8f908708a292bd28522a13b4cc2fac31904445fb814c3249edc6019981456": "middle_mlp_0.75",
+    "c8b8d6f28e650e49c37d9619915c4e0b198cc0b365b2adbed9007468094afb2c": "middle_mlp_0.75",
+    "cab98c0abe68f47ef21390f7e7c8e6e7a83104b8bc051289baf8b636dd21c6bc": "early_mlp_1.10",
+    "cb24e30dc0835f46bea0cf2788ca1a9d140d8e92fd242e284dc8eaf152687f5f": "late_mlp_0.90",
+    "cc7a6488dd6299e4fee583ca222bd231965820d9f19aeb1efaa8a92c140b35bb": "late_mlp_0.75",
+    "cd569217731e871b080b9d8b401f971689ac929fb26b05a1a983265cc679e861": "null",
+    "cdfab62941ab4e4735539f5821b1669ecdf43157ecdeadb48af0becfaad50154": "early_mlp_0.75",
+    "ce50ac13f3c8e274b924fe37e167c0d1b0d07a19e540d797a9829deff8707253": "middle_mlp_0.75",
+    "cf6007ec11b86cc9f16a3e29e83450f11ae44fa29a1b01aaae64ac4f6999e667": "early_attention_0.90",
+    "d02997372bede5f6b7c2c9537f194ca2bc7747e5f214023b93af9074c3ccd969": "middle_attention_1.10",
+    "d099ff6dd4678490e1e20c17029910e1c0b9c194baa3f7fcdc9463af8d638b06": "middle_attention_1.10",
+    "d50f10ae3b93a87080a6c1ab44ca72a068c84780a3df4785db6d4b6645c87e34": "late_mlp_0.75",
+    "d6b995955d65c39f185f90c8dccecb368478a1e5b2355188e1b9a4dd0b94fdc2": "late_attention_1.10",
+    "d973e49d6f197c071d5c53ac796fd6b4f57f6d73b1d3b0d9fc5695fc59262ae4": "late_mlp_0.75",
+    "d9a3a7616c1f6890136acb7bf61ef6742808c4d7c844d26a0031eaaa356ae9a6": "early_mlp_0.75",
+    "da096a048bff88ffaa3d7ca88ac1719d51d64d79b81358856846baa050412242": "early_attention_1.10",
+    "da8916b9e8b441989acbe5d113d1548b5adb70895f6b15ac352acd2855a3a773": "null",
+    "db65c1673f9d769ea047cc30a5fbdd8a74f97273deb3defa223f39a04a53300d": "null",
+    "e133331e1e8a2450d07f9175055f43010a80b6688795b9e69df543105e562e9c": "late_mlp_0.75",
+    "e1973012705423410e37b6f73db7978adaf53be81afd3b869c4bd81da13fd95e": "early_mlp_0.75",
+    "e1c182c9f3cbf62abca51f49ecfa942b76152c3ddf0a6221534b39a79a9f373f": "early_mlp_1.25",
+    "e2db70e31423b9f162c94216059e18830228b906b9bbc55647e17319f36efaf0": "middle_attention_0.90",
+    "e332e46a637cd0afe1ae983215a2159d064a6fbdc0e1b8605e2044ecfc7e16ed": "early_mlp_0.90",
+    "e5bc4bc17d5aea6613b10f98b7595c9b9975e994a4cc2d46f401196729b68940": "middle_mlp_0.75",
+    "e6973bd638a9a5f7fa39f5092e0594c6ad1cc198bd36fed08524cff007b85d50": "late_attention_1.25",
+    "e76ad910d47cce4719a1cd5086cb63b71cb452a05087ee260fe94a03885f0bae": "middle_mlp_0.75",
+    "e85643f9fc0c9b8226d73eeff1e32ebe9e420c7076c3e17191cca5dd8327c722": "middle_mlp_0.75",
+    "e9dee26d6881ae2a615246897f226e105a7ada513b77f4a3d866a8873bd856ce": "middle_mlp_0.75",
+    "ea778ddc2f9d3a720808255da6108b7039279ba304c9d01c8e98265697c724e2": "late_mlp_0.75",
+    "eae8516cfbbfd9e79704c02f7786763d3fc1d1775445ba39a02d5b2fe78220e6": "early_mlp_0.75",
+    "f1869d89aac477d8102a683728c688388d5201bff0282aa02ea3c6dca2088a3f": "early_mlp_0.75",
+    "f5fd3a7cab19b05c7bcfc2b76b6c90afe418ee3d2c2368fa513a1f8d50c1c4f7": "middle_mlp_0.75",
+    "f7aee7852594f6cc468aba7414b2492b7470d21cee3252e7fbcc7d246111e021": "late_mlp_0.90",
+    "f845f098d7f88ed92fec6ff516cf496fe8641edeb6c810a0148848e2b715b8a2": "middle_mlp_0.75",
+    "f8a4616097eb9dbc5354fa56ae13db0f0cbabd66c8b5b434d85200d06109404e": "early_mlp_0.90",
+    "f8d550844733495733fa28821e61de71a7b7b985f33aa74c693909db4d43649e": "middle_mlp_0.75",
+    "fb3892447f8dc42ea71aeff041451b0adcb7784e73dbd7310943dcaac355dbea": "null",
+    "fb3e43be6f0f74149bed2b3dd88c358aaaa390cf53fdfde5f97dcb8c4fa96734": "late_mlp_0.75",
+    "fdbea20ed9ba23e57c531585212ad913e433c3c2671a296605f04268c8f0a54b": "middle_attention_1.25",
+    "ff0bb32f89374b76e76520671cfb3d5bc07c3444b50734c0bbbb2051dbfab16a": "late_attention_1.10"
+  },
+  "seed": 430001,
+  "source_sha256": {
+    "data/calibration/check_n4_integer.jsonl": "e18dde356d472d57167c51fc72b04fac7240290946b4dcdbdb62dd321eae8050",
+    "data/calibration/check_n6_compact.jsonl": "e5eecb5613b076f3f80ae1a20d1bda196a1819efc1584b2e138ae191b3d52070",
+    "data/calibration/check_n6_integer.jsonl": "a36f79858d6f3ca3b1dda07126f6504cb3300c0e60b713795609581ee210f451",
+    "data/calibration/screen_n4_integer.jsonl": "f7511c396903990e0857e01049455322fbee3e6ceaf30ec2fc380df1c1c3c4b6",
+    "data/calibration/screen_n4_p13.jsonl": "d36d4bccbf5646b2f1052b7c3ac2b5613306d9c7b6d2f454ab86ee02af331c0c",
+    "data/calibration/screen_n6_integer.jsonl": "d10899521ed7214c244b83cd99652cf717d9b20daa2d3729573b92f3290fe224",
+    "data/gate1/bank_b/train.audit.json": "7a5a08a651b54ec8030fbf01d95fd23ec570de6dfc5bcaa77ddd5782258d7717",
+    "data/gate1/bank_b/train.jsonl": "ba12bef7e32b9c15697b3071731089489525898c03f8e8443ffb2ef2156f2e0f",
+    "data/gate1/bank_b/training_plan.json": "ae4057dc6854e15be773e90f48280e0f7c7bd84684318fbee6a56b79b2ef750b",
+    "data/gate1/discovery.jsonl": "35b531763ad88d5aa6835fe47576b44c31d8ccc1bd82c3a8667703b722bf9896",
+    "data/gate1/validation.jsonl": "47411e46e3f75b76526b17c0131a11a199cc084dd0e872752daddebe9d59a992",
+    "docs/gate1_bank_b_evaluation.md": "3ffd6ce7b11bb2ac008a6557621552503a89559f9d289850d44e52b2b2c6746c",
+    "results/gate0/hardening/smol17_preflight.json": "378a94dc3ad51dd820cd60fea5802191582f3c89f014bb34577713291e4ce184",
+    "results/gate1/bank_b/pilot/pilot_data.jsonl": "ac13516ad997f2a632b46b3216ceb9a766cd53400d88078394fd386269cc398c",
+    "results/gate1/bank_b/pilot/pilot_report.json": "986af3cf4a4600e9e948fe8345776a88fcd3d66245bc06abe0de25083c39c4cd",
+    "results/gate1/bank_b/training/budget.json": "bc4b215ba5d6bf5366c823a100afe537bcbb33e9593e4931f1d311f1f2ab5abc",
+    "results/gate1/bank_b/training/pooled_full/adapter.safetensors": "f7271e51f55fdd2e9395c982ac424e5edf900419606ada204dd85272e3e1df96",
+    "results/gate1/bank_b/training/pooled_full/report.json": "52934b1ac211be1d31770c0681d5e44aa4449a7005fd876ec355e855942f321d",
+    "results/gate1/bank_b/training/pooled_limited/adapter.safetensors": "9ca5586b96d3ff6ceb9228f68f8ea72e288fc7ec162907e61c07159641edb626",
+    "results/gate1/bank_b/training/pooled_limited/report.json": "2d60a53e022a88673184188e39c0d39365a869e86798c76b649e238f32a7b3f8",
+    "results/gate1/bank_b/training/pooled_total_matched/adapter.safetensors": "f87e93e3e05e5981e082795c865552c90efcf6db4fae03c3ec69ea3ea96717c6",
+    "results/gate1/bank_b/training/pooled_total_matched/report.json": "abed1af5a4e592a2d243c9ce82b418c61164a0932045d90f98501ac469d7e352",
+    "results/gate1/bank_b/training/specialist_aggregation_additive/adapter.safetensors": "ab2824b7982e18e031ecd16281447425a0018d8cb7bd63bbb32385830146eac2",
+    "results/gate1/bank_b/training/specialist_aggregation_additive/report.json": "e2835801061c093ff3a4988ba8dc041d5f055da18b7c6b9a4cf236aa94f44743",
+    "results/gate1/bank_b/training/specialist_aggregation_conditional/adapter.safetensors": "d32c9920d2ef788710e34db56da05b382e0a2e176c0086a59c9ca29547f8695e",
+    "results/gate1/bank_b/training/specialist_aggregation_conditional/report.json": "cb90772da1c8b4e939bb780778edca76fa58c08a72fcf4a7ee50790a37027854",
+    "results/gate1/bank_b/training/specialist_chain_conditional/adapter.safetensors": "3e2a9bb6f58cb09faf3ca1a65a4b856c34f092339539f744b25d4ce3685cf802",
+    "results/gate1/bank_b/training/specialist_chain_conditional/report.json": "b94417533db0c3d002ff613b171637863ad43dec1ec7021f4c9ec59fff345c8a",
+    "results/gate1/bank_b/training/specialist_chain_multiplicative/adapter.safetensors": "a753bfd38378c5ed26861af693246072a687d4b283fcbea7cfaedf478e133adc",
+    "results/gate1/bank_b/training/specialist_chain_multiplicative/report.json": "1936a2eb52c0222e1a4aa44a31eb5390e5cc83b3d0007df2d275c628c3d418fd",
+    "results/gate1/bank_b/training/specialist_shared_additive/adapter.safetensors": "4f316f56ffdd3d79c70128707f8b1e48ae32ebe6df66fac067055d668a057da3",
+    "results/gate1/bank_b/training/specialist_shared_additive/report.json": "966c0cb326c19f5781a1a6aa3c6fecec254077dfd106a40252248f381a4c9ef9",
+    "results/gate1/bank_b/training/specialist_shared_multiplicative/adapter.safetensors": "70f9a5ebb972dafefacad0ff9c88c162a3cb063dbf4fa52c79241dfc12df0018",
+    "results/gate1/bank_b/training/specialist_shared_multiplicative/report.json": "6e1d5496dd71868ac51061bef80464986bc9b1b322e92f6bc8b29eb75d534fb8",
+    "results/gate1/bank_b/training/training_summary.json": "2581756461634d65e2753bc533e44ba8adb7d577554d9792e344f1d8a90ee06d",
+    "results/gate1/smol17_structural_refinement.json": "8c3dd6916be81cd82b88de49da3b8dccfcca5c1150f3473d8537a6b7630309ee",
+    "scripts/gate1_structure_refinement.py": "c05b1a408f8c9f9b01f165b187581000e1cd7f986eb755749242e035c1acd32e",
+    "src/hypernetwork_plus/bank_b_evaluate.py": "2dcdd5b923c15e2fdfbb92992706e66b9ca6f04d82426ce52c5247154927205c",
+    "src/hypernetwork_plus/gate1_policies.py": "2bf59a9bf5168a13021557e5f3ffed387aaefc0c6c0fa46843ab8c55b974f318",
+    "src/hypernetwork_plus/gate1_validation.py": "54cf75255f1dcf23c1e69c6ba0159bfc72d64850631df38dd0d5e5bb5d28e825",
+    "src/hypernetwork_plus/gate1_validation_analysis.py": "d38a1f0a03961db5e327d5269816c2f034b9a69a40b88ab2286bce044b4296c5",
+    "tests/test_bank_b_evaluate.py": "2f4647b75c8b4252cc9c9e484b61e4d00239339a52c3d6aab25d89351ac8a955"
+  },
+  "stage": "bank_b_development",
+  "training_plan_sha256": "31b3abcedfb5da1221ad3bbacfcd8196794078ec4fe72bd9ea8f62f1844b7885",
+  "version": "bank-b2-dev-v1",
+  "within_duplicate_rows": {
+    "expression_key": 0,
+    "graph_key": 0,
+    "id": 0,
+    "template_key": 1
+  }
+}

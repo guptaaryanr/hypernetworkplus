@@ -1,0 +1,60 @@
+Hypernetwork+
+Copyright 2026 Aryan Gupta
+
+The Apache License, Version 2.0 (LICENSE) applies to the original Hypernetwork+
+research software (src/, scripts/, tests/, and original software configuration),
+subject to any existing file-specific third-party notices. It does not grant
+rights in third-party foundation models, generated model outputs, private
+conversation exports, trained checkpoint files, external papers, or other
+materials not owned by the licensor. See DATA_AND_REPORT_LICENSE.md for the separate CC BY 4.0 license grant
+covering only original data and reports within the author's rights.
+
+UPSTREAM MODELS (not original Hypernetwork+ software)
+
+The campaign used the following externally distributed models. Their names,
+revision pins, attribution and any applicable license conditions must be
+preserved. No complete foundation-model weights are included in the public release. The listed source URLs point to the exact frozen revisions.
+
+HuggingFaceTB/SmolLM2-1.7B-Instruct
+  Revision: 31b70e2e869a7173562077fd711b654946d38674
+  https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct/tree/31b70e2e869a7173562077fd711b654946d38674
+  Upstream model card identifies Apache-2.0.
+  Model paper: https://arxiv.org/abs/2502.02737
+
+Qwen/Qwen2.5-0.5B-Instruct
+  Revision: 7ae557604adf67be50417f59c2c2f167def9a775
+  https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/tree/7ae557604adf67be50417f59c2c2f167def9a775
+  Upstream model card identifies Apache-2.0.
+
+Qwen/Qwen2.5-1.5B-Instruct
+  Revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+  https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/tree/989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+  Upstream model card identifies Apache-2.0.
+  Qwen2.5 report: https://arxiv.org/abs/2412.15115
+
+Qwen/Qwen2.5-Math-1.5B-Instruct
+  Revision: aafeb0fc6f22cbf0eaeed126eff8be45b0360a35
+  https://huggingface.co/Qwen/Qwen2.5-Math-1.5B-Instruct/tree/aafeb0fc6f22cbf0eaeed126eff8be45b0360a35
+  Upstream model card identifies Apache-2.0.
+  Model paper: https://arxiv.org/abs/2409.12122
+
+MegaScience/Qwen2.5-1.5B-MegaScience
+  Revision: 9f018a84076975e83573fcd0c3470d629b1ddef2
+  https://huggingface.co/MegaScience/Qwen2.5-1.5B-MegaScience/tree/9f018a84076975e83573fcd0c3470d629b1ddef2
+  The current upstream model card identifies Apache-2.0. Exact frozen revision
+  licensing and accompanying notices have not been independently verified.
+  Do not infer redistribution rights solely from the base model. No weights,
+  adapter tensors or raw model-generated rows are distributed.
+
+The Bank B adapters were trained on the pinned SmolLM2 backbone; preserve the
+base attribution and applicable upstream notices if publishing those adapters.
+Adapter tensors are omitted from this release. The full original training
+artifacts remain in the private archive; numerical summaries are included.
+
+The software uses separately installed dependencies including PyTorch,
+Hugging Face Transformers and NumPy. Those dependencies retain their own
+licenses. No copies of the installed dependency environments are distributed.
+
+The research references are attributed in the closure report. Citation of a
+paper is not permission to redistribute its full text. Nothing in this notice
+changes upstream terms or represents endorsement by any upstream project.

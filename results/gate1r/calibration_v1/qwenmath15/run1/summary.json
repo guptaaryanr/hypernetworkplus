@@ -1,0 +1,178 @@
+{
+  "by_family": {
+    "aggregation/additive": {
+      "accuracy": 0,
+      "cap_rate": 0.875,
+      "mean_generated_tokens": 255.625,
+      "mean_seconds": 15.11157544262096,
+      "median_seconds": 14.978050528501626,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "aggregation/conditional": {
+      "accuracy": 0,
+      "cap_rate": 0.625,
+      "mean_generated_tokens": 239.5,
+      "mean_seconds": 14.16898586287789,
+      "median_seconds": 14.765523668000242,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "chain/conditional": {
+      "accuracy": 0,
+      "cap_rate": 0.625,
+      "mean_generated_tokens": 249.875,
+      "mean_seconds": 14.735242369250045,
+      "median_seconds": 13.676292317992193,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "chain/multiplicative": {
+      "accuracy": 0,
+      "cap_rate": 0.625,
+      "mean_generated_tokens": 242.5,
+      "mean_seconds": 13.359901962743606,
+      "median_seconds": 12.903005647982354,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "electrical/equilibrium/n1": {
+      "accuracy": 0,
+      "cap_rate": 0.875,
+      "mean_generated_tokens": 248.25,
+      "mean_seconds": 13.051285119745444,
+      "median_seconds": 12.715204734486178,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "electrical/equilibrium/n2": {
+      "accuracy": 0,
+      "cap_rate": 1,
+      "mean_generated_tokens": 256,
+      "mean_seconds": 13.654934311500256,
+      "median_seconds": 13.04690096899867,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "electrical/transient/n1": {
+      "accuracy": 0,
+      "cap_rate": 1,
+      "mean_generated_tokens": 256,
+      "mean_seconds": 14.394298346371215,
+      "median_seconds": 13.960391759494087,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "electrical/transient/n2": {
+      "accuracy": 0,
+      "cap_rate": 1,
+      "mean_generated_tokens": 256,
+      "mean_seconds": 15.074075008866203,
+      "median_seconds": 15.1640023104992,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "shared/additive": {
+      "accuracy": 0,
+      "cap_rate": 0.5,
+      "mean_generated_tokens": 249,
+      "mean_seconds": 14.021090316622576,
+      "median_seconds": 13.752729910003836,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "shared/multiplicative": {
+      "accuracy": 0,
+      "cap_rate": 0.375,
+      "mean_generated_tokens": 230.125,
+      "mean_seconds": 12.673504838749068,
+      "median_seconds": 12.599352040502708,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "thermal/equilibrium/n1": {
+      "accuracy": 0,
+      "cap_rate": 1,
+      "mean_generated_tokens": 256,
+      "mean_seconds": 15.242465200375591,
+      "median_seconds": 15.778789700503694,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "thermal/equilibrium/n2": {
+      "accuracy": 0,
+      "cap_rate": 1,
+      "mean_generated_tokens": 256,
+      "mean_seconds": 15.030457276498055,
+      "median_seconds": 15.531767506501637,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "thermal/transient/n1": {
+      "accuracy": 0,
+      "cap_rate": 1,
+      "mean_generated_tokens": 256,
+      "mean_seconds": 14.247526230246876,
+      "median_seconds": 13.024535256496165,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "thermal/transient/n2": {
+      "accuracy": 0,
+      "cap_rate": 1,
+      "mean_generated_tokens": 256,
+      "mean_seconds": 13.609908690243174,
+      "median_seconds": 12.702632033993723,
+      "n": 8,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    }
+  },
+  "by_kind": {
+    "arithmetic": {
+      "accuracy": 0,
+      "cap_rate": 0.6041666666666666,
+      "mean_generated_tokens": 244.4375,
+      "mean_seconds": 14.01171679881069,
+      "median_seconds": 13.27084569548606,
+      "n": 48,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    },
+    "science": {
+      "accuracy": 0,
+      "cap_rate": 0.984375,
+      "mean_generated_tokens": 255.03125,
+      "mean_seconds": 14.288118772980852,
+      "median_seconds": 13.536208547011483,
+      "n": 64,
+      "peak_reserved_mib": 3036.0,
+      "valid_rate": 0
+    }
+  },
+  "overall": {
+    "accuracy": 0,
+    "cap_rate": 0.8214285714285714,
+    "mean_generated_tokens": 250.49107142857142,
+    "mean_seconds": 14.169660784050782,
+    "median_seconds": 13.43434825949953,
+    "n": 112,
+    "peak_reserved_mib": 3036.0,
+    "valid_rate": 0
+  },
+  "rows_sha256": "3c87f23615861f72f92fe7ab4130a00f82c690f8359de94bcf66e3091893f391",
+  "wall_seconds": 1587.0700541420083
+}

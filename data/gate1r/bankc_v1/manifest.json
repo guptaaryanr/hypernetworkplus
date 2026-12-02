@@ -1,0 +1,92 @@
+{
+  "bank_sha256": "3cc9954b4c7082e8ab0899a65c1f4b008d933902d77481f3545fe857951fd060",
+  "datasets": {
+    "calibration_n6.jsonl": {
+      "family_counts": {
+        "aggregation/additive": 12,
+        "aggregation/conditional": 12,
+        "chain/conditional": 12,
+        "chain/multiplicative": 12,
+        "shared/additive": 12,
+        "shared/multiplicative": 12
+      },
+      "id_graph_expression_overlap": 0,
+      "n": 72,
+      "nodes": 6,
+      "seed": 510001,
+      "sha256": "c4936d4680c4820c52ff2607d0866b057815ba301707b2ea0c9e3c5ea7a98fa2",
+      "template_repeat_or_prior_overlap": 18
+    },
+    "calibration_n8.jsonl": {
+      "family_counts": {
+        "aggregation/additive": 12,
+        "aggregation/conditional": 12,
+        "chain/conditional": 12,
+        "chain/multiplicative": 12,
+        "shared/additive": 12,
+        "shared/multiplicative": 12
+      },
+      "id_graph_expression_overlap": 0,
+      "n": 72,
+      "nodes": 8,
+      "seed": 512001,
+      "sha256": "38dc6c93edc030119b3ea6e7ad039faf1ad45cee64fef3c3be4626efd7dde274",
+      "template_repeat_or_prior_overlap": 0
+    },
+    "discovery_n6.jsonl": {
+      "family_counts": {
+        "aggregation/additive": 12,
+        "aggregation/conditional": 12,
+        "chain/conditional": 12,
+        "chain/multiplicative": 12,
+        "shared/additive": 12,
+        "shared/multiplicative": 12
+      },
+      "id_graph_expression_overlap": 0,
+      "n": 72,
+      "nodes": 6,
+      "seed": 520001,
+      "sha256": "3e6727e0681495eb0277afa9cb41317332afd8e2a114debef2c570734c7779c1",
+      "template_repeat_or_prior_overlap": 17
+    },
+    "discovery_n8.jsonl": {
+      "family_counts": {
+        "aggregation/additive": 12,
+        "aggregation/conditional": 12,
+        "chain/conditional": 12,
+        "chain/multiplicative": 12,
+        "shared/additive": 12,
+        "shared/multiplicative": 12
+      },
+      "id_graph_expression_overlap": 0,
+      "n": 72,
+      "nodes": 8,
+      "seed": 522001,
+      "sha256": "ed9958948f8dc63e7518e853b435d7819bd300d1a90983e7a98839ee671256a9",
+      "template_repeat_or_prior_overlap": 0
+    }
+  },
+  "limitations": "Exact IDs for all prior identified records, canonical graph/expression exclusions for available DAGs only. Templates may recur; not general algebraic equivalence. No holdouts accessed.",
+  "lock_sha256": "8a18c6ffa2e82e8cc9fc1bbe480fb4e19d03de948c807ff7f9c34c272b0c18d5",
+  "opaque_prior_records": 0,
+  "prior_dag_records": 2580,
+  "prior_files": {
+    "data/calibration/check_n4_integer.jsonl": "e18dde356d472d57167c51fc72b04fac7240290946b4dcdbdb62dd321eae8050",
+    "data/calibration/check_n6_compact.jsonl": "e5eecb5613b076f3f80ae1a20d1bda196a1819efc1584b2e138ae191b3d52070",
+    "data/calibration/check_n6_integer.jsonl": "a36f79858d6f3ca3b1dda07126f6504cb3300c0e60b713795609581ee210f451",
+    "data/calibration/screen_n4_integer.jsonl": "f7511c396903990e0857e01049455322fbee3e6ceaf30ec2fc380df1c1c3c4b6",
+    "data/calibration/screen_n4_p13.jsonl": "d36d4bccbf5646b2f1052b7c3ac2b5613306d9c7b6d2f454ab86ee02af331c0c",
+    "data/calibration/screen_n6_integer.jsonl": "d10899521ed7214c244b83cd99652cf717d9b20daa2d3729573b92f3290fe224",
+    "data/gate1/bank_b/development.jsonl": "bf6972ce95a876ab267d1cdf92f9705e131af0e7c9cd51d408477fde243aa9e3",
+    "data/gate1/bank_b/train.jsonl": "ba12bef7e32b9c15697b3071731089489525898c03f8e8443ffb2ef2156f2e0f",
+    "data/gate1/discovery.jsonl": "35b531763ad88d5aa6835fe47576b44c31d8ccc1bd82c3a8667703b722bf9896",
+    "data/gate1/validation.jsonl": "47411e46e3f75b76526b17c0131a11a199cc084dd0e872752daddebe9d59a992",
+    "data/gate1r/calibration_repair_v2/problems.jsonl": "74d87d69dbb8d81e55c56f102359c405748ee3c6f5d30eb4996b2a80e25962fb",
+    "data/gate1r/calibration_v1/problems.jsonl": "8f8165ace337d63464272d9b03fd62af4de7090f060501ed99e872fbd34d5bf6"
+  },
+  "prior_records": 2660,
+  "prior_unique_ids": 2632,
+  "repair_report_sha256": "8585fa3ce99f58bd24add8eeb0ec825e71b85b6fdb68e1a4c478832173cf9058",
+  "source_sha256": "a2b004a74f84388ff21e62bc5195ed296b92f4f65138d3984dc958a39b88904a",
+  "stage": "bankc_v1"
+}

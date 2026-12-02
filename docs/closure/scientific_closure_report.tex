@@ -1,0 +1,440 @@
+\documentclass[10pt]{article}
+\newcommand{\doctitle}{Scientific closure report}
+\input{closure_style.tex}
+\hypersetup{pdftitle={Hypernetwork+ Scientific Closure Report (Public Edition)},pdfauthor={Aryan Gupta}}
+\begin{document}
+\reporthead{Scientific closure report}{Learning to organise neural computation: an empirical feasibility campaign}{Public research record}
+\lead{Decision: close architecture development; preserve the scientific evidence.}
+\textbf{Abstract.} Hypernetwork+ investigated whether a small external organiser could learn transferable principles for temporarily reconfiguring a frozen neural solver, with the eventual objective of resource-efficient scientific and engineering reasoning. The programme separated the existence of intervention opportunity from the ability to predict and exploit it. Across four completed intervention-response matrices, 648 distinct problem IDs and 15,240 fixed evaluations were recorded. Parameter-free residual-branch modulation repeatedly improved arithmetic accuracy, and response correlations were reproducible across two SmolLM2 datasets. Learned specialist adapters were markedly inferior to pooled low-rank adaptation. A larger bank of coordinated interventions on MegaScience and a final prompt-observability study failed their advancement screens. Scientific-domain calibration did not establish a viable local backbone. The evidence supports reversible computational intervention and nontrivial response structure in the tested setting, but not reliably advantageous dynamic organisation. No confirmatory H1 pass, dedicated H2 transplantation, full Hypernetwork+ implementation or closed-loop system was completed. The campaign was closed on 2 December 2026.
+
+\begin{tabularx}{\textwidth}{@{}P{.28\textwidth}Y@{}}
+\toprule
+\textbf{Record} & \textbf{Disposition}\\\midrule
+Frozen experiment snapshot & \texttt{19418e3} (private archive); full SHA in Appendix A.\\
+Historical freeze & \texttt{gate1-ab-frozen}, commit \texttt{d728a83}.\\
+Campaign closure & \texttt{feasibility-campaign-closed}, 2 December 2026.\\
+Central conjecture & Not established; not universally refuted.\\
+Continuation & No further architecture or GPU experiments authorised. A separate publication assessment is retained privately.\\
+\bottomrule
+\end{tabularx}
+
+\smallskip
+\textbf{Reading convention.} ``Observed'' refers to recorded outcomes in the frozen repository; ``hindsight'' refers to policies selected with knowledge of those outcomes; ``prospective'' denotes a locked policy evaluated on new data. These categories are not interchangeable. Results are descriptive unless a distinct inferential procedure is stated. Percentage-point changes are absolute.
+
+\textbf{Record basis.} This is a consolidation of research specifications v0.1--v0.3, subsequent protocol amendments, committed experimental exports and project discussions. It does not claim to reproduce the GPU executions. The original publication assessment is retained privately. This public edition preserves the scientific findings and includes only the curated evidence listed in the public release manifest.
+\vfill
+{\small\color{muted}Public technical report, not a submitted or peer-reviewed manuscript. The final architecture described in the original proposal was never built.}
+\clearpage
+\begingroup\small\setlength{\parskip}{0pt}\tableofcontents\endgroup
+\vspace{2pt}
+\section{Origins and motivation}
+The initial idea arose from the observation that complex physical intelligence may require computational processes operating at different scales and with different functions. Instead of permanently dividing a model into topic-specific blocks, Hypernetwork+ proposed retaining a shared, pretrained neural substrate and learning how to organise its computational activity. The target was a small locally executable solver for engineering and physics, not a larger general-purpose model.
+
+The architectural distinction was between \emph{organisation} (determining which computational configuration is useful) and \emph{execution} (producing the solution). A compact external neural organiser would produce bounded, reversible interventions to a frozen solver. Independent symbolic checks would constrain or verify candidate solutions; diagnostic feedback could inform another intervention. The organiser would discover useful computational relationships without a prescribed taxonomy of cognitive modules. No assumption was made that neurons have unique, human-interpretable roles. Complete model-weight generation was deprioritised; shared low-rank bases, activation modulation and composition remained candidate interfaces.
+
+The decisive methodological change was to investigate the phenomenon before constructing the architecture. A complex controller could obscure whether its gains came from additional capacity, answer transmission, ordinary fine-tuning or retries. A staged feasibility experiment offered a less expensive way of distinguishing these possibilities. The original plan deliberately retained the scientific conjecture even if its proposed hypernetwork implementation changed.
+\source{Exploration summary (private archive); formulation v0.1 (private archive); programme phases (private archive).}
+\clearpage
+\section{Prior work and the research gap}
+The original literature exercise examined substantive portions of approximately 53 manuscripts. It was a broad technical screening, not an exhaustive systematic review; one requested manuscript, OMEGA, was not accessible for inspection. The relevant intellectual territories overlap considerably. The following is a selective map of the prior work that motivated the final formulation, rather than a claim of exclusive novelty.
+
+\begin{tabularx}{\textwidth}{@{}P{.24\textwidth}Y Y@{}}
+\toprule
+\textbf{Territory} & \textbf{Representative work} & \textbf{Consequence for Hypernetwork+}\\\midrule
+Modular and compositional learning & Alet et al., modular meta-learning (2018); Schug et al., compositional hypernetworks (ICLR 2024). & Reusable latent components and compositional transfer are established research questions.\\
+Hypernetworks and dynamic adaptations & Text-to-LoRA (2025), HyperThink (2026), distributional hypernetworks (2026), TFlow (2026), Queryable LoRA (2026). & Query-dependent interventions, reusable atoms, weight generation and weight-space communication are not novel ingredients.\\
+Adapter composition & LoRAHub (2023), LoRA-Flow (2024), SKILLED (2022), VeRA (2023). & Selection, mixing, scaling and shared low-rank factors require strong baselines.\\
+Task affinity and algorithm selection & Taskonomy (2018), Task2Vec (2019), task grouping (2021), TaskWeb (2023), Rice (1976). & Transfer graphs, utility prediction and oracle vs static selection gaps have precedents.\\
+Verification and optimisation & CRITIC (2024), OpTune (2025), Policy of Thoughts (2026), compute-optimal test-time scaling (2025). & Verification, retries and test-time parameter changes must be disentangled from any organiser benefit.\\
+\bottomrule
+\end{tabularx}
+
+The research question was therefore deliberately not ``can a hypernetwork improve a small model?'' It concerned whether \emph{transferable organisational competence} could be operationally distinguished from instance-specific solving. That distinction motivated intervention transplantation, controls on information transfer, unseen structural compositions, and fair static and resource-matched comparisons.
+
+The closure literature check further identifies close steering and routing precedents. In particular, the oracle--realizable selection distinction was formalised for multi-model routing by Shihab et al. (2026). Accordingly, neither the elementary mathematics nor the existence of an oracle gap is a stand-alone novelty claim. Any remaining contribution must be scoped to the empirical within-backbone intervention-response setting. Selected external references are listed in Appendix B; the internal publication assessment is not included in this release.
+\source{Exploration (private archive); mathematical specification (private archive); \repo{docs/gate1_observability_protocol.md}{observability prior-art screen}; selected literature in Appendix B.}
+\section{Research formulation}
+\textbf{Question.} Can the organisation of neural computation be learned as a transferable capability, operationally distinguishable from instance-specific problem-solving, and used to temporarily reconfigure a fixed neural network according to the demands of individual problems?
+
+The conjecture had three components: bounded interventions can change computational behaviour (plasticity); intervention effects exhibit reusable structure (regularity); and an organiser can learn to exploit that structure (learnability). Only the third would substantiate the main hypothesis. Structural and compositional transfer are stronger tests than gains on randomly held-out instances alone.
+\clearpage
+\subsection{Hypotheses and intended architecture}
+\begin{tabularx}{\textwidth}{@{}l P{.29\textwidth}Y@{}}
+\toprule
+\textbf{ID} & \textbf{Proposition} & \textbf{Intended evidence}\\\midrule
+H1 & Intervention selectivity & Meaningful advantage of problem-dependent choice over the strongest static configuration.\\
+H2 & Structural transfer & Beneficial selective transplantation to independently sampled recipients, compared with null, static and shuffled donors.\\
+H3 & Learnable organisation (primary) & A learned policy exploits transferable utility on unseen instances/templates without test-time parameter training.\\
+H4 & Compositional transfer & Organisation for unseen combinations of familiar demands.\\
+H5 & Diagnostic refinement & Benefit of feedback-conditioned reconfiguration beyond equally informed, budget-matched retries and correction.\\
+H6 & Resource efficiency & End-to-end accuracy/resource frontier better than competitive alternatives.\\
+\bottomrule
+\end{tabularx}
+
+\begin{center}
+\setlength{\fboxsep}{8pt}
+\fbox{\parbox{.90\linewidth}{\centering\sffamily\textbf{Original architecture (not implemented)}\par\smallskip Problem $x$ $\longrightarrow$ neural organiser $\pi_\phi$ $\longrightarrow$ intervention $a$\par\smallskip $\downarrow$\par Frozen solver $p_{\theta,a}(y\mid x)$ $\longrightarrow$ candidate solution\par\smallskip $\downarrow$\par Independent symbolic verifier $v(x,y)$ $\longrightarrow$ accept / abstain / diagnostic retry\par\smallskip Diagnostic feedback returns to organiser within a finite budget.}}
+\end{center}
+
+The implemented investigation deliberately stopped short of this system. Bank A used single-region residual scaling. Bank B used fixed family-trained LoRA adapters; Bank C used a bounded finite bank of simultaneous branch gains. Structural ridge, retrieval and observation-based predictors were small selection instruments, not a trained generative hypernetwork. No symbolic-feedback controller was developed. The correct scientific unit of comparison is consequently a frozen base with a specified intervention bank, not a completed alternative architecture.
+
+\subsection{The five original failure modes}
+\begin{tabularx}{\textwidth}{@{}P{.43\textwidth}Y@{}}
+\toprule
+\textbf{Risk} & \textbf{How the programme addressed it}\\\midrule
+A strong static adaptation is enough. & Fixed-bank comparisons, static baselines and pooled controls; dominant obstacle.\\
+Useful interventions do not transfer. & Independent instance evaluation and descriptive response geometry; dedicated H2 deferred.\\
+The organiser supplies the answer. & Parameter-free actions and structure-only policies reduce this concern; no general separation proof.\\
+Prompting and retries are as effective. & Planned matched controls; not comprehensively executed.\\
+Overhead outweighs benefit. & Measured latency, memory and token use; full-system frontier untested.\\
+\bottomrule
+\end{tabularx}
+\source{Research formulation, H1--H6 (private archive); methodology v0.3 (private archive).}
+\clearpage
+\section{Mathematical framework}
+\subsection{Intervention utility and opportunity}
+Let $x=G(s,z,\nu)$ denote a problem with experimental structure $s$, answer-determining variables $z$, and nuisance representation $\nu$. In a canonical output space the reference is $y^\star=F^\star(s,z)$. The labels $s$ are experimental coordinates, not prescribed neural specialisations. Let $p_{\theta,a}(y\mid x)$ be the fixed-parameter solver under admissible intervention $a\in\mathcal A_B$, including the null action $0$. The reset requirement removes intervention-dependent execution state. For independently defined reward $r(x,y)\in[0,1]$,
+\begin{align}
+ U(x,a)&=\mathbb E_{Y\sim p_{\theta,a}(\cdot\mid x)}[r(x,Y)], & R(x,a)&=U(x,a)-U(x,0).\label{eq:response}
+\end{align}
+For the deterministic binary experiments, $U_{ij}$ is the observed correctness of the fixed execution protocol and $R_{ij}\in\{-1,0,1\}$. Define
+\begin{align}
+ V_0&=\max_a\mathbb E_X U(X,a),\\
+ V_S&=\mathbb E_S\max_a\mathbb E[U(X,a)\mid S],\\
+ V_X&=\mathbb E_X\max_a U(X,a).\\[-4pt]
+ G_{\rm org}&=V_X-V_0=(V_S-V_0)+(V_X-V_S).
+\end{align}
+For a common finite bank, $V_0\le V_S\le V_X$ by maximising conditional expectations and Jensen's inequality for the maximum. The two terms are structural and within-structure opportunity, respectively. A zero total gap means a common optimal static action exists almost surely. A positive gap is necessary for strictly beneficial conditioning in this bank, but does not imply the information or model class needed to achieve it is available. The empirical oracle observes all candidate outcomes; it is not a deployable controller.
+
+\subsection{Transfer and the identification problem}
+An intervention selected on donor $x_d$ by policy $\pi$ has directed transfer utility
+\[
+ T_\pi(x_d,x_r)=R(x_r,\pi(x_d)).
+\]
+If donor and recipient numerical variables are sampled independently given structure and fixed parameters $\phi$, with no recipient information entering the donor selection, then $A_d\perp Z_r\mid S,\phi$ and
+\[
+ I(A_d;Y_r^\star\mid S,\phi)=0.
+\]
+This is a consequence of the sampling design, not a statement about how the controller is represented. It excludes additional recipient-specific answer information from the donor under the stated conditions, but not reusable computational knowledge, shared structural priors or algorithms. It does not demonstrate that capabilities pre-existed in the backbone.
+
+Define $J_{\rm self}=\mathbb E U(X,\pi(X))$, $J_{\rm match}=\mathbb E_S\mathbb E_{X_d,X_r\mid S}U(X_r,\pi(X_d))$ for independent donors and recipients, and $J_{\rm shuffle}=\mathbb E_{X_d,X_r}U(X_r,\pi(X_d))$ for independent marginal draws. Compare $J_{\rm self}$ and $J_{\rm match}$ to strong static utility and $J_{\rm match}$ to shuffled utility. Since donor action is independent of recipient conditional on $S$, $J_{\rm match}\le V_S$. This explains why even successful transplantation would not establish the necessity of generative intervention.
+\clearpage
+\subsection{Response geometry and predicted utility}
+For a fixed solver, evaluator and reference distribution $\rho$ over actions, embed problems into response-function space $\Psi(x)=R(x,\cdot)\in L^2(\rho)$. Then
+\[
+ d_\rho(x,x')=\left(\mathbb E_{a\sim\rho}[(R(x,a)-R(x',a))^2]\right)^{1/2}
+\]
+is a pseudometric; quotienting by equality $\rho$-almost everywhere gives a metric. This is a model-relative behavioural object, not a universal geometry of computation. For $d_\infty=\sup_a|R(x,a)-R(x',a)|$, if $a_x^\star$ maximises donor utility,
+\[
+ R(x',a_{x'}^\star)-R(x',a_x^\star)\le 2d_\infty(x,x').
+\]
+The bound follows by replacing each recipient response by the donor response plus/minus $d_\infty$ and using donor optimality. An $\epsilon$-optimal donor adds $\epsilon$ to the bound. Similarly, a predictor satisfying $\sup_a|\widehat U(x,a)-U(x,a)|\le\epsilon$ has selection regret at most $2\epsilon$. Neither result implies small average error gives a small uniform error, nor that such predictions are achievable. The observed negative preference $R^2$ must not be mistaken for an impossibility theorem.
+
+For continuous small interventions, under differentiability and a common Euclidean parameterisation, $R(x,a)=g_x^\top a+\tfrac12 a^\top H_xa+o(\|a\|^2)$. Gradient alignment can approximate small-budget transfer; a Lipschitz gradient gives a quadratic remainder bound. This was a candidate analysis, not an empirically validated finding. Low rank of the response matrix is not evidence of neuronal modularity. Double-centring removes additive instance and action effects but not every difficulty confound.
+
+\subsection{Planned learning, feedback and cost}
+A candidate continuous interface was $\Delta W_\ell=B_\ell\operatorname{diag}(a_\ell(x))A_\ell$ (or a dense rank-space operator). The organiser could be trained on both self-conditioned and independently matched outcomes:
+\[
+ \max_\phi (1-\lambda)J_{\rm self}+\lambda J_{\rm match}-\beta\Omega(\phi).
+\]
+Matching supplies implicit structural supervision, even without explicit labels. The original protocol required no-supervision, paired-supervision and label-supervision comparisons if the programme reached H3. The proposed closed loop was $a_t=\pi_\phi(x,h_t)$, $y_t\sim p_{\theta,a_t}$, $d_t=v(x,y_t)$, $h_{t+1}=F_\phi(h_t,a_t,y_t,d_t)$; the independent evaluator and incomplete inference verifier would remain distinct. Finite horizons and hard budgets would enforce termination, not convergence to correctness. Total latency, memory, FLOPs and energy, including observer and verification, were to be measured. These proposed components were not tested as a system.
+
+\subsection{Interpretation of the framework at closure}
+The elementary inequalities and independence arguments are useful definitions and controls, not novel mathematical theorems or proof of the conjecture. A stronger analysis of signal-restricted value can be framed as $V_Z=\mathbb E_Z\max_a\mathbb E[U(X,a)\mid Z]$ for a pre-answer signal $Z$ (with action-independent measurement), with $V_0\le V_Z\le V_X$ for deterministic outcome functions. No upper bound on $V_Z$ was measured here; a failed fitted policy only gives information about that policy class. The companion assessment discusses direct prior art for this extension.
+\source{Mathematical framework v0.2 (private archive); formulation review (private archive). The signal-restricted notation is a closure clarification, not an original campaign result.}
+\clearpage
+\section{Experimental design and controls}
+\begin{tabularx}{\textwidth}{@{}l P{.31\textwidth}Y@{}}
+\toprule
+\textbf{Gate} & \textbf{Original purpose} & \textbf{Final disposition}\\\midrule
+0 & Backbone selection and integrity & Passed; experimental apparatus established.\\
+1 & Selectivity/feasibility (H1) & Banks A/B and extension 1R-C explored; no confirmatory pass.\\
+2 & Structural transfer (H2) & Not authorised.\\
+3 & Learned organisation and composition (H3/H4) & Not reached; exploratory selectors are not H3 validation.\\
+4 & Closed-loop adaptation (H5) & Not reached.\\
+5 & Replication and deployment (H6) & Not reached.\\
+\bottomrule
+\end{tabularx}
+
+The primary instrument was a procedural DAG of integer computations. Three topologies (chain, branched aggregation, shared dependency) and three operation regimes (additive, multiplicative, conditional min/max) defined nine combinations. Six development families were used: aggregation/additive, aggregation/conditional, chain/conditional, chain/multiplicative, shared/additive and shared/multiplicative. The three diagonal pairings remained sealed. All graph nodes contributed structurally to the output. The original modular arithmetic protocol was replaced at calibration by ordinary integer arithmetic to reduce instruction-following confounds. Literal range was 0--12 for the main experiment. Problem IDs, canonical graph and expression signatures, seed namespaces and template keys supported independence audits; they do not prove complete algebraic non-equivalence.
+
+The primary A/B outcome was strict integer equality on an explicit terminal FINAL line, missing or ambiguous values counted as failures. Secondary parsing, trace coverage, token cap, length and latency distinguished output-format effects from computation. Numerical burden differed substantially between multiplicative and nonmultiplicative tasks; reference-derived features were reserved for privileged diagnostics, not deployable control. Primary comparisons used same-instance outcomes. Calibration, discovery, independent development validation and intended confirmation were distinguished. H1 confirmation required a one-sided lower confidence bound above 3 percentage points against each fixed action in the same bank (and improvement over null); no such confirmation occurred. An inconclusive interval is not evidence of no effect. Discovery best-action and best-family estimates are post-selection descriptions.
+
+\subsection{Gate 0: experimental apparatus}
+Two selected open-weight instruction backbones passed identity, finite activation/logit, restoration and state-integrity checks. Models were pinned by revision. SmolLM2-1.7B-Instruct became primary (24 layers); Qwen2.5-1.5B-Instruct was secondary (28 layers). SmolLM2 used six-node integer graphs, compact working and a 128-token cap; Qwen used four-node graphs and the original working prompt. The hardware was an RTX 4070 Laptop GPU (8 GB VRAM), WSL2 Ubuntu, Python 3.12.3, PyTorch 2.8.0+cu128, Transformers 4.57.6, BF16 eager attention, deterministic greedy decoding, batch one and four CPU threads.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+ & SmolLM2 & Qwen2.5\\\midrule
+Correct / 192 & 101 & 63\\
+Accuracy & 52.60\% & 32.81\%\\
+Valid answers & 98.44\% & 100\%\\
+Mean generation latency & 3.768 s & 4.128 s\\
+Peak reserved VRAM & 3436 MiB & 3006 MiB\\
+\bottomrule\end{tabular}
+\end{center}
+These settings are not a matched model comparison. Full-bank technical preflight checked 24 non-null configurations, restoration and timing before discovery. The run harness used SQLite transactions, counterbalanced scheduling, source/data hashes, fixed model locks and complete-only exports. Technical integrity is necessary but not evidence of efficacy.
+\source{\repo{docs/gate0_decision.md}{Gate 0 decision}; \repo{docs/gate1_protocol.md}{Gate 1 protocol}; \repo{results/gate0/hardening/smol17_preflight.json}{full-bank preflight}.}
+\clearpage
+\section{Bank A: parameter-free residual scaling}
+The bank contained null plus 24 actions: early/middle/late $\times$ attention/MLP residual branch $\times$ gains 0.75, 0.90, 1.10, 1.25. A single branch-region pair was scaled throughout prompt and generation. No learned weights were added. Hooks were removed after each episode, with fresh caches and state checks. The discovery run used 192 problems, 25 actions, 4,800 cells and 5.29 recorded active hours (12-hour allocation). Validation used another 192 problems with the same bank and protocol.
+
+\begin{tabularx}{\textwidth}{@{}Yrr@{}}\toprule
+\textbf{Quantity (strict accuracy)} & \textbf{Discovery} & \textbf{Validation}\\\midrule
+Null & 107/192 (55.73\%) & 90/192 (46.88\%)\\
+Best fixed, middle MLP $\times0.75$ & 123/192 (64.06\%) & 108/192 (56.25\%)\\
+Best family choice (hindsight) & 132/192 (68.75\%) & 117/192 (60.94\%)\\
+Instance oracle (hindsight) & 171/192 (89.06\%) & 157/192 (81.77\%)\\
+Structural opportunity & +4.69 pp & +4.69 pp\\
+Total oracle opportunity & +25.00 pp & +25.52 pp\\
+\bottomrule\end{tabularx}
+
+The fixed intervention chosen on discovery replicated with +9.38 pp on independent validation. In a later fresh Bank B development set it improved 92/192 to 115/192 (+11.98 pp). However the discovery-selected family policy obtained only 107/192 on validation, versus 108 for static. The regime policy obtained 110/192; topology, numeric-burden and numeric-plus-depth policies obtained 105, 103 and 106 respectively. The 96-instance 256-token sensitivity subset retained the static advantage (60/96 versus 52/96 null); family and regime both gave 59/96, topology 60/96. A longer cap did not rescue family routing.
+
+\subsection{Structural refinement and the surviving candidate}
+The bounded offline refinement used five structural feature blocks and template-grouped discovery cross-validation. Nearest-neighbour retrieval matched the static count in discovery CV (123/192), but fell to 103/192 on validation, versus 108 static. It did not outperform random neighbourhoods. Within-family graph-similarity/response association was weak ($r=0.0468$ discovery, permutation tail 0.003; $r=0.0209$ validation, tail 0.127); the earlier data-informed design makes these exploratory.
+
+\begin{tabularx}{\textwidth}{@{}YrrP{.24\textwidth}@{}}\toprule
+\textbf{Ridge evaluation} & \textbf{Ridge} & \textbf{Static} & \textbf{Paired difference}\\\midrule
+Discovery CV & 118 & 123 & $-2.60$ pp\\
+Historical validation & 119 & 108 & $+5.73$ pp; 95\% interval $[0.52,11.46]$\\
+Fresh Bank B development & 121 & 115 & $+3.13$ pp; 95\% interval $[-2.60,9.38]$\\
+\bottomrule\end{tabularx}
+
+All rows have $n=192$. The selected kernel ridge ($\lambda=1$) used graph structure without numerical payload or reference features. The validation advantage was promising but the controller failed its dual discovery-CV/validation +3 pp screen. On the fresh B set, secondary accuracy advantage was only +2.08 pp; the strict interval includes zero. The predictor was preserved without tuning, not declared proven or disproven. Dedicated confirmation was deferred.
+\source{\repo{results/gate1/smol17_discovery_analysis.json}{Discovery analysis}; \repo{results/gate1/smol17_validation_analysis.json}{validation}; \repo{results/gate1/smol17_sensitivity256_analysis.json}{budget sensitivity}; \repo{docs/gate1_structural_refinement.md}{refinement}; \repo{results/gate1/bank_b/development_analysis.json}{prospective ridge replay}.}
+\clearpage
+\section{Bank B: bounded learned low-rank fallback}
+The fallback tested whether supervised adaptation would provide a more useful bank. The frozen SmolLM2 backbone received explicit reversible low-rank updates $W'=W+BA$ at q, v and down projections (72 modules). Training targets were verified compact intermediate values and a final answer; prompt tokens were masked. Rank-4 and rank-24 arms, FP32 factors, AdamW, two epochs, no test-time training. The relative Frobenius cap was 0.05 per matrix; maximum observed was about 0.01145. One training seed was used. Pooled full and the six specialists saw the same aggregate 1,152 unique examples and total token exposures, but individual arms had different example diversity and update counts. The complete campaign comprised 7,296 microsteps and 1,824 updates, about 43.8 recorded active minutes. The rank-4 arm had 1,769,472 trainable parameters; the six specialists collectively and rank-24 pooled each had 10,616,832. Matching active versus total capacity are distinct comparisons.
+
+\begin{tabularx}{\textwidth}{@{}Yrr@{}}\toprule
+\textbf{Policy or configuration} & \textbf{Correct / 192} & \textbf{Accuracy}\\\midrule
+Null & 92 & 47.92\%\\
+A static middle MLP $\times0.75$ & 115 & 59.90\%\\
+Frozen A ridge & 121 & 63.02\%\\
+Pooled limited (rank 4, 192 examples) & 30 & 15.63\%\\
+Pooled full (rank 4, 1152 examples) & 127 & 66.15\%\\
+Pooled total-matched (rank 24) & 139 & 72.40\%\\
+Matched family specialist & 49 & 25.52\%\\
+Shuffled specialist routing (mean of 1000 draws) & -- & 15.74\%\\
+Best B-only family hindsight & 139 & 72.40\%\\
+B-only instance oracle & 169 & 88.02\%\\
+Including A static: family / instance oracles & 140 / 175 & 72.92 / 91.15\%\\
+\bottomrule\end{tabularx}
+
+On the 192 fresh development problems, all 11 fixed actions were evaluated (2,112 cells) plus 114 additional ridge actions; 2,226 calls total. Individual specialist accuracy ranged from 14.58\% to 17.19\% overall. Matching specialists improved upon same-marginal shuffling by 9.78 pp, but was 46.88 pp below rank-24 pooled adaptation. The B-only family hindsight mapping tied the strongest fixed action, with zero in-sample structural gain. Thus the tested specialists acquired some selective utility without providing competitive organisation. The large pooled advantage may reflect training diversity, number of per-adapter updates and shared computational knowledge. It does not prove specialised modularity is generally inferior.
+
+The pooled rank-24 arm improved strict accuracy by 24.48 pp relative to null (descriptive paired 95\% interval [15.63, 33.33] pp); mean solver latency was 2.30 s versus 3.26 s; mean generated tokens 46.0 versus 91.9; valid-answer rates 100\% versus 97.92\%. Trace coverage was 100\% versus 66.67\%. Compact supervised trajectories partly explain the generation-length gain. This is a strong conventional baseline, not H6 or evidence of a hypernetwork. Adapters can encode learned algorithms. No independent B validation or confirmatory experiment was warranted; the tested learned-specialist route was closed.
+\source{\repo{docs/gate1_bank_b_protocol.md}{Bank B protocol}; \repo{results/gate1/bank_b/training/training_summary.json}{training summary}; \repo{results/gate1/bank_b/development_analysis.json}{development analysis}; \repo{docs/gate1_ab_closure.md}{A/B closure record}.}
+\clearpage
+\section{Gate 1R: scientific-domain and expressivity replication}
+The original experiment's limited computational diversity, general-purpose backbone and restricted actions might have suppressed the phenomenon of interest. Gate 1R was created as a bounded new campaign rather than resetting the original evidence. It addressed model suitability and action expressivity, not an unrestricted search for favourable results. The initial calibration used SmolLM2, Qwen2.5-1.5B, Qwen2.5-Math-1.5B and MegaScience/Qwen2.5-1.5B-MegaScience.
+
+\subsection{Scientific calibration and instrumentation repair}
+The scientific tasks involved thermal/electrical nodal equilibrium and two-step forward-Euler transients, with exact rational references and independent residual/affine-map checks. Electrical and thermal analogues share mathematical structure. These were applied calculations with governing laws provided, not a complete test of physical modelling. The first 256-token screen yielded zero strict scientific accuracy; format validity and termination were problematic. In particular, MegaScience's EOS configuration omitted the Qwen end-of-turn token 151645. The original results were retained. A separate diagnostic revision added the token where applicable, used conservative terminal numeric/boxed extraction, and compared 256, 1024 and explicit-equation conditions. The same 12 arithmetic and 16 scientific cases per model were drawn from previously exposed calibration examples. This was a diagnostic, not new validation.
+
+\begin{tabularx}{\textwidth}{@{}Yrrrr@{}}\toprule
+ & \multicolumn{2}{c}{Arithmetic / 12} & \multicolumn{2}{c}{Science / 16}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+\textbf{Model} & 256 & 1024 & Original 1024 & Eq. 1024\\\midrule
+SmolLM2-1.7B & 9 & 9 & 0 & 3\\
+MegaScience-1.5B & 9 & 11 & 0 & 2\\
+Qwen2.5-1.5B & 5 & 5 & 0 & 1\\
+Qwen2.5-Math-1.5B & 0 & 1 & 0 & 0\\\bottomrule
+\end{tabularx}
+
+Every correct scientific output in the explicit-equation condition came from single-node equilibrium. No coupled two-node or transient case was solved correctly in the diagnostic. Reported smallest error among valid incorrect explicit-equation results was 0.12, versus tolerance 0.0005. Common errors were incorrect coefficients, coupling and incomplete update sequences. For example, $T_{k+1}=T_k+0.1[1+4(30-T_k)]$ with $T_0=20$ requires $24.1$ then $26.56$; stopping after the first update is a real computation/termination error rather than a parser issue. The repair improved arithmetic measurement, but scientific calibration remained below the eligibility criteria. No scientific intervention-response experiment was run. This limits conclusions to these small models and protocols; it does not establish failure in the intended larger scientific domain.
+\source{\repo{docs/gate1r_calibration_protocol.md}{Initial calibration protocol}; \repo{docs/gate1r_calibration_repair_v2.md}{repair protocol}; \repo{results/gate1r/calibration_repair_v2/comparison_run1.json}{diagnostic comparison}.}
+\clearpage
+\subsection{Bank C: coordinated parameter-free interventions}
+The remaining expressivity test returned to arithmetic. Fresh null-only calibration compared SmolLM2 and MegaScience on six- and eight-node problems (72 cases per level/model). MegaScience at six nodes was the selected eligible regime; no matched eligible secondary was retained. Its native prompt/template, corrected EOS, conservative numeric extraction and 1024-token maximum differed from Bank A. The selected model was pinned at revision \texttt{9f018a84076975e83573fcd0c3470d629b1ddef2}. Both higher-complexity and cross-model comparisons were consequently limited.
+
+In six region/branch coordinates, C added 24 joint configurations to the 25 legacy actions (49 total), including sparse pairs and dense sign-pattern combinations. All gains were bounded [0.75,1.25]; the unweighted displacement norm was capped at 0.25, matching the maximum legacy coordinate displacement, not the functional perturbation norm. All fixed and family policies accessed the same bank. A 72-problem discovery screen completed 3,528 cells in 10.33 recorded active hours against a 16-hour cap. The three-fold family selection used privileged true labels and eight development examples per family per fold; four held-out cases per family per fold.
+
+\begin{tabularx}{\textwidth}{@{}Yrr@{}}\toprule
+\textbf{Metric (primary repaired parser)} & \textbf{A-only} & \textbf{A+C}\\\midrule
+Null & 49/72 & 49/72\\
+Best fixed hindsight & 55/72 & 55/72\\
+Family hindsight & 58/72 & 61/72\\
+Instance oracle hindsight & 66/72 & 67/72\\
+Out-of-fold static & 55/72 & 50/72\\
+Out-of-fold family policy & 50/72 & 51/72\\
+Joint actions selected out of fold & 0 & 16\\\bottomrule
+\end{tabularx}
+
+The combined-bank router gained 1.39 pp over its fold-selected static policy and 1.39 pp over A-only routing; gain over null was 2.78 pp. All fell short of the predeclared 3 pp advancement screen. Its 51/72 is also below the full-data best static 55/72. The increased oracle (one additional solved case) did not establish predictable benefit; the larger bank also made static selection less stable. The 72-instance screen is too small to resolve a 3 pp population hypothesis. It justified stopping the bounded investment, not a formal equivalence or rejection claim. No C independent validation was authorised.
+
+\textbf{Scope of intervention expressivity.} Bank C addressed simultaneous region gains, not per-layer continuous generation, token-dependent control, learned shared bases or end-to-end training of a hypernetwork. Its result narrows the tested approximation. Because model, parsing and generation changed relative to A, the isolated effect of backbone specialisation or problem complexity was not identified. We cannot use this comparison to infer that specialist backbones are intrinsically less organisable.
+\source{\repo{docs/gate1r_bankc_protocol.md}{Bank C protocol}; \repo{results/gate1r/bankc_v1/calibration_decision_run1.json}{calibration decision}; \repo{results/gate1r/bankc_v1/discovery/megascience15/n6/run1/analysis.json}{C discovery analysis}; \repo{results/gate1r/bankc_v1/discovery/megascience15/n6/run1/complete.json}{completion record}.}
+\clearpage
+\section{Consolidated empirical findings}
+\subsection{Opportunity versus actual selection}
+Four fixed matrices comprise 648 distinct IDs and 15,240 correctness cells. This count excludes calibration, training, additional ridge calls, sensitivity runs and observability forward passes. Matrices have different protocols and action counts; they are not pooled into a single accuracy estimate.
+\begin{center}
+\small\begin{tabular}{@{}lrrrrr@{}}\toprule
+Campaign & $N\times M$ & Null & Best fixed & Family & Instance\\\midrule
+A discovery & $192\times25$ & 107 & 123 & 132 & 171\\
+A validation & $192\times25$ & 90 & 108 & 117 & 157\\
+B development (incl. A) & $192\times11$ & 92 & 139 & 140 & 175\\
+C discovery & $72\times49$ & 49 & 55 & 61 & 67\\\bottomrule\end{tabular}
+\end{center}
+\begin{center}
+\small\sffamily Hindsight accuracy (\%)\par\vspace{3pt}
+\begin{tabular}{@{}l l@{}}
+A discovery & \textcolor{muted}{\rule{55.73mm}{4pt}} 55.7 \quad \textcolor{accent}{\rule{0pt}{4pt}}\\[-2pt]
+ & \textcolor{accent}{\rule{64.06mm}{4pt}} 64.1\\[-2pt]
+ & \textcolor{ink}{\rule{89.06mm}{4pt}} 89.1\\[3pt]
+A validation & \textcolor{muted}{\rule{46.88mm}{4pt}} 46.9\\[-2pt]
+ & \textcolor{accent}{\rule{56.25mm}{4pt}} 56.3\\[-2pt]
+ & \textcolor{ink}{\rule{81.77mm}{4pt}} 81.8\\[3pt]
+B development & \textcolor{muted}{\rule{47.92mm}{4pt}} 47.9\\[-2pt]
+ & \textcolor{accent}{\rule{72.40mm}{4pt}} 72.4\\[-2pt]
+ & \textcolor{ink}{\rule{91.15mm}{4pt}} 91.1\\[3pt]
+C discovery & \textcolor{muted}{\rule{68.06mm}{4pt}} 68.1\\[-2pt]
+ & \textcolor{accent}{\rule{76.39mm}{4pt}} 76.4\\[-2pt]
+ & \textcolor{ink}{\rule{93.06mm}{4pt}} 93.1\\
+\end{tabular}\par\vspace{3pt}
+\textcolor{muted}{\rule{5mm}{4pt}} Null \quad \textcolor{accent}{\rule{5mm}{4pt}} Best fixed \quad \textcolor{ink}{\rule{5mm}{4pt}} Instance oracle
+\end{center}
+The total empirical gaps are 25.00, 25.52, 18.75 and 16.67 pp, respectively. The family-level gaps are 4.69, 4.69, 0.52 and 8.33 pp. Among initially incorrect cases, at least one action rescues 64, 67, 83 and 18 cases; among initially correct cases at least one action harms 102, 84, 90 and 44. These figures demonstrate both complementarity and fragility. They do not prove that distinct computational algorithms were activated. Multiple perturbed executions can diversify answers even without meaningful organisation. Enlarging a bank can only increase or preserve its empirical instance oracle; diversity must be compared against matched ordinary inference alternatives.
+\source{\repo{results/gate1r/consolidated_audit_v1/report.json}{Consolidated audit JSON}; \repo{docs/gate1_consolidated_audit.md}{consolidated audit method}.}
+\clearpage
+\subsection{Reproducibility of response structure}
+The consolidated audit double-centred each binary matrix, which is equivalent to double-centring its null-subtracted response. If $P_N=I_N-\mathbf1\mathbf1^\top/N$ and $P_M=I_M-\mathbf1\mathbf1^\top/M$, the interaction matrix is $C=P_NUP_M$. The leading singular-mode energy statistic is $E_k=\sum_{j=1}^k\sigma_j(C)^2/\|C\|_F^2$. A fixed-margin randomisation using two-row trades (99 draws) compared observed energy to a descriptive null preserving instance and action totals.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Campaign & Top 3 energy & Null 95th pct. & Row fraction & Column fraction\\\midrule
+A discovery & 34.84\% & 24.20\% & 51.88\% & 4.37\%\\
+A validation & 37.80\% & 25.29\% & 56.73\% & 3.60\%\\
+B development & 57.82\% & 48.45\% & 23.59\% & 23.54\%\\
+C discovery & 25.75\% & 23.97\% & 59.60\% & 1.93\%\\\bottomrule
+\end{tabular}
+\end{center}
+Top-three energy exceeded all 99 sampled null draws for each matrix. Mixing and exchangeability were not established, so this is not a preregistered permutation test or an exact p-value. Cross-bank energy fractions differ with size and composition. Difficulty accounts for substantial variance. On common Bank A actions across discovery/validation, global accuracy correlation was 0.965, centred action-correlation agreement 0.773 and family-by-action residual agreement only 0.272. Comparing A discovery/validation with C common-action correlation matrices gave 0.259/0.319; different model, prompt, parser and task distribution preclude attributing those changes to one cause. These dependent correlations are descriptive, not independent pair samples or proof of transfer between models.
+
+\subsection{Prediction from input and privileged anchors}
+The audit used template-grouped cross-fitting (five folds, three for C), training-only feature normalisation and multi-output ridge with fixed regularisation. The input features included family, graph syntax, literals and an optional privileged reference-derived burden control. All input-feature models had negative relative-preference $R^2$ against training mean action utility across individual crossfits. For example, A discovery CV syntax 120/192 versus static 123; A validation CV syntax 109 versus 108; B syntax 131 versus 139; C syntax 55 versus fold-static 50 (equal to hindsight best fixed). The retrospective A-to-validation replay achieved syntax 117 versus 108, but negative preference $R^2$ and previously inspected validation data preclude treating this as fresh confirmation.
+
+Eight half-bank partitions used actual binary correctness of anchor actions to predict target-action utility. These probes had access to reference-based labels, unavailable to ordinary open-loop inference.\par
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Campaign & Target static & Anchor fraction & Full anchor & $R^2$ vs fraction\\\midrule
+A discovery CV & 60.22\% & 66.08\% & 70.44\% & +6.68\%\\
+A validation CV & 50.52\% & 59.11\% & 60.55\% & +6.78\%\\
+B development CV & 67.71\% & 67.71\% & 70.51\% & +9.31\%\\
+C discovery CV & 70.14\% & 71.18\% & 69.97\% & $-12.25$\%\\
+A discovery $\to$ validation & 53.65\% & 59.96\% & 61.78\% & +7.92\%\\\bottomrule
+\end{tabular}
+\end{center}
+Anchor structure is partially predictive when supplied with expensive, privileged outcome information; it is not a deployable controller, and target-bank static differs from full-bank static. Repeated partitions do not create independent samples. This observation motivated the final cheap-observability diagnostic.
+\source{\repo{docs/gate1_consolidated_audit.md}{Consolidated audit}; \repo{results/gate1r/consolidated_audit_v1/report.json}{local report}.}
+\clearpage
+\section{Final observability investigation}
+The O-series study asked whether inexpensive, answer-independent observations of a frozen model's prompt processing reveal relative action utility beyond simple input features. It reused the 384 historical Bank A instances and their recorded 25-action outcomes; there were no new complete solution generations. Baseline prompt processing plus six fixed probe actions produced 2,688 primary forward passes. The feature sets were nested: prompt, confidence, contextual hidden-state summaries, aggregate perturbation sensitivity (magnitude), action-specific fingerprints, and a shuffled fingerprint control. Features excluded answer values, correctness, reference-derived difficulty and generated solution tokens. Structural labels were available in the input baseline. A fixed dual ridge penalty of $0.02N_{\rm train}$, block scaling and template-grouped folds were used. The alternative 19-action target bank excluded the directly probed actions.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+& \multicolumn{2}{c}{Correct / 192} & \multicolumn{2}{c}{Relative-preference $R^2$}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+\textbf{Method} & Discovery CV & Hist. val. & Discovery CV & Hist. val.\\\midrule
+Null & 107 & 90 & -- & --\\
+Static & 123 & 108 & -- & --\\
+Previous structural ridge & 118 & 119 & -- & --\\
+Prompt & 116 & 114 & $-0.035$ & $-0.032$\\
+Confidence & 117 & 114 & $-0.052$ & $-0.033$\\
+Hidden states & 120 & 115 & $-0.065$ & $-0.048$\\
+Aggregate sensitivity & 109 & 113 & $-0.090$ & $-0.068$\\
+Fingerprint & 114 & 111 & $-0.113$ & $-0.096$\\
+Shuffled fingerprint & 109 & 112 & $-0.140$ & $-0.117$\\\bottomrule
+\end{tabular}
+\end{center}
+All tested preference predictors were worse in squared error than training action means. The genuine fingerprint improved upon its shuffled counterpart in preference error but was inferior to prompt-only; on historical validation it selected one fewer correct action than the shuffled version. Hidden-state summaries selected 115/192 on historical validation, below the prior structural ridge. Restricted-bank testing did not rescue the result. Advancement required at least 3 pp over the strongest applicable control on both discovery CV and historical validation, positive relative-preference $R^2$, and lower squared error than applicable learned controls. None passed.
+
+Technical execution was successful: 384/384 historical first tokens reproduced, base state unchanged, recorded collection time 4.24 minutes, mean passive observation 0.076 s and full observation 0.616 s, mean peak reserved memory 3352 MiB. The latter timing is observer-only, not a measured end-to-end gain. Matching first tokens does not prove every possible transient is unchanged. The earlier validation set had already been inspected, so even a passing screen would only justify a separate fresh test. The result is a negative finding for these feature sets, banks, models and prediction class; the final action is a resource decision, not a theorem that internal information is absent.
+\source{\repo{docs/gate1_observability_protocol.md}{Observability protocol}; \repo{results/gate1r/observability_v1/collection/complete.json}{collection completion}; \repo{results/gate1r/observability_v1/analysis.json}{analysis and decision}.}
+\clearpage
+\section{Scientific interpretation and limits}
+\subsection{Claims supported by the evidence}
+\begin{tabularx}{\textwidth}{@{}P{.36\textwidth}Y@{}}\toprule
+\textbf{Claim} & \textbf{Evidential scope}\\\midrule
+Reversible intervention is technically feasible. & Demonstrated in audited small-model execution; no general guarantee beyond the protocols.\\
+Static parameter-free adaptation can help. & Repeated gain from middle MLP suppression on three arithmetic datasets.\\
+Intervention opportunity and harm coexist. & Complete finite-bank matrices show many rescues and many degraded previously correct instances.\\
+Response structure is reproducible. & Strong descriptive action-correlation agreement on two Bank A splits, with excess leading spectral energy over sampled fixed-margin nulls.\\
+Family specialisation can occur without advantage. & Matched specialists beat shuffled controls but lose badly to full pooled adapters.\\
+Tested predictive methods do not reliably recover oracle value. & Mixed ridge results; unsuccessful family, retrieval, coordinated-action and observation-based advancement screens.\\
+Scientific calibration failed. & Four small models in specified equilibrium/transient protocols; not an intervention failure on physics itself.\\\bottomrule
+\end{tabularx}
+
+\subsection{What the evidence cannot establish}
+The strongest candidate scientific result is a dissociation: nontrivial and reproducible within-backbone response relationships do not automatically furnish a practical pre-answer selection policy. The experiments cannot identify unique cognitive mechanisms, prove neural modularity, distinguish all reusable learning from reorganisation or prove that input-conditioned selection is impossible. The large outcome oracle is based on observed alternative solutions and can reflect generic diversity. Negative $R^2$ indicates poor squared-error prediction for the tested features, not absence of all predictive information; some policies can select well despite a negative global preference score. The distinction between finite-bank opportunity, signal-restricted opportunity and achieved selection gain is essential.
+
+\subsection{Principal limitations}
+\begin{itemize}
+\item \textbf{Task scope and models.} Small arithmetic graphs do not span coupled scientific reasoning. Scientific baseline competence failed before meaningful intervention testing. Only two primary arithmetic substrates were examined, with different protocols; no controlled causal conclusion about scientific specialisation.
+\item \textbf{Action scope and training.} Fixed region scaling, rank-limited specialist training and finite joint configurations are restricted approximations; no learned continuous generator, larger backbone or token-dependent composition. Bank B's one seed and unequal per-adapter exposure limit inference about modular architectures.
+\item \textbf{Measurement.} Exact-answer accuracy mixes reasoning and formatting. Secondary scores, traces and longer caps mitigate but cannot eliminate those confounds. Graph structure and numerical burden are correlated; canonical hashes are incomplete semantic controls. Template overlap is permitted for instance-level tests.
+\item \textbf{Statistical scope.} Small samples, multiple comparisons, hindsight maxima and retrospective feature development limit population inference. Historical validation in later analyses is reused, not independent. Fixed-margin simulations lack a formal mixing audit. No adequately powered final H1 experiment, H2 transplantation or sealed H4 evaluation.
+\item \textbf{Comparators and resources.} No comprehensive compute-matched prompt/retry/verifier baseline. Latency and memory are hardware-specific; observer costs and shorter supervised outputs are not full-system gains. No proof of resource-efficient deployment.
+\end{itemize}
+\clearpage
+\section{Closure decision and disposition}
+\begin{tabularx}{\textwidth}{@{}l P{.24\textwidth}Y@{}}\toprule
+\textbf{Hyp.} & \textbf{Status} & \textbf{Rationale}\\\midrule
+H1 & Not established & Substantial hindsight gap, repeated static gains, mixed learned selection; meaningful confirmed dynamic advantage absent.\\
+H2 & Not tested directly & Reuse and covariance analyses are suggestive; no dedicated independent donor-recipient experiment.\\
+H3 & Not established & Selection prototypes tested, but principal transferable competence criteria unmet; no full generative organiser.\\
+H4 & Not tested & Compositional holdouts sealed.\\
+H5 & Not tested & No diagnostic adaptation loop.\\
+H6 & Not established & Timing/adapter measurements exist; complete resource-matched system not implemented.\\\bottomrule
+\end{tabularx}
+
+The appropriate disposition is closure of the \emph{bounded architecture-development campaign}. Bank A's static benefit survived, but the dynamic controller signal was uncertain. Bank B specialist routing was uncompetitive with pooled adaptation. The scientific calibration repair addressed a real instrumentation defect without restoring acceptable physics competence. Bank C's coordinated actions and the final observability diagnostic did not meet investment screens. Further rank sweeps, feature searches, larger models or generated-prefix probes would require materially new hypotheses and explicit fresh resource authorisation. No post hoc relaxation of the original 3 pp criterion is appropriate.
+
+The original conjecture remains open in a general sense. Lack of scientific-domain baseline capability and incomplete implementation of the original hypernetwork are genuine limitations. Neither is an automatic reason to reopen the campaign. A reopening would require a specified mechanism explaining why useful intervention choices should be predictable from low-cost observations, a viable substrate for the intended task, a locked comparator set, fresh evaluation and an explicit budget. A larger model or more expressive intervention space alone is not such an explanation.
+
+\section{Residual research value}
+The private archive contains reusable procedural generators, pinned model and environment records, complete paired action-outcome matrices, raw generations, ledgers, adapter checkpoints, observation features, preflight evidence and statistical analysis scripts. The public subset retains the procedural datasets, paired matrices, reported analyses, source and protocols; it excludes raw generations, observation records, ledgers, weights and private research exports. These retained materials permit matrix-level audit without regenerating the campaign. They are also a record of why apparently large counterfactual opportunities failed to translate into competitive selection.
+
+The potential publication is an empirical study of the opportunity--predictability gap for bounded interventions within frozen small language models. The central evidence should be the reproducible centred response structure and failed prediction screens, not a claimed novel hypernetwork or universal theorem. As of the closure literature review, very close prior art addresses the corresponding opportunity/realizability distinction in multi-LLM routing and adaptive steering. Publication viability is therefore conditional on a narrowly scoped contribution, robust CPU-only verification and explicit treatment of generic candidate diversity. A technical report/data artefact is the default satisfactory outcome. No additional neural experiments are authorised to make the record more publishable.
+\source{\repo{docs/gate1_ab_closure.md}{A/B closure}; \repo{docs/gate1_consolidated_audit.md}{consolidated decision}; \repo{results/gate1r/observability_v1/analysis.json}{final advancement decision}; \href{https://github.com/guptaaryanr/hypernetworkplus/tree/v1.0.0}{public evidence snapshot}.}
+\clearpage
+\appendix
+\section{Evidence register and reproducibility}
+The original experimental provenance is the private archive commit:\par\texttt{19418e3f1e116d3a2c5a6f6dab4d933ded739621}, tagged \texttt{feasibility-campaign-closed}. The earlier A/B snapshot is \texttt{d728a83}, tagged \texttt{gate1-ab-frozen}. These are historical identifiers, not objects in the new public Git history. Cite the public release tag \href{https://github.com/guptaaryanr/hypernetworkplus/tree/v1.0.0}{\texttt{v1.0.0}} when using this edition; see \repo{docs/release/manifest.json}{the release manifest} for the source archive commit, included files and omissions.
+
+\begin{tabularx}{\textwidth}{@{}P{.30\textwidth}Y@{}}\toprule
+\textbf{Evidence group} & \textbf{Public evidence links}\\\midrule
+Original specification & v0.1 (private archive); v0.2 (private archive); v0.3 (private archive); \repo{docs/methodological_amendments.md}{amendments}.\\
+Gate 0 and Bank A & \repo{docs/gate0_decision.md}{decision}; \repo{docs/gate1_protocol.md}{protocol}; \repo{results/gate1/smol17_discovery/correctness_matrix.csv}{discovery matrix}; \repo{results/gate1/smol17_validation/correctness_matrix.csv}{validation matrix}; \repo{results/gate1/smol17_validation_analysis.json}{validation analysis}; \repo{results/gate1/smol17_structural_refinement.json}{ridge refinement}.\\
+Bank B & \repo{docs/gate1_bank_b_training.md}{training}; \repo{docs/gate1_bank_b_evaluation.md}{evaluation}; \repo{results/gate1/bank_b/training/training_summary.json}{training summary}; \repo{results/gate1/bank_b/development/correctness_matrix.csv}{matrix}; \repo{results/gate1/bank_b/development_analysis.json}{analysis}.\\
+Scientific calibration & \repo{results/gate1r/calibration_v1/comparison_run1.json}{original calibration}; \repo{results/gate1r/calibration_repair_v2/comparison_run1.json}{repair}; \repo{data/gate1r/calibration_repair_v2/v1_audit.json}{EOS/format audit}.\\
+Bank C & \repo{docs/gate1r_bankc_protocol.md}{protocol}; \repo{data/gate1r/bankc_v1/manifest.json}{manifest}; \repo{results/gate1r/bankc_v1/discovery/megascience15/n6/run1/correctness_matrix.csv}{matrix}; \repo{results/gate1r/bankc_v1/discovery/megascience15/n6/run1/analysis.json}{analysis}.\\
+Consolidation & \repo{docs/gate1_consolidated_audit.md}{method}; \repo{scripts/gate1_consolidated_audit.py}{script}; \repo{results/gate1r/consolidated_audit_v1/report.json}{report}.\\
+Observability & \repo{docs/gate1_observability_protocol.md}{protocol}; \repo{scripts/gate1_observability.py}{script}; \repo{results/gate1r/observability_v1/collection/complete.json}{collection}; \repo{results/gate1r/observability_v1/analysis.json}{analysis}.\\\bottomrule
+\end{tabularx}
+
+\textbf{Audit route.} Use the public release manifest and \repo{docs/release/REPRODUCIBILITY.md}{reproduction guide}. The original numerical matrices and included completion records are preserved byte-for-byte. Some historical metadata hashes refer to intentionally withheld artifacts. The consolidation script uses the four released datasets, paired matrices and completion metadata; run its CPU self-test and use a fresh output path. The public subset does not independently reproduce raw-output scoring, adapter training, GPU generation or the observability extraction pipeline. The complete private archive and both historical tags remain preserved.
+
+\textbf{Closure report verification boundary.} The archived matrix counts were cross-checked in project reviews; this report uses their recorded analyses and recomputes simple fractions/differences. The current authoring pass re-opened the final tag and key protocol/JSON records, including the consolidated and observability reports. It did not rerun training, raw generation, SQL ledgers, SVD null simulations, feature extraction or the full statistical pipeline. The private archive is the full evidentiary source of record; the public release provides the curated evidence and a mapping to the archived record.
+\clearpage
+\section{Selected literature references}
+The following links identify the most relevant methodological precedents, not the full historical reading list. The internal publication assessment is retained in the private archive. Titles and claims are limited to inspected material and earlier documented reviews.
+\begin{enumerate}[leftmargin=2em,itemsep=5pt]
+\item Rice, J. R. (1976). The algorithm selection problem. \textit{Advances in Computers}, 15, 65--118. \href{https://doi.org/10.1016/S0065-2458(08)60520-3}{DOI}.
+\item Alet, F., Lozano-P\'erez, T., \& Kaelbling, L. P. (2018). Modular meta-learning. \href{https://proceedings.mlr.press/v87/alet18a.html}{PMLR}.
+\item Schug, S. et al. (2024). Discovering modular solutions that generalize compositionally. ICLR. ICLR 2024 manuscript in the historical literature collection.
+\item Zamir, A. R. et al. (2018). Taskonomy: disentangling task transfer learning. \href{https://arxiv.org/abs/1804.08328}{arXiv:1804.08328}.
+\item Achille, A. et al. (2019). Task2Vec: task embedding for meta-learning. \href{https://arxiv.org/abs/1902.03545}{arXiv:1902.03545}.
+\item Hu, E. J. et al. (2022). LoRA: low-rank adaptation of large language models. \href{https://arxiv.org/abs/2106.09685}{arXiv:2106.09685}.
+\item Huang, C. et al. (2023). LoRAHub: efficient cross-task generalization via dynamic LoRA composition. \href{https://arxiv.org/abs/2307.13269}{arXiv:2307.13269}.
+\item Wang, H. et al. (2024). LoRA-Flow: dynamic LoRA fusion for large language models in generative tasks. \href{https://aclanthology.org/2024.acl-long.695/}{ACL Anthology}.
+\item Charakorn, R. et al. (2025). Text-to-LoRA: instant transformer adaption. \href{https://arxiv.org/abs/2506.06105}{arXiv:2506.06105}.
+\item Vaidya, O. et al. (2026). Queryable LoRA: instruction-regularized routing over shared low-rank update atoms. \href{https://arxiv.org/abs/2605.08423}{arXiv:2605.08423}.
+\item Bao, W. et al. (2026). Good agentic friends do not just give verbal advice: they can update your weights (TFlow). \href{https://arxiv.org/abs/2605.13839}{arXiv:2605.13839}.
+\item Kim, D. et al. (2026). HyperThink: text-to-parameter hypernetworks for efficient reasoning. \href{https://arxiv.org/abs/2610.03039}{arXiv:2610.03039}.
+\item Khan, A. A. et al. (2026). Learning to predict distributions over weight updates for test-time adaptation. \href{https://arxiv.org/abs/2610.01934}{arXiv:2610.01934}.
+\item Zhang, D. et al. (2026). SPARK: susceptibility-guided profiling and steering of latent reasoning states in large language models. \href{https://arxiv.org/abs/2607.10296}{arXiv:2607.10296}.
+\item Kortukov, E. et al. (2026). Predicting future behaviors in reasoning models enables better steering. \href{https://arxiv.org/abs/2606.11172}{arXiv:2606.11172}.
+\item Shihab, I. F. et al. (2026). Opportunity is not realizability: selection-valid diagnostics for multi-LLM routing. \href{https://arxiv.org/abs/2608.08265}{arXiv:2608.08265}.
+\end{enumerate}
+\end{document}
