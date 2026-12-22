@@ -3,9 +3,11 @@ message: "If you use this research software or experimental record, please cite 
 title: "Hypernetwork+: Computational Organisation in Frozen Neural Networks"
 type: software
 version: "1.0.0"
+date-released: "2026-12-22"
 authors:
   - family-names: Gupta
     given-names: Aryan
+    orcid: "https://orcid.org/0009-0001-8179-5145"
 repository-code: "https://github.com/guptaaryanr/hypernetworkplus"
 abstract: >-
   A completed independent feasibility investigation of reversible interventions

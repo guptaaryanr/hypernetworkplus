@@ -3,7 +3,7 @@
 **Computational organisation in frozen neural networks**  
 Completed independent feasibility investigation · November–December 2026 · Aryan Gupta
 
-[![Research release](https://img.shields.io/badge/research-v1.0.0-informational)](https://github.com/guptaaryanr/hypernetworkplus/tree/v1.0.0)
+[![Research release](https://img.shields.io/badge/research-v1.0.0-informational)](https://github.com/guptaaryanr/hypernetworkplus/releases/tag/v1.0.0)
 [![Software license](https://img.shields.io/badge/software-Apache%202.0-blue)](LICENSE)
 
 Hypernetwork+ asks whether a small organiser can learn to reconfigure a frozen neural solver in a problem-dependent manner. The intended application was resource-efficient scientific and engineering reasoning. This repository documents the completed, bounded feasibility campaign: reversible internal interventions, controlled comparisons, the response structure they revealed, and the limits of predicting intervention effectiveness.
